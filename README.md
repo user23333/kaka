@@ -32,6 +32,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-04 22:35:00`|`Escape from Tarkov`|
+|[TD2 Xuro, Read and Write External&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/784311-td2-xuro-read-write-external.html)|`2026-12-04 22:34:00`|`Tom Clancy's The Division`|
+|[New testing methods? They seem to have changed?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785703-testing-methods-changed.html)|`2026-12-04 22:33:00`|`ROB RUN`|
+|[AMD Type&#45;2 Hypervisor cheat with HVCI, Secure Boot, fTPM & AMD&#45;Vi enabled?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785789-amd-type-2-hypervisor-cheat-hvci-secure-boot-ftpm-amd-vi-enabled.html)|`2026-12-04 22:30:00`|`Anti-Cheat Research`|
+|[Lonely Cheat &#45; L4D2, Legit Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781872-lonely-cheat-l4d2-legit-cheat.html)|`2026-12-04 22:29:00`|`Other FPS Games`|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-04 22:28:00`|`Other FPS Games`|
 |[FSL: local GTAO saves](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/616977-fsl-local-gtao-saves.html)|`2026-12-04 21:32:00`|`Grand Theft Auto V`|
 |[&#40;ROB RUN&#41; Spoofer And Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784118-rob-run-spoofer-cleaner.html)|`2026-12-04 21:29:00`|`ROB RUN`|
 |[what external do i use now?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785714-external.html)|`2026-12-04 21:26:00`|`ROB RUN`|
