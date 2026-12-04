@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Vul driver 2026](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785513-vul-driver-2026-a.html)|`2026-12-05 03:01:00`|`Anti-Cheat Research`|
+|[GTA VI game files &#43; launcher is on fitgirl repack?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/785812-gta-vi-game-files-launcher-fitgirl-repack.html)|`2026-12-05 03:01:00`|`Grand Theft Auto VI`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-05 03:00:00`|`Escape from Tarkov`|
+|[RR free spoofers to new people](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785810-rr-free-spoofers-people.html)|`2026-12-05 02:59:00`|`ROB RUN`|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-05 02:54:00`|`Marvel Rivals`|
+|[ROS D3D — W2S Wallhack & Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/ros-releases/783146-ros-d3d-w2s-wallhack-aimbot.html)|`2026-12-05 02:49:00`|`RoS Releases`|
+|[New testing methods? They seem to have changed?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785703-testing-methods-changed.html)|`2026-12-05 02:45:00`|`ROB RUN`|
+|[LUNAR &#124; CS 1&#46;6 HnS/KZ Movement Hack — Advanced Strafe Helper, GroundStrafe & BunnyHop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/782170-lunar-cs-1-6-hns-kz-movement-hack-advanced-strafe-helper-groundstrafe-bunnyhop.html)|`2026-12-05 02:43:00`|`CounterStrike 1.5, 1.6 and Mods`|
 |[RR Studio &#124; ROB RUN External & Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783647-rr-studio-rob-run-external-internal.html)|`2026-12-05 02:35:00`|`ROB RUN`|
 |[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-05 02:26:00`|`Other FPS Games`|
 |[Loot Bay nicknames missing — where are they stored?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785632-loot-bay-nicknames-missing-stored.html)|`2026-12-05 02:15:00`|`ROB RUN`|
