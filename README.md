@@ -13,6 +13,7 @@
 |56|[HWID Ban is active](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784830-hwid-ban-active.html)|`2026-12-04 17:16:01`|`rob-run`|
 |19|[My First Rob Run Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784807-rob-run-cheat.html)|`2026-12-04 17:42:44`|`rob-run`|
 |42|[Insta loot potentially detected](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784367-insta-loot-potentially-detected.html)|`2026-12-04 18:38:07`|`rob-run`|
+|46|[Valore &#45; Rob Run External &#124; ESP, Skin Changer & Outfit Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785085-valore-rob-run-external-esp-skin-changer-outfit-tool.html)|`2026-12-04 23:37:55`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -32,6 +33,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How people use AI in cheatmakig?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/784993-people-ai-cheatmakig.html)|`2026-12-04 23:23:00`|`Forum General`|
+|[Chedule1 &#45; Schedule I Internal Cheat and Injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785796-chedule1-schedule-internal-cheat-injector.html)|`2026-12-04 23:16:00`|`Other Games`|
 |[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-04 22:35:00`|`Escape from Tarkov`|
 |[TD2 Xuro, Read and Write External&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/784311-td2-xuro-read-write-external.html)|`2026-12-04 22:34:00`|`Tom Clancy's The Division`|
 |[New testing methods? They seem to have changed?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785703-testing-methods-changed.html)|`2026-12-04 22:33:00`|`ROB RUN`|
