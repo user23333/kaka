@@ -12,6 +12,7 @@
 |53|[Im done after todays update 2&#46;12&#46;26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785404-im-todays-update-2-12-26-a.html)|`2026-12-04 17:16:01`|`rob-run`|
 |56|[HWID Ban is active](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784830-hwid-ban-active.html)|`2026-12-04 17:16:01`|`rob-run`|
 |19|[My First Rob Run Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784807-rob-run-cheat.html)|`2026-12-04 17:42:44`|`rob-run`|
+|42|[Insta loot potentially detected](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784367-insta-loot-potentially-detected.html)|`2026-12-04 18:38:07`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -25,9 +26,18 @@
 |29|[PUBG TslGame 2612&#46;1&#46;1&#46;47 SDK &#43; offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60159)|`2026-12-04 17:16:01`|
 |6|[Demonologist](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60154)|`2026-12-04 17:16:01`|
 |16|[Deep Rock Galactic](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60153)|`2026-12-04 17:16:01`|
+|4|[RedRiverTrainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60168)|`2026-12-04 18:38:07`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rocket League Bot that plays for you &#45; Linux only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785116-rocket-league-bot-plays-linux.html)|`2026-12-04 18:33:00`|`Other Games`|
+|[BOCW Internal &#45;2D ESP &#43; Aimbot &#45; Only Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/767457-bocw-internal-2d-esp-aimbot-steam.html)|`2026-12-04 18:30:00`|`Call of Duty: Black Ops Cold War`|
+|[BSProject — theHunter Internal &#40;Silent Aim, Bullet Time, ESP, Trail X&#45;ray & more&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780168-bsproject-thehunter-internal-silent-aim-bullet-time-esp-trail-ray.html)|`2026-12-04 18:25:00`|`Other FPS Games`|
+|[Terminus &#40;aka HorseMenu&#41; Fork](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/785538-terminus-aka-horsemenu-fork.html)|`2026-12-04 18:21:00`|`Red Dead Redemption 2`|
+|[Rust External Xuro Lite &#40;Updated & Working&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/784061-rust-external-xuro-lite-updated.html)|`2026-12-04 18:21:00`|`Rust`|
+|[delay ban/insta ban fix &#40;rob run&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785109-delay-ban-insta-ban-fix-rob-run.html)|`2026-12-04 18:12:00`|`ROB RUN`|
+|[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-04 18:10:00`|`ROB RUN`|
+|[Trying to understand my first detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/785743-trying-understand-detection.html)|`2026-12-04 18:09:00`|`Alternative Online Mods`|
 |[Valore &#45; Rob Run External &#124; ESP, Skin Changer & Outfit Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785085-valore-rob-run-external-esp-skin-changer-outfit-tool.html)|`2026-12-04 17:42:00`|`ROB RUN`|
 |[RestedEXP Forever Free 1&#45;60](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/781352-restedexp-forever-free-1-60-a.html)|`2026-12-04 17:41:00`|`World of Warcraft`|
 |[INCURSION RED RIVER Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784712-incursion-red-river-internal.html)|`2026-12-04 17:39:00`|`Other FPS Games`|
