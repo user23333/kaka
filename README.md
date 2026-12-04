@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RR Studio &#124; ROB RUN External & Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783647-rr-studio-rob-run-external-internal.html)|`2026-12-05 02:35:00`|`ROB RUN`|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-05 02:26:00`|`Other FPS Games`|
+|[Loot Bay nicknames missing — where are they stored?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785632-loot-bay-nicknames-missing-stored.html)|`2026-12-05 02:15:00`|`ROB RUN`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-05 02:11:00`|`Grand Theft Auto VI`|
+|[TinkerScripts &#124; YimMenuV2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/772902-tinkerscripts-yimmenuv2.html)|`2026-12-05 02:07:00`|`Grand Theft Auto V`|
+|[Fo 76 menu Src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/746449-fo-76-menu-src.html)|`2026-12-05 02:06:00`|`Other FPS Games`|
+|[A Word of Advice for Everyone Scavenging the Rob Run Forum](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785623-word-advice-scavenging-rob-run-forum.html)|`2026-12-05 02:04:00`|`ROB RUN`|
 |[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-05 01:37:00`|`Call of Duty: Black Ops 7`|
 |[&#40;ROB RUN&#41; Spoofer And Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784118-rob-run-spoofer-cleaner.html)|`2026-12-05 01:36:00`|`ROB RUN`|
 |[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-05 01:35:00`|`Counter-Strike 2 Releases`|
