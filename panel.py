@@ -1,10 +1,25 @@
+import base64
+import json
 import os
 import time
 from datetime import datetime, timedelta, timezone
-from urllib.parse import urlsplit
-from urllib.request import Request, urlopen
+from shutil import which
+from urllib.parse import urlsplit, urlunsplit
+from DrissionPage import Chromium, ChromiumOptions
+from DrissionPage.errors import ContextLostError
 from lxml import etree
 from pyquery import PyQuery as pq
+
+PANEL_FETCH_JS = """
+return fetch(arguments[0], {credentials: 'same-origin'}).then(async response => {
+    const bytes = new Uint8Array(await response.arrayBuffer());
+    let binary = '';
+    for (let i = 0; i < bytes.length; i += 0x8000) {
+        binary += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    }
+    return JSON.stringify({status: response.status, body: btoa(binary)});
+});
+"""
 
 def utc_to_cst(utc):
     now = datetime.now(timezone.utc)
@@ -34,9 +49,47 @@ def fetch_blocks(v2):
     url = urlsplit(f'{v2}{time.time_ns()}')
     if url.scheme != 'https' or url.hostname != 'www.unknowncheats.me':
         raise ValueError('Unexpected V2 host')
-    request = Request(f'http://127.0.0.1:8000{url.path}?{url.query}', headers={'x-hostname': url.hostname})
-    with urlopen(request, timeout=180) as response:
-        raw = response.read()
+
+    address = os.getenv('BROWSER_ADDRESS')
+    options = ChromiumOptions(read_file=False)
+    options.set_timeouts(page_load=30, script=30)
+    if address:
+        options.set_address(address).existing_only()
+    else:
+        options.auto_port().headless(False)
+        browser_path = which('google-chrome')
+        if browser_path:
+            options.set_browser_path(browser_path)
+
+    browser = Chromium(options)
+    tab = None
+    try:
+        tab = browser.new_tab()
+        home = urlunsplit((url.scheme, url.netloc, '/forum/index.php', '', ''))
+        tab.get(home, retry=0, timeout=30)
+        deadline = time.monotonic() + 120
+        # Challenge pages also return HTTP 200; wait for the actual forum instead.
+        while time.monotonic() < deadline:
+            try:
+                if tab.run_js('return typeof window.infoPanelsOptions === "object"'):
+                    break
+            except ContextLostError:
+                pass
+            time.sleep(1)
+        else:
+            raise RuntimeError(f'Browser did not reach the forum within 120 seconds (title: {tab.title})')
+
+        result = json.loads(tab.run_js(PANEL_FETCH_JS, url.geturl(), timeout=30))
+        if result['status'] != 200:
+            raise RuntimeError(f'Forum panel request returned HTTP {result["status"]}')
+        raw = base64.b64decode(result['body'], validate=True)
+    finally:
+        if address:
+            if tab is not None:
+                tab.close()
+        else:
+            browser.quit()
+
     root = etree.fromstring(raw, etree.XMLParser(resolve_entities=False, no_network=True))
     blocks = [root.xpath(f'string(//block[@blockid="{i}"])') for i in (1, 2, 3)]
     if not all(blocks):

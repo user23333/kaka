@@ -8,9 +8,9 @@ on:
     - cron: '12 * * * *'
   workflow_dispatch:
 
-# Serialize scheduled, Worker, and manual runs that update main.
+# Serialize runs separately for each branch.
 concurrency:
-  group: kaka-main
+  group: kaka-${{ github.ref_name }}
   cancel-in-progress: false
 
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
@@ -28,21 +28,11 @@ jobs:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v5
         with:
-          # Check out the latest main after waiting for the concurrency lock.
-          ref: main
+          # Check out the selected branch after waiting for the concurrency lock.
+          ref: ${{ github.ref }}
       
       - name: Set timezone
         run: sudo timedatectl set-timezone Asia/Shanghai
-
-      - name: Start Cloudflare service
-        run: |
-          docker run -d --name cf-service -p 127.0.0.1:8000:8000 ghcr.io/sarperavci/cloudflarebypassforscraping:latest --browsers 1
-          for i in {1..60}; do
-            if curl -fsS http://127.0.0.1:8000/browsers >/dev/null; then exit 0; fi
-            sleep 2
-          done
-          docker logs cf-service
-          exit 1
 
       - name: Setup Python 3.12
         uses: actions/setup-python@v6
@@ -53,21 +43,21 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install -r requirements.txt
-      
+
       - name: Run with retry
         uses: nick-fields/retry@v4.0.0
         env:
-          V1: ${{ secrets.V1 }}
           V2: ${{ secrets.V2 }}
           V3: ${{ secrets.V3 }}
         with:
           timeout_minutes: 4
           max_attempts: 5
           retry_wait_seconds: 60
-          command: python main.py
+          command: xvfb-run -a python main.py
 
 
       - name: Push
+        if: github.ref == 'refs/heads/main'
         shell: bash
         run: |
           git config --global user.name "nobody"
