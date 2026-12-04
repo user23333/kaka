@@ -32,6 +32,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run ESP Loading](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785772-rob-run-esp-loading.html)|`2026-12-04 20:30:00`|`ROB RUN`|
+|[Rextra ROBRUN DMA Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785344-rextra-robrun-dma-source.html)|`2026-12-04 20:30:00`|`ROB RUN`|
+|[Vortex v6&#46;1 &#45; Code Signing Tool &#40;Open Source, C&#35;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-/785773-vortex-v6-1-code-signing-tool-source.html)|`2026-12-04 20:29:00`|`C#`|
+|[Autowall Issue](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/785723-autowall-issue.html)|`2026-12-04 20:27:00`|`Counter-Strike 2`|
+|[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-04 20:27:00`|`Wardogs`|
 |[rob run external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784509-rob-run-external.html)|`2026-12-04 19:37:00`|`ROB RUN`|
 |[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-04 19:36:00`|`Grand Theft Auto VI`|
 |[possible EAC detection, account apparently not banned?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785670-eac-detection-account-apparently-banned.html)|`2026-12-04 19:35:00`|`ROB RUN`|
