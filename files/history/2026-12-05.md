@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-05 06:37:00`|`Deadlock`|
+|[Data&#45;only HWID spoof &#43; threadless internal on EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785845-data-hwid-spoof-threadless-internal-eac.html)|`2026-12-05 06:36:00`|`Anti-Cheat Research`|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-05 06:27:00`|`Tom Clancy's The Division`|
+|[Orbit Spoofer &#45; ROB RUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784927-orbit-spoofer-rob-run.html)|`2026-12-05 06:20:00`|`ROB RUN`|
+|[Car Parking Multiplayer 2 &#40;Steam&#41; Cheat Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777684-car-parking-multiplayer-2-steam-cheat-menu.html)|`2026-12-05 06:18:00`|`Other Games`|
+|[Gray Zone Warfare Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/634880-gray-zone-warfare-reversal-structs-offsets.html)|`2026-12-05 06:15:00`|`Other FPS Games`|
+|[ZCity mode &#45; Killer/Role identifier script or cheat?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/763945-zcity-mode-killer-role-identifier-script-cheat.html)|`2026-12-05 06:14:00`|`Garry's Mod`|
 |[Any Working NCGuard AC bypass methods?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785429-ncguard-ac-bypass-methods.html)|`2026-12-05 05:32:00`|`Anti-Cheat Research`|
 |[Zenless Zone Zero](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785355-zenless-zone-zero.html)|`2026-12-05 05:30:00`|`Other MMORPG and Strategy`|
 |[read only no recoil 1ms](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784869-read-recoil-1ms.html)|`2026-12-05 05:26:00`|`ROB RUN`|
