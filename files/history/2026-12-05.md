@@ -24,9 +24,26 @@
 |21|[R3C](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60162)|`2026-12-05 00:37:43`|
 |15|[MPhasmo Internal v0&#46;0&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60161)|`2026-12-05 00:37:43`|
 |12|[PhantomBladeZero](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60160)|`2026-12-05 00:37:43`|
+|1|[Melvor2Pilot&#95;Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60192)|`2026-12-05 07:38:02`|
+|1|[Deadlock Dumper v0&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60191)|`2026-12-05 07:38:02`|
+|1|[RobRunSDK&#45;27148287](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60190)|`2026-12-05 07:38:02`|
+|1|[LonelyCheatL4d2&#45;Beta0&#46;1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60189)|`2026-12-05 07:38:02`|
+|0|[KILLARUN&#95;Tracker&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60188)|`2026-12-05 07:38:02`|
+|2|[Phasmophobia Sardinas Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60187)|`2026-12-05 07:38:02`|
+|9|[Fav&#45;Spoofer Open Source 1&#46;08](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60186)|`2026-12-05 07:38:02`|
+|19|[Fav&#45;Spoofer New Update 1&#46;08](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60185)|`2026-12-05 07:38:02`|
+|28|[GTA VI &#40;PC Recomp &#45; Xbox&#41; V1&#46;0&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60180)|`2026-12-05 07:38:02`|
+|2|[GameAssembly&#95;dump&#95;1&#46;3&#46;5&#46;0&#46;48982](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60179)|`2026-12-05 07:38:02`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Melvor Idle 2 &#45; AIO Pilot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/782409-melvor-idle-2-aio-pilot.html)|`2026-12-05 07:37:00`|`Other Single Player Games`|
+|[Lootline v1&#46;0 &#91;Release&#93; &#45; CS2 case opener, upgrader & inventory items &#43; Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/774611-lootline-v1-0-release-cs2-opener-upgrader-inventory-items-source.html)|`2026-12-05 07:37:00`|`Counter-Strike 2`|
+|[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-05 07:37:00`|`ROB RUN`|
+|[Deadlock Dumper &#45; Offsets, Schemas, Interfaces, Sigs, VPK &#124; Offline/Zero&#45;Inject](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/785329-deadlock-dumper-offsets-schemas-interfaces-sigs-vpk-offline-zero-inject.html)|`2026-12-05 07:36:00`|`Deadlock`|
+|[Lonely Cheat &#45; L4D2, Legit Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781872-lonely-cheat-l4d2-legit-cheat.html)|`2026-12-05 07:35:00`|`Other FPS Games`|
+|[KILLARUN // Manual Backend Tracker &#40;37&#45;Pocket European Roulette Telemetry & Strategy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785808-killarun-manual-backend-tracker-37-pocket-european-roulette-telemetry-strategy.html)|`2026-12-05 07:35:00`|`ROB RUN`|
+|[Phasmophobia Sardinas Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/776098-phasmophobia-sardinas-menu.html)|`2026-12-05 07:34:00`|`Phasmophobia`|
 |[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-05 06:37:00`|`Deadlock`|
 |[Data&#45;only HWID spoof &#43; threadless internal on EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785845-data-hwid-spoof-threadless-internal-eac.html)|`2026-12-05 06:36:00`|`Anti-Cheat Research`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-05 06:27:00`|`Tom Clancy's The Division`|
