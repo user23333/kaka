@@ -27,6 +27,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[BEDaisy&#46;sys &#45; Reports & Detections &#40;Analysis&#41; &#45; 2026/12](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785610-bedaisy-sys-reports-detections-analysis-2026-12-a.html)|`2026-12-06 01:35:00`|`Anti-Cheat Research`|
+|[The Last Of Us 2 / Twelve Weeks ESP & Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/784918-2-twelve-weeks-esp-aimbot.html)|`2026-12-06 01:29:00`|`Other Games`|
+|[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-06 01:28:00`|`Counter-Strike 2 Releases`|
+|[cheat / offsets mw3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare-iii/785372-cheat-offsets-mw3.html)|`2026-12-06 01:25:00`|`Call of Duty: Modern Warfare III`|
+|[&#40;ROB RUN&#41; Spoofer And Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784118-rob-run-spoofer-cleaner.html)|`2026-12-06 01:23:00`|`ROB RUN`|
+|[Valore &#45; Rob Run External &#124; ESP, Skin Changer & Outfit Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785085-valore-rob-run-external-esp-skin-changer-outfit-tool.html)|`2026-12-06 01:20:00`|`ROB RUN`|
 |[Yuri&#45;Aniimo &#124; Aniimo Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777733-yuri-aniimo-aniimo-cheats.html)|`2026-12-06 00:37:00`|`Other MMORPG and Strategy`|
 |[RR free stuff](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786140-rr-free-stuff.html)|`2026-12-06 00:36:00`|`ROB RUN`|
 |[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2026-12-06 00:30:00`|`ROB RUN`|
