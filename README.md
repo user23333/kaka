@@ -34,9 +34,11 @@
 |19|[Fav&#45;Spoofer New Update 1&#46;08](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60185)|`2026-12-05 07:38:02`|
 |28|[GTA VI &#40;PC Recomp &#45; Xbox&#41; V1&#46;0&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60180)|`2026-12-05 07:38:02`|
 |2|[GameAssembly&#95;dump&#95;1&#46;3&#46;5&#46;0&#46;48982](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60179)|`2026-12-05 07:38:02`|
+|8|[source slop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60193)|`2026-12-05 08:37:49`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[DayZ DMA ESP &#43; Radar &#40;source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/777875-dayz-dma-esp-radar-source.html)|`2026-12-05 08:35:00`|`DayZ SA`|
 |[Melvor Idle 2 &#45; AIO Pilot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/782409-melvor-idle-2-aio-pilot.html)|`2026-12-05 07:37:00`|`Other Single Player Games`|
 |[Lootline v1&#46;0 &#91;Release&#93; &#45; CS2 case opener, upgrader & inventory items &#43; Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/774611-lootline-v1-0-release-cs2-opener-upgrader-inventory-items-source.html)|`2026-12-05 07:37:00`|`Counter-Strike 2`|
 |[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-05 07:37:00`|`ROB RUN`|
