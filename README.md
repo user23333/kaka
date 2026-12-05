@@ -39,6 +39,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run Reason for your spoofer not working&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/half-life/785712-rob-run-reason-spoofer.html)|`2026-12-05 14:20:00`|`Half Life`|
+|[DayZ Bible](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/774987-dayz-bible.html)|`2026-12-05 14:11:00`|`DayZ SA`|
 |[RobRun Identifiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785563-robrun-identifiers.html)|`2026-12-05 13:37:00`|`ROB RUN`|
 |[Not Quite Dead Trainer Internal v1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/783253-dead-trainer-internal-v1.html)|`2026-12-05 13:27:00`|`Other FPS Games`|
 |[HumanitZ &#45; Silent Aim/Bone select/Entity Select Scripts for Solo Play](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784919-humanitz-silent-aim-bone-select-entity-select-scripts-solo-play.html)|`2026-12-05 13:24:00`|`Other FPS Games`|
