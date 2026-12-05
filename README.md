@@ -11,6 +11,7 @@
 |20|[My First Rob Run Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784807-rob-run-cheat.html)|`2026-12-06 00:38:03`|`rob-run`|
 |16|[Rob run Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785030-rob-run-spoofer.html)|`2026-12-06 00:38:03`|`rob-run`|
 |16|[&#40;UPDATED&#41;😘😘😘😘 Carspoofer for robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785458-updated-carspoofer-robrun.html)|`2026-12-06 00:38:03`|`rob-run`|
+|46|[Rob Run EAC Breakdown 11/30/26 &#45; 12/4/26 Update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786046-rob-run-eac-breakdown-11-30-26-12-4-26-update.html)|`2026-12-06 04:37:54`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[KILLARUN // Manual Backend Tracker &#40;37&#45;Pocket European Roulette Telemetry & Strategy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785808-killarun-manual-backend-tracker-37-pocket-european-roulette-telemetry-strategy.html)|`2026-12-06 04:33:00`|`ROB RUN`|
+|[How can one safely modify global variables without being able to determine the IRQL l](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/786063-safely-modify-global-variables-able-determine-irql.html)|`2026-12-06 04:31:00`|`General Programming and Reversing`|
+|[detect&#46;ac Reversal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/786075-detect-ac-reversal.html)|`2026-12-06 04:30:00`|`Alternative Online Mods`|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-06 04:28:00`|`Tom Clancy's The Division`|
+|[Odysseus V1 MSCW Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/782586-odysseus-v1-mscw-trainer.html)|`2026-12-06 04:23:00`|`Maple Story`|
+|[Does EAC check the code integrity of gameoverlayrenderer64&#46;dll](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786143-eac-check-code-integrity-gameoverlayrenderer64-dll.html)|`2026-12-06 04:19:00`|`Anti-Cheat Research`|
 |[Dark RUN &#40;ROB RUN&#41; — Full ESP, Aim &#43; Skeleton &#124; External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781280-dark-run-rob-run-esp-aim-skeleton-external.html)|`2026-12-06 03:15:00`|`ROB RUN`|
 |[Rainbow Six Siege Recoil Control &#43; Macros &#40;probably detected&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786178-rainbow-six-siege-recoil-control-macros-probably-detected.html)|`2026-12-06 03:14:00`|`Rainbow Six Siege`|
 |[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-06 03:10:00`|`Rust`|
