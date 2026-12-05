@@ -39,6 +39,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RobRun Identifiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785563-robrun-identifiers.html)|`2026-12-05 13:37:00`|`ROB RUN`|
+|[Not Quite Dead Trainer Internal v1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/783253-dead-trainer-internal-v1.html)|`2026-12-05 13:27:00`|`Other FPS Games`|
+|[HumanitZ &#45; Silent Aim/Bone select/Entity Select Scripts for Solo Play](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784919-humanitz-silent-aim-bone-select-entity-select-scripts-solo-play.html)|`2026-12-05 13:24:00`|`Other FPS Games`|
+|[is send input detected](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786051-send-input-detected.html)|`2026-12-05 13:22:00`|`ROB RUN`|
+|[hijacking overlay for eac protected game](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/771913-hijacking-overlay-eac-protected-game.html)|`2026-12-05 13:20:00`|`Anti-Cheat Research`|
 |[Pavlov VR &#45; SDK Dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/768766-pavlov-vr-sdk-dump.html)|`2026-12-05 12:34:00`|`Other FPS Games`|
 |[Im done after todays update 2&#46;12&#46;26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785404-im-todays-update-2-12-26-a.html)|`2026-12-05 12:21:00`|`ROB RUN`|
 |[Borderlands 4 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782137-borderlands-4-internal.html)|`2026-12-05 12:20:00`|`Other FPS Games`|
