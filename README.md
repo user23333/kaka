@@ -28,6 +28,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-06 07:32:00`|`Marvel Rivals`|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-06 07:31:00`|`Deadlock`|
+|[&#91;LUA&#93; TacRP damage script](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/786105-lua-tacrp-damage-script.html)|`2026-12-06 07:31:00`|`Garry's Mod`|
+|[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785244-hwid-spoofer.html)|`2026-12-06 07:25:00`|`ROB RUN`|
 |[i am looking for a hvh cheat for cs source v95](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/786204-am-looking-hvh-cheat-cs-source-v95.html)|`2026-12-06 06:30:00`|`CounterStrike Source`|
 |[Where Winds Meet &#124; Lua Script/s](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/730963-winds-meet-lua-script.html)|`2026-12-06 06:29:00`|`Other MMORPG and Strategy`|
 |[Deadlock Dumper &#45; Offsets, Schemas, Interfaces, Sigs, VPK &#124; Offline/Zero&#45;Inject](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/785329-deadlock-dumper-offsets-schemas-interfaces-sigs-vpk-offline-zero-inject.html)|`2026-12-06 06:27:00`|`Deadlock`|
