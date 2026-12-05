@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-06 02:28:00`|`Other FPS Games`|
+|[ROB RUN CLEANER &#43; SRC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786168-rob-run-cleaner-src.html)|`2026-12-06 02:24:00`|`ROB RUN`|
+|[Remapping il2cpp offsets after a patch without re&#45;reversing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786112-remapping-il2cpp-offsets-patch-re-reversing.html)|`2026-12-06 02:23:00`|`ROB RUN`|
+|[Combat Arms: Classic Addresses](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-arms/481026-combat-arms-classic-addresses.html)|`2026-12-06 02:19:00`|`Combat Arms`|
+|[ROB RUN Internal &#124; Build&#43; Source Code updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786083-rob-run-internal-build-source-code-updated.html)|`2026-12-06 02:17:00`|`ROB RUN`|
+|[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2026-12-06 02:16:00`|`Other FPS Games`|
+|[esp issues in cars](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786162-esp-issues-cars.html)|`2026-12-06 01:58:00`|`ROB RUN`|
+|[BOCW Internal &#45;2D ESP &#43; Aimbot &#45; Only Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/767457-bocw-internal-2d-esp-aimbot-steam.html)|`2026-12-06 01:56:00`|`Call of Duty: Black Ops Cold War`|
 |[BEDaisy&#46;sys &#45; Reports & Detections &#40;Analysis&#41; &#45; 2026/12](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785610-bedaisy-sys-reports-detections-analysis-2026-12-a.html)|`2026-12-06 01:35:00`|`Anti-Cheat Research`|
 |[The Last Of Us 2 / Twelve Weeks ESP & Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/784918-2-twelve-weeks-esp-aimbot.html)|`2026-12-06 01:29:00`|`Other Games`|
 |[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-06 01:28:00`|`Counter-Strike 2 Releases`|
