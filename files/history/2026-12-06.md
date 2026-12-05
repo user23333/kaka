@@ -28,6 +28,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[EAC&#45;EOS Emulator / Proxy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/774464-eac-eos-emulator-proxy.html)|`2026-12-06 05:37:00`|`Anti-Cheat Research`|
+|[Im done after todays update 2&#46;12&#46;26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785404-im-todays-update-2-12-26-a.html)|`2026-12-06 05:36:00`|`ROB RUN`|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-06 05:29:00`|`Escape from Tarkov`|
+|[chatgpt tried to stop my abliterated models from researching anticheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786196-chatgpt-tried-stop-abliterated-models-researching-anticheat.html)|`2026-12-06 05:26:00`|`Anti-Cheat Research`|
 |[KILLARUN // Manual Backend Tracker &#40;37&#45;Pocket European Roulette Telemetry & Strategy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785808-killarun-manual-backend-tracker-37-pocket-european-roulette-telemetry-strategy.html)|`2026-12-06 04:33:00`|`ROB RUN`|
 |[How can one safely modify global variables without being able to determine the IRQL l](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/786063-safely-modify-global-variables-able-determine-irql.html)|`2026-12-06 04:31:00`|`General Programming and Reversing`|
 |[detect&#46;ac Reversal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/786075-detect-ac-reversal.html)|`2026-12-06 04:30:00`|`Alternative Online Mods`|
