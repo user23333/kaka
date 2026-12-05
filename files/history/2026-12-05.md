@@ -39,6 +39,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Hwid Ban Help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786093-hwid-ban-help.html)|`2026-12-05 23:35:00`|`ROB RUN`|
+|[Simple way to print messages to chat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/785182-simple-print-messages-chat.html)|`2026-12-05 23:34:00`|`Counter-Strike 2`|
+|[GodKimchi &#45; Left 4 Dead 2 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782978-godkimchi-left-4-dead-2-internal.html)|`2026-12-05 23:29:00`|`Other FPS Games`|
+|[How to avoid "HWID" ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784093-avoid-hwid-ban.html)|`2026-12-05 23:28:00`|`ROB RUN`|
 |[BloodStrike global version internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/779932-bloodstrike-global-version-internal.html)|`2026-12-05 22:36:00`|`Other FPS Games`|
 |[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-05 22:25:00`|`Counter-Strike 2`|
 |[Rob Run Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781267-rob-run-internal.html)|`2026-12-05 22:20:00`|`ROB RUN`|
