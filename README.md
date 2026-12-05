@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dark RUN &#40;ROB RUN&#41; — Full ESP, Aim &#43; Skeleton &#124; External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781280-dark-run-rob-run-esp-aim-skeleton-external.html)|`2026-12-06 03:15:00`|`ROB RUN`|
+|[Rainbow Six Siege Recoil Control &#43; Macros &#40;probably detected&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786178-rainbow-six-siege-recoil-control-macros-probably-detected.html)|`2026-12-06 03:14:00`|`Rainbow Six Siege`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-06 03:10:00`|`Rust`|
+|[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-06 03:06:00`|`Anti-Cheat Research`|
+|[how to sign a driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/786175-sign-driver.html)|`2026-12-06 03:02:00`|`Rust`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-06 02:54:00`|`Grand Theft Auto VI`|
+|[Orbit Spoofer &#45; ROB RUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784927-orbit-spoofer-rob-run.html)|`2026-12-06 02:48:00`|`ROB RUN`|
 |[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-06 02:28:00`|`Other FPS Games`|
 |[ROB RUN CLEANER &#43; SRC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786168-rob-run-cleaner-src.html)|`2026-12-06 02:24:00`|`ROB RUN`|
 |[Remapping il2cpp offsets after a patch without re&#45;reversing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786112-remapping-il2cpp-offsets-patch-re-reversing.html)|`2026-12-06 02:23:00`|`ROB RUN`|
