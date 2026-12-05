@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[i am looking for a hvh cheat for cs source v95](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/786204-am-looking-hvh-cheat-cs-source-v95.html)|`2026-12-06 06:30:00`|`CounterStrike Source`|
+|[Where Winds Meet &#124; Lua Script/s](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/730963-winds-meet-lua-script.html)|`2026-12-06 06:29:00`|`Other MMORPG and Strategy`|
+|[Deadlock Dumper &#45; Offsets, Schemas, Interfaces, Sigs, VPK &#124; Offline/Zero&#45;Inject](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/785329-deadlock-dumper-offsets-schemas-interfaces-sigs-vpk-offline-zero-inject.html)|`2026-12-06 06:27:00`|`Deadlock`|
+|[Chivalry 2 pak loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/776404-chivalry-2-pak-loader.html)|`2026-12-06 06:26:00`|`Other FPS Games`|
+|[playdeception &#45; GMODHook](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/782381-playdeception-gmodhook.html)|`2026-12-06 06:21:00`|`Garry's Mod`|
 |[EAC&#45;EOS Emulator / Proxy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/774464-eac-eos-emulator-proxy.html)|`2026-12-06 05:37:00`|`Anti-Cheat Research`|
 |[Im done after todays update 2&#46;12&#46;26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785404-im-todays-update-2-12-26-a.html)|`2026-12-06 05:36:00`|`ROB RUN`|
 |[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-06 05:29:00`|`Escape from Tarkov`|
