@@ -39,6 +39,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ASSR perfect ext skinchange &#43; knife](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/785728-assr-perfect-ext-skinchange-knife.html)|`2026-12-05 15:27:00`|`Counter-Strike 2`|
+|[State of vac live](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/785830-vac-live.html)|`2026-12-05 15:13:00`|`Counter-Strike 2`|
+|[Rust Cheat That Works UD For Now](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/780644-rust-cheat-ud.html)|`2026-12-05 15:06:00`|`Rust`|
 |[Rob Run Reason for your spoofer not working&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/half-life/785712-rob-run-reason-spoofer.html)|`2026-12-05 14:20:00`|`Half Life`|
 |[DayZ Bible](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/774987-dayz-bible.html)|`2026-12-05 14:11:00`|`DayZ SA`|
 |[RobRun Identifiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785563-robrun-identifiers.html)|`2026-12-05 13:37:00`|`ROB RUN`|
