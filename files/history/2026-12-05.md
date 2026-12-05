@@ -39,6 +39,7 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[DETECT&#46;AC FIVEM AC SOURCE &#124; By Chris x LSD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/786086-detect-ac-fivem-ac-source-chris-lsd.html)|`2026-12-05 18:40:00`|`Grand Theft Auto V`|
 |[VeoxDMA Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/780960-veoxdma-rob-run.html)|`2026-12-05 18:36:00`|`ROB RUN`|
 |[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2026-12-05 18:31:00`|`Counter-Strike 2`|
 |[ROB RUN Internal &#124; Build&#43; Source Code updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786083-rob-run-internal-build-source-code-updated.html)|`2026-12-05 18:27:00`|`ROB RUN`|
