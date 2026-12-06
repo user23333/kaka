@@ -31,6 +31,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SmmMem &#45; Driverless Windows Memory Access Through SMM](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html)|`2026-12-06 19:27:00`|`Anti-Cheat Research`|
+|[Demonologist Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/732561-demonologist-internal.html)|`2026-12-06 19:22:00`|`Other Games`|
+|[Need recommendations](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/786226-recommendations.html)|`2026-12-06 19:19:00`|`Rust`|
+|[Marvel Rivals Parallax](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/775506-marvel-rivals-parallax.html)|`2026-12-06 19:19:00`|`Marvel Rivals`|
+|[External FreeCam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786285-external-freecam.html)|`2026-12-06 19:19:00`|`ROB RUN`|
+|[ocean robrun DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784741-ocean-robrun-dma.html)|`2026-12-06 19:09:00`|`ROB RUN`|
 |[how to get offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786280-offsets.html)|`2026-12-06 17:59:00`|`ROB RUN`|
 |[Help regarding visuals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/784823-help-regarding-visuals.html)|`2026-12-06 17:45:00`|`ARC Raiders`|
 |[force hitbox override? /help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/784724-force-hitbox-override-help.html)|`2026-12-06 17:41:00`|`Rust`|
