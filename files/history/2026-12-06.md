@@ -31,6 +31,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-06 17:30:00`|`Overwatch`|
+|[theHunter COTW &#45; Organ positions via skin weights & zero&#45;table ballistics](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/779933-thehunter-cotw-organ-positions-via-skin-weights-zero-table-ballistics.html)|`2026-12-06 17:13:00`|`Other FPS Games`|
+|[BF1 BFV HWID Ban?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-1-a/784662-bf1-bfv-hwid-ban.html)|`2026-12-06 17:04:00`|`Battlefield 1`|
+|[Battlefield 1 cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-1-a/758674-battlefield-1-cheat.html)|`2026-12-06 17:01:00`|`Battlefield 1`|
 |[MW4 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786273-mw4-dma.html)|`2026-12-06 16:33:00`|`Call of Duty: Black Ops 7`|
 |[Help me learn how to reverse anti&#45;cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/782501-help-learn-reverse-anti-cheat.html)|`2026-12-06 16:27:00`|`General Programming and Reversing`|
 |[CS2 Gamers&#45;Club ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/786272-cs2-gamers-club-esp.html)|`2026-12-06 16:16:00`|`Counter-Strike 2`|
