@@ -31,6 +31,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[how to get offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786280-offsets.html)|`2026-12-06 17:59:00`|`ROB RUN`|
+|[Help regarding visuals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/784823-help-regarding-visuals.html)|`2026-12-06 17:45:00`|`ARC Raiders`|
+|[force hitbox override? /help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/784724-force-hitbox-override-help.html)|`2026-12-06 17:41:00`|`Rust`|
 |[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-06 17:30:00`|`Overwatch`|
 |[theHunter COTW &#45; Organ positions via skin weights & zero&#45;table ballistics](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/779933-thehunter-cotw-organ-positions-via-skin-weights-zero-table-ballistics.html)|`2026-12-06 17:13:00`|`Other FPS Games`|
 |[BF1 BFV HWID Ban?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-1-a/784662-bf1-bfv-hwid-ban.html)|`2026-12-06 17:04:00`|`Battlefield 1`|
