@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ROB RUN &#124; NO&#45;RECOIL &#124; LOGITECH G HUB MACRO &#124; PERFECT RECOIL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783222-rob-run-recoil-logitech-hub-macro-perfect-recoil.html)|`2026-12-06 11:26:00`|`ROB RUN`|
+|[&#91;Request&#93; SDK dump for Steam CL&#45;1458797 &#40;Nov&#45;25&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/785608-request-sdk-dump-steam-cl-1458797-nov-25-a.html)|`2026-12-06 11:16:00`|`ARC Raiders`|
+|[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-06 11:14:00`|`Call of Duty: Black Ops 7`|
+|[Aqueline &#124; x64 &#124; Undetectable](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/757460-aqueline-x64-undetectable.html)|`2026-12-06 11:10:00`|`Garry's Mod`|
+|[Rob Run &#45; Shared memory driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784250-rob-run-shared-memory-driver.html)|`2026-12-06 11:10:00`|`ROB RUN`|
 |[Farlight External Updated&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/749122-farlight-external-updated.html)|`2026-12-06 10:20:00`|`Farlight 84`|
 |[Rust Engine](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/785349-rust-engine.html)|`2026-12-06 10:19:00`|`Rust`|
 |[RR Studio &#124; ROB RUN External & Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783647-rr-studio-rob-run-external-internal.html)|`2026-12-06 10:15:00`|`ROB RUN`|
