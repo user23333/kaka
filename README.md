@@ -29,6 +29,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[can anyone help me for spoof](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786366-help-spoof.html)|`2026-12-07 05:36:00`|`ROB RUN`|
+|[TinkerScripts &#124; YimMenuV2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/772902-tinkerscripts-yimmenuv2.html)|`2026-12-07 05:21:00`|`Grand Theft Auto V`|
+|[Understanding How Client&#45;Side Scripts Can Influence Server&#45;Side Behavior in Roblox](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/786365-understanding-client-scripts-influence-server-behavior-roblox.html)|`2026-12-07 05:02:00`|`Roblox`|
+|[What Are the Actual Limitations of Roblox Executors?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/786363-actual-limitations-roblox-executors.html)|`2026-12-07 05:00:00`|`Roblox`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-07 04:34:00`|`Other FPS Games`|
 |[rise bug / pixelsurf](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/786080-rise-bug-pixelsurf.html)|`2026-12-07 04:34:00`|`Counter-Strike 2`|
 |[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-07 04:30:00`|`Marvel Rivals`|
