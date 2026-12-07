@@ -34,6 +34,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How do you even update the cheat when the game updates ? &#40;offsets and stuff&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/782188-update-cheat-game-updates-offsets-stuff.html)|`2026-12-07 12:32:00`|`Forum General`|
+|[Rextra ROBRUN DMA Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785344-rextra-robrun-dma-source.html)|`2026-12-07 12:31:00`|`ROB RUN`|
+|[VeoxDMA Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/780960-veoxdma-rob-run.html)|`2026-12-07 12:28:00`|`ROB RUN`|
+|[ROS D3D — W2S Wallhack & Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/ros-releases/783146-ros-d3d-w2s-wallhack-aimbot.html)|`2026-12-07 12:24:00`|`RoS Releases`|
+|[TF2 botox &#124; movement cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/781252-tf2-botox-movement-cheat.html)|`2026-12-07 12:21:00`|`Team Fortress 2`|
 |[no hesi no Collision cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/781241-hesi-collision-cheat.html)|`2026-12-07 11:29:00`|`Other Games`|
 |[Understanding bootkit against BattlEye &#40;GTAV Enhanced&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786299-understanding-bootkit-battleye-gtav-enhanced.html)|`2026-12-07 11:02:00`|`Anti-Cheat Research`|
 |[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-07 10:53:00`|`ROB RUN`|
