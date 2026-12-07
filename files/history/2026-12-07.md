@@ -34,6 +34,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Byoass CIS Region Lock](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/785545-byoass-cis-region-lock.html)|`2026-12-07 15:25:00`|`Escape from Tarkov`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-07 15:22:00`|`Grand Theft Auto VI`|
+|[POLYGON cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786322-polygon-cheat.html)|`2026-12-07 15:22:00`|`Other FPS Games`|
+|[AraOps v2 &#45; BO2 pluto ZM &#43; MP &#45; internal cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-2-a/786422-araops-v2-bo2-pluto-zm-mp-internal-cheat.html)|`2026-12-07 15:21:00`|`Call of Duty: Black Ops 2`|
+|[NiceTrainer Ultimate &#91;BETA&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/772424-nicetrainer-ultimate-beta.html)|`2026-12-07 15:11:00`|`Payday 2`|
 |[BO2 Plutonium Ara&#95;blops2 &#43; source &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-2-a/765913-bo2-plutonium-ara_blops2-source-injector.html)|`2026-12-07 14:31:00`|`Call of Duty: Black Ops 2`|
 |[Can't inject into Plutonium anymore](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-2-a/782773-cant-inject-plutonium-anymore.html)|`2026-12-07 14:25:00`|`Call of Duty: Black Ops 2`|
 |[WT/OPS &#124; WoT Blitz Steam cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777837-wt-ops-wot-blitz-steam-cheat.html)|`2026-12-07 14:22:00`|`Other MMORPG and Strategy`|
