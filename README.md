@@ -34,6 +34,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RWND&#46;gg &#45; Shadow legacy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786208-rwnd-gg-shadow-legacy.html)|`2026-12-07 09:37:00`|`Rainbow Six Siege`|
+|[Warthunder SLOP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784024-warthunder-slop.html)|`2026-12-07 09:25:00`|`Other MMORPG and Strategy`|
+|[BOCW Internal &#45;2D ESP &#43; Aimbot &#45; Only Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/767457-bocw-internal-2d-esp-aimbot-steam.html)|`2026-12-07 09:06:00`|`Call of Duty: Black Ops Cold War`|
+|[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-07 08:57:00`|`Wardogs`|
+|[EAC &#40;EOS&#41; HWID ban not lifting after full identity spoof &#45; what am I missing?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786400-eac-eos-hwid-ban-lifting-identity-spoof-am-missing.html)|`2026-12-07 08:57:00`|`ROB RUN`|
+|[umbra &#45; external esp/skeleton/aimbot/triggerbot &#43; optional kernal module mode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/770676-umbra-external-esp-skeleton-aimbot-triggerbot-optional-kernal-module-mode.html)|`2026-12-07 08:54:00`|`THE FINALS`|
 |[&#91;Linux/x64&#93; Yet another lua/script enforcer bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/786203-linux-x64-lua-script-enforcer-bypass.html)|`2026-12-07 08:33:00`|`Garry's Mod`|
 |[Rob Run Spoofers Discussion](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786399-rob-run-spoofers-discussion.html)|`2026-12-07 08:28:00`|`ROB RUN`|
 |[ROB RUN Internal &#124; Build&#43; Source Code updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786083-rob-run-internal-build-source-code-updated.html)|`2026-12-07 08:26:00`|`ROB RUN`|
