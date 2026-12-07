@@ -35,6 +35,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Nulvex Internal x86/x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/775615-nulvex-internal-x86-x64.html)|`2026-12-07 22:35:00`|`Garry's Mod`|
+|[GMod x64 Lua trainer: Anti&#45;Aim cmd angles leak into rendered camera](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/779607-gmod-x64-lua-trainer-anti-aim-cmd-angles-leak-rendered-camera.html)|`2026-12-07 22:33:00`|`Garry's Mod`|
+|[Dumper&#45;7 &#45; A universal, automatic Unreal Engine SDK Generator for UE4 and UE5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unreal-engine-4-a/594092-dumper-7-universal-automatic-unreal-engine-sdk-generator-ue4-ue5.html)|`2026-12-07 22:32:00`|`Unreal Engine 4`|
+|[7 Days To Die Internal 3&#46;0 Update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/776992-7-days-die-internal-3-0-update.html)|`2026-12-07 22:12:00`|`Other FPS Games`|
+|[Current EAC tiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786459-current-eac-tiers.html)|`2026-12-07 22:03:00`|`ROB RUN`|
 |[NOTCORE / Internal &#40;Rob Run internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786436-notcore-internal-rob-run-internal.html)|`2026-12-07 21:32:00`|`ROB RUN`|
 |[BTD6 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/775368-btd6-internal.html)|`2026-12-07 21:27:00`|`Unity`|
 |[Rainbow Six Siege Recoil Control &#43; Macros &#40;probably detected&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786178-rainbow-six-siege-recoil-control-macros-probably-detected.html)|`2026-12-07 21:14:00`|`Rainbow Six Siege`|
