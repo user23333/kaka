@@ -13,6 +13,7 @@
 |16|[Rob run Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785030-rob-run-spoofer.html)|`2026-12-07 01:37:56`|`rob-run`|
 |16|[&#40;UPDATED&#41;😘😘😘😘 Carspoofer for robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785458-updated-carspoofer-robrun.html)|`2026-12-07 03:16:30`|`rob-run`|
 |40|[Deobfuscating Battleye &#40;LarpDefender&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785445-deobfuscating-battleye-larpdefender.html)|`2026-12-07 04:37:54`|`anti-cheat-research`|
+|55|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-07 20:38:28`|`other-mmorpg-and-strategy`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -34,6 +35,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Brownie &#45; Realm of The Mad God Modded Client](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/769179-brownie-realm-mad-god-modded-client.html)|`2026-12-07 20:29:00`|`Other MMORPG and Strategy`|
+|[Has anyone succeeded spoofing rr ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786443-succeeded-spoofing-rr.html)|`2026-12-07 19:13:00`|`ROB RUN`|
+|[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-07 19:12:00`|`Anti-Cheat Research`|
+|[FSL: local GTAO saves](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/616977-fsl-local-gtao-saves.html)|`2026-12-07 19:07:00`|`Grand Theft Auto V`|
 |[Risk of Rain 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/669262-risk-rain-2-a.html)|`2026-12-07 18:25:00`|`Unity`|
 |[Bloodstrike steam py offset patterns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786438-bloodstrike-steam-py-offset-patterns.html)|`2026-12-07 17:57:00`|`Other FPS Games`|
 |[HWID Spoofer for LINUX](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786437-hwid-spoofer-linux.html)|`2026-12-07 17:47:00`|`Anti-Cheat Research`|
