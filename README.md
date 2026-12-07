@@ -34,6 +34,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[BO2 Plutonium Ara&#95;blops2 &#43; source &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-2-a/765913-bo2-plutonium-ara_blops2-source-injector.html)|`2026-12-07 14:31:00`|`Call of Duty: Black Ops 2`|
+|[Can't inject into Plutonium anymore](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-2-a/782773-cant-inject-plutonium-anymore.html)|`2026-12-07 14:25:00`|`Call of Duty: Black Ops 2`|
+|[WT/OPS &#124; WoT Blitz Steam cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777837-wt-ops-wot-blitz-steam-cheat.html)|`2026-12-07 14:22:00`|`Other MMORPG and Strategy`|
+|[RobRun emu work but kicked after 10 minutes ??](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786288-robrun-emu-kicked-10-minutes.html)|`2026-12-07 14:22:00`|`ROB RUN`|
+|[Secure Boot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/785071-secure-boot.html)|`2026-12-07 14:20:00`|`Call of Duty: Black Ops 7`|
+|[kdmapper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786418-kdmapper.html)|`2026-12-07 14:12:00`|`Anti-Cheat Research`|
 |[The Last Of Us 2 / Twelve Weeks ESP & Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/784918-2-twelve-weeks-esp-aimbot.html)|`2026-12-07 13:25:00`|`Other Games`|
 |[Gorebox Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/716525-gorebox-internal-cheat.html)|`2026-12-07 13:17:00`|`Other FPS Games`|
 |[chatgpt tried to stop my abliterated models from researching anticheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786196-chatgpt-tried-stop-abliterated-models-researching-anticheat.html)|`2026-12-07 12:57:00`|`Anti-Cheat Research`|
