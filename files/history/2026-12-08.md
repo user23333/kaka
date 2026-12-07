@@ -24,9 +24,27 @@
 |2|[Frontier Companion Source Code](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60224)|`2026-12-08 00:38:36`|
 |1|[CargoHunters](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60223)|`2026-12-08 00:38:36`|
 |2|[td2external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60222)|`2026-12-08 00:38:36`|
+|2|[Force Skills&#40;menu&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60252)|`2026-12-08 01:38:51`|
+|1|[EvNr Quick Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60251)|`2026-12-08 01:38:51`|
+|1|[full sdk pubg](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60250)|`2026-12-08 01:38:51`|
+|4|[mw4 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60248)|`2026-12-08 01:38:51`|
+|130|[Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60243)|`2026-12-08 01:38:51`|
+|2|[NeoHax](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60240)|`2026-12-08 01:38:51`|
+|1|[tcm&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60239)|`2026-12-08 01:38:51`|
+|3|[Chedule1&#95;Injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60237)|`2026-12-08 01:38:51`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Force Skills](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/782248-force-skills.html)|`2026-12-08 01:38:00`|`Payday 2`|
+|[Fully working spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786219-spoofer.html)|`2026-12-08 01:38:00`|`ROB RUN`|
+|[can anyone help me for spoof](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786366-help-spoof.html)|`2026-12-08 01:38:00`|`ROB RUN`|
+|[GTA VI &#45; EvNr Quick Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/786293-gta-vi-evnr-quick-loader.html)|`2026-12-08 01:38:00`|`Grand Theft Auto VI`|
+|[&#40;UPDATED&#41;😘😘😘😘 Carspoofer for robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785458-updated-carspoofer-robrun.html)|`2026-12-08 01:36:00`|`ROB RUN`|
+|[MW4 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786273-mw4-dma.html)|`2026-12-08 01:32:00`|`Call of Duty: Black Ops 7`|
+|[Looking for a working DLL injector for EAC/BattlEye games on Win11 26100](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786478-looking-dll-injector-eac-battleye-games-win11-26100-a.html)|`2026-12-08 01:31:00`|`Anti-Cheat Research`|
+|[Cold War GSC Mod Menu &#91;The Lucy Menu&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/717858-cold-war-gsc-mod-menu-lucy-menu.html)|`2026-12-08 01:31:00`|`Call of Duty: Black Ops Cold War`|
+|[QCHook](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/quake-champions/784636-playdeception-qchook.html)|`2026-12-08 01:27:00`|`Quake Champions`|
+|[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2026-12-08 01:27:00`|`ROB RUN`|
 |[0 Lerp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/767574-0-lerp.html)|`2026-12-08 00:35:00`|`Team Fortress 2`|
 |[GodKimchi &#45; Left 4 Dead 2 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782978-godkimchi-left-4-dead-2-internal.html)|`2026-12-08 00:35:00`|`Other FPS Games`|
 |[DETECT&#46;AC FIVEM AC SOURCE &#124; By Chris x LSD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/786086-detect-ac-fivem-ac-source-chris-lsd.html)|`2026-12-08 00:34:00`|`Grand Theft Auto V`|
