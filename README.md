@@ -45,6 +45,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Ro](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/half-life/785720-rob-ro.html)|`2026-12-08 03:38:00`|`ROB RUN`|
+|[RR Studio &#124; ROB RUN External & Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783647-rr-studio-rob-run-external-internal.html)|`2026-12-08 03:34:00`|`ROB RUN`|
+|[chatgpt tried to stop my abliterated models from researching anticheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786196-chatgpt-tried-stop-abliterated-models-researching-anticheat.html)|`2026-12-08 03:33:00`|`Anti-Cheat Research`|
+|[how do you guys do raycast](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/779411-guys-raycast.html)|`2026-12-08 03:26:00`|`Overwatch`|
+|[whats the best way to go about making an internal?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786462-whats-internal.html)|`2026-12-08 03:26:00`|`ROB RUN`|
+|[Undetected R6 Injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/678779-undetected-r6-injector.html)|`2026-12-08 03:25:00`|`Rainbow Six Siege`|
+|[ocean robrun DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784741-ocean-robrun-dma.html)|`2026-12-08 03:19:00`|`ROB RUN`|
+|[&#91;STEAM&#93; Terraria 1&#46;4&#46;5&#46;4 Cheat Table](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/738308-steam-terraria-1-4-5-4-cheat-table.html)|`2026-12-08 03:13:00`|`Other Games`|
 |[WarHaX – WarDogs External Cheat &#124; ESP, Memory Aimbot, Silent Aim, Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/781940-warhax-wardogs-external-cheat-esp-memory-aimbot-silent-aim-chams.html)|`2026-12-08 02:38:00`|`Wardogs`|
 |[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-08 02:34:00`|`Anti-Cheat Research`|
 |[NOTCORE / Internal &#40;Rob Run internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786436-notcore-internal-rob-run-internal.html)|`2026-12-08 02:30:00`|`ROB RUN`|
