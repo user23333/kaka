@@ -34,6 +34,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Car Parking Multiplayer 2 &#40;new steam version&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/776056-car-parking-multiplayer-2-steam-version.html)|`2026-12-07 10:35:00`|`Other Games`|
+|[Anyone got Plague Inc offsets? 1&#46;24&#46;0&#46;7](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/776494-plague-inc-offsets-1-24-0-7-a.html)|`2026-12-07 10:31:00`|`Other Games`|
+|[No Man's Sky "Open Skies" Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777882-mans-sky-skies-internal-menu.html)|`2026-12-07 10:13:00`|`Other Games`|
+|[There is any new cheats?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/784871-cheats.html)|`2026-12-07 10:02:00`|`THE FINALS`|
+|[Stop Crying About HWID Bans – Read This Before Creating Another Account](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784044-stop-crying-hwid-bans-read-creating-account.html)|`2026-12-07 09:57:00`|`ROB RUN`|
 |[Nod Menu &#40;Mod Menu&#41; ScriptHookVI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/785339-nod-menu-mod-menu-scripthookvi.html)|`2026-12-07 09:46:00`|`Grand Theft Auto VI`|
 |[RWND&#46;gg &#45; Shadow legacy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786208-rwnd-gg-shadow-legacy.html)|`2026-12-07 09:37:00`|`Rainbow Six Siege`|
 |[Warthunder SLOP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784024-warthunder-slop.html)|`2026-12-07 09:25:00`|`Other MMORPG and Strategy`|
