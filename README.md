@@ -34,6 +34,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[The Last Of Us 2 / Twelve Weeks ESP & Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/784918-2-twelve-weeks-esp-aimbot.html)|`2026-12-07 13:25:00`|`Other Games`|
+|[Gorebox Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/716525-gorebox-internal-cheat.html)|`2026-12-07 13:17:00`|`Other FPS Games`|
+|[chatgpt tried to stop my abliterated models from researching anticheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786196-chatgpt-tried-stop-abliterated-models-researching-anticheat.html)|`2026-12-07 12:57:00`|`Anti-Cheat Research`|
+|[how to get offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786280-offsets.html)|`2026-12-07 12:53:00`|`ROB RUN`|
 |[How do you even update the cheat when the game updates ? &#40;offsets and stuff&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/782188-update-cheat-game-updates-offsets-stuff.html)|`2026-12-07 12:32:00`|`Forum General`|
 |[Rextra ROBRUN DMA Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785344-rextra-robrun-dma-source.html)|`2026-12-07 12:31:00`|`ROB RUN`|
 |[VeoxDMA Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/780960-veoxdma-rob-run.html)|`2026-12-07 12:28:00`|`ROB RUN`|
