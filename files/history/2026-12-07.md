@@ -34,6 +34,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Risk of Rain 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/669262-risk-rain-2-a.html)|`2026-12-07 18:25:00`|`Unity`|
+|[Bloodstrike steam py offset patterns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786438-bloodstrike-steam-py-offset-patterns.html)|`2026-12-07 17:57:00`|`Other FPS Games`|
+|[HWID Spoofer for LINUX](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786437-hwid-spoofer-linux.html)|`2026-12-07 17:47:00`|`Anti-Cheat Research`|
 |[NC&#45;Emulator &#40;Rob Run, EAC emulator&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786435-nc-emulator-rob-run-eac-emulator.html)|`2026-12-07 17:31:00`|`ROB RUN`|
 |[RobRun external &#40;fixed/developing&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783829-robrun-external-fixed-developing.html)|`2026-12-07 17:15:00`|`ROB RUN`|
 |[How do I launch R6 with EAC/BE/UAC disabled?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786430-launch-r6-eac-uac-disabled.html)|`2026-12-07 17:12:00`|`Rainbow Six Siege`|
