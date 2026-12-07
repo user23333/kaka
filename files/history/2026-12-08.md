@@ -11,6 +11,7 @@
 |16|[&#40;UPDATED&#41;😘😘😘😘 Carspoofer for robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785458-updated-carspoofer-robrun.html)|`2026-12-08 00:38:36`|`rob-run`|
 |40|[Deobfuscating Battleye &#40;LarpDefender&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785445-deobfuscating-battleye-larpdefender.html)|`2026-12-08 00:38:36`|`anti-cheat-research`|
 |56|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-08 00:38:36`|`other-mmorpg-and-strategy`|
+|33|[NC&#45;Emulator &#40;Rob Run, EAC emulator&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786435-nc-emulator-rob-run-eac-emulator.html)|`2026-12-08 06:38:32`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -45,6 +46,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-08 06:37:00`|`Deadlock`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-08 06:32:00`|`Escape from Tarkov`|
+|[2026 FXAP 3D Models &#40;&#46;ydr / &#46;ydd&#41; Vertex Buffer Fixer without external APIs?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/786525-2026-fxap-3d-models-ydr-ydd-vertex-buffer-fixer-external-apis.html)|`2026-12-08 06:32:00`|`Alternative Online Mods`|
+|[Rust External Xuro Lite &#40;Updated & Working&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/784061-rust-external-xuro-lite-updated.html)|`2026-12-08 06:30:00`|`Rust`|
+|[Left 4 Dead 2 Bhop Linux Script](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784637-left-4-dead-2-bhop-linux-script.html)|`2026-12-08 06:29:00`|`Other FPS Games`|
+|[GTA IV &#45; Port for Windows](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/783388-gta-iv-port-windows.html)|`2026-12-08 06:28:00`|`Grand Theft Auto VI`|
+|[Dark RUN &#40;ROB RUN&#41; — Full ESP, Aim &#43; Skeleton &#124; External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781280-dark-run-rob-run-esp-aim-skeleton-external.html)|`2026-12-08 06:27:00`|`ROB RUN`|
+|[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-08 06:24:00`|`Other FPS Games`|
 |[Fo 76 menu Src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/746449-fo-76-menu-src.html)|`2026-12-08 05:34:00`|`Other FPS Games`|
 |[Deobfucsated FiniAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/786353-deobfucsated-finiac.html)|`2026-12-08 05:31:00`|`Alternative Online Mods`|
 |[hello im newbie](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/786294-hello-im-newbie.html)|`2026-12-08 05:28:00`|`Introductions`|
