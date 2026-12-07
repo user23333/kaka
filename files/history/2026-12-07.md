@@ -34,6 +34,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ArkhanImpact &#45; Genshin Cheetos](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/genshin-impact/783186-arkhanimpact-genshin-cheetos.html)|`2026-12-07 16:36:00`|`Genshin Impact`|
+|[Anything for Wow Forever ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/780028-wow-forever.html)|`2026-12-07 16:31:00`|`World of Warcraft`|
+|[The Texas Chainsaw Massacre DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786184-texas-chainsaw-massacre-dma.html)|`2026-12-07 15:58:00`|`Other FPS Games`|
 |[Byoass CIS Region Lock](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/785545-byoass-cis-region-lock.html)|`2026-12-07 15:25:00`|`Escape from Tarkov`|
 |[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-07 15:22:00`|`Grand Theft Auto VI`|
 |[POLYGON cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786322-polygon-cheat.html)|`2026-12-07 15:22:00`|`Other FPS Games`|
