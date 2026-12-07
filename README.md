@@ -34,6 +34,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[no hesi no Collision cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/781241-hesi-collision-cheat.html)|`2026-12-07 11:29:00`|`Other Games`|
+|[Understanding bootkit against BattlEye &#40;GTAV Enhanced&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786299-understanding-bootkit-battleye-gtav-enhanced.html)|`2026-12-07 11:02:00`|`Anti-Cheat Research`|
+|[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-07 10:53:00`|`ROB RUN`|
 |[Car Parking Multiplayer 2 &#40;new steam version&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/776056-car-parking-multiplayer-2-steam-version.html)|`2026-12-07 10:35:00`|`Other Games`|
 |[Anyone got Plague Inc offsets? 1&#46;24&#46;0&#46;7](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/776494-plague-inc-offsets-1-24-0-7-a.html)|`2026-12-07 10:31:00`|`Other Games`|
 |[No Man's Sky "Open Skies" Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777882-mans-sky-skies-internal-menu.html)|`2026-12-07 10:13:00`|`Other Games`|
