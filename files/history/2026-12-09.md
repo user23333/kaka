@@ -27,6 +27,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ocean robrun DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784741-ocean-robrun-dma.html)|`2026-12-09 05:37:00`|`ROB RUN`|
+|[EXTERNAL RobRun Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/780973-external-robrun-cheat.html)|`2026-12-09 05:27:00`|`ROB RUN`|
+|[Orbit Spoofer &#45; ROB RUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784927-orbit-spoofer-rob-run.html)|`2026-12-09 05:26:00`|`ROB RUN`|
+|[RuneScape: Dragonwilds Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/runescape/781369-runescape-dragonwilds-internal.html)|`2026-12-09 05:25:00`|`RuneScape`|
+|[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-09 05:25:00`|`Anti-Cheat Research`|
+|[ROB RUN Internal &#124; Build&#43; Source Code updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786083-rob-run-internal-build-source-code-updated.html)|`2026-12-09 05:25:00`|`ROB RUN`|
 |[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-09 04:36:00`|`Counter-Strike 2 Releases`|
 |[STB DMA — ROB RUN External &#124; Read&#45;Only, VisCheck, Aimbot, Loot & Base ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786487-stb-dma-rob-run-external-read-vischeck-aimbot-loot-base-esp.html)|`2026-12-09 04:33:00`|`ROB RUN`|
 |[PhasmoMenu By PappyG](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/485776-phasmomenu-pappyg.html)|`2026-12-09 04:33:00`|`Phasmophobia`|
