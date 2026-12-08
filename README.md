@@ -43,9 +43,23 @@
 |2|[StackUp v1&#46;5&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60269)|`2026-12-08 02:38:21`|
 |1|[ProxyInterceptor&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60268)|`2026-12-08 02:38:21`|
 |3|[DungeonDefenders&#45;0&#46;1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60267)|`2026-12-08 02:38:21`|
+|1|[LonelyCheat&#45;L4D2&#45;Beta0&#46;1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60305)|`2026-12-08 18:38:27`|
+|5|[Release: Il2cpp dumper for RobRun ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60303)|`2026-12-08 18:38:27`|
+|6|[SOURCE: Il2cpp dumper for RobRun ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60302)|`2026-12-08 18:38:27`|
+|2|[AbioticCheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60301)|`2026-12-08 18:38:27`|
+|2|[AraOps v2&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60300)|`2026-12-08 18:38:27`|
+|4|[Begeerte&#45;ASA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60299)|`2026-12-08 18:38:27`|
+|1|[BL4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60298)|`2026-12-08 18:38:27`|
+|2|[Deep Rock Galactic](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60297)|`2026-12-08 18:38:27`|
+|1|[Mambo&#45;DumperV0&#46;0&#46;1&#45;EFT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60295)|`2026-12-08 18:38:27`|
+|2|[DawnOfWar4Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60294)|`2026-12-08 18:38:27`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How to dump Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786580-dump-rob-run.html)|`2026-12-08 18:23:00`|`ROB RUN`|
+|[Lonely Cheat &#45; L4D2, Legit Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781872-lonely-cheat-l4d2-legit-cheat.html)|`2026-12-08 18:14:00`|`Other FPS Games`|
+|[Battlefield 1 cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-1-a/758674-battlefield-1-cheat.html)|`2026-12-08 18:11:00`|`Battlefield 1`|
+|[Abiotic Factor Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780722-abiotic-factor-cheat.html)|`2026-12-08 18:03:00`|`Other FPS Games`|
 |[Rob Run full dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781990-rob-run-dump.html)|`2026-12-08 17:36:00`|`ROB RUN`|
 |[NiceTrainer Ultimate &#91;BETA&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/772424-nicetrainer-ultimate-beta.html)|`2026-12-08 17:12:00`|`Payday 2`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-08 15:37:00`|`Other FPS Games`|
