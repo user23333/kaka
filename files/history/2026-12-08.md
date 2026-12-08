@@ -46,6 +46,7 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Borderlands 4 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782137-borderlands-4-internal.html)|`2026-12-08 14:04:00`|`Other FPS Games`|
 |[I've hit a plateau in making a cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/765284-ive-hit-plateau-cheat.html)|`2026-12-08 13:30:00`|`Other Games`|
 |[DMA ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786565-dma-robrun.html)|`2026-12-08 12:26:00`|`ROB RUN`|
 |[RWND &#45; Shadow legacy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786208-rwnd-shadow-legacy.html)|`2026-12-08 12:20:00`|`Rainbow Six Siege`|
