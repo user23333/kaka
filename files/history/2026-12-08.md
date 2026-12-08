@@ -46,6 +46,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Does EAC care about a pure usermode ESP overlay?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786539-eac-care-pure-usermode-esp-overlay.html)|`2026-12-08 08:38:00`|`Apex Legends`|
+|[Rematch Goalkeeper script?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/743899-rematch-goalkeeper-script.html)|`2026-12-08 08:37:00`|`Other Games`|
+|[Chess&#46;com Cheat ImGui Overlay&#43;Stockfish 19](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773545-chess-com-cheat-imgui-overlay-stockfish-19-a.html)|`2026-12-08 08:32:00`|`Other Games`|
+|[&#91;NeoHax&#93; Banana Shooter Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786206-neohax-banana-shooter-internal.html)|`2026-12-08 08:32:00`|`Other FPS Games`|
+|[Warzone DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/772813-warzone-dma.html)|`2026-12-08 08:30:00`|`Call of Duty: Black Ops 7`|
+|[Member of the Month &#45; December 2026](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/member-of-the-month/785163-month-december-2026-a.html)|`2026-12-08 08:16:00`|`Member of the Month`|
+|[Does anyone have updated offsets for Rob Run?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786533-updated-offsets-rob-run.html)|`2026-12-08 07:58:00`|`ROB RUN`|
 |[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-08 07:31:00`|`Overwatch`|
 |[Shampis&#45;COD &#124; BO7 External &#40;AIM, ESP, PREDICTTION&#46;&#46;&#46;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/731919-shampis-cod-bo7-external-aim-esp-predicttion.html)|`2026-12-08 07:21:00`|`Call of Duty: Black Ops 7`|
 |[ROB RUN CLEANER &#43; SRC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786168-rob-run-cleaner-src.html)|`2026-12-08 07:15:00`|`ROB RUN`|
