@@ -58,6 +58,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[how to get offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786280-offsets.html)|`2026-12-08 22:35:00`|`ROB RUN`|
+|[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2026-12-08 22:33:00`|`ARC Raiders`|
+|[Full IDA Analysis Structure](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786540-ida-analysis-structure.html)|`2026-12-08 22:29:00`|`ROB RUN`|
+|[Orbit Spoofer &#45; ROB RUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784927-orbit-spoofer-rob-run.html)|`2026-12-08 22:28:00`|`ROB RUN`|
+|[NMRiH2 Updated Overlay Build Necrosis&#43;496569](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777538-nmrih2-updated-overlay-build-necrosis-496569-a.html)|`2026-12-08 22:23:00`|`Other FPS Games`|
 |[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-08 21:08:00`|`Other FPS Games`|
 |[The Texas Chainsaw Massacre DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786184-texas-chainsaw-massacre-dma.html)|`2026-12-08 21:00:00`|`Other FPS Games`|
 |[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-08 20:29:00`|`Rainbow Six Siege`|
