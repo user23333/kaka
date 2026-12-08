@@ -46,6 +46,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Remnant 2 WIP &#40;Vibe Coded&#41; &#45; Worth Polishing & Releasing?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/785350-remnant-2-wip-vibe-coded-worth-polishing-releasing.html)|`2026-12-08 10:29:00`|`Other FPS Games`|
+|[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785244-hwid-spoofer.html)|`2026-12-08 10:27:00`|`ROB RUN`|
+|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-08 10:23:00`|`Other MMORPG and Strategy`|
+|[BO3Z Toolbox Overlay &#45; Aimbot, ESP, Radar & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-3-a/784110-bo3z-toolbox-overlay-aimbot-esp-radar.html)|`2026-12-08 10:23:00`|`Call of Duty: Black Ops 3`|
+|[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2026-12-08 10:17:00`|`Other FPS Games`|
 |[spoofing help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786542-spoofing-help.html)|`2026-12-08 09:59:00`|`ROB RUN`|
 |[How to play VET servers on Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786555-play-vet-servers-rob-run.html)|`2026-12-08 09:58:00`|`ROB RUN`|
 |[GTA VI Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/782733-gta-vi-reversal-structs-offsets.html)|`2026-12-08 09:56:00`|`Grand Theft Auto VI`|
