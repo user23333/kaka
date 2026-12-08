@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SimpleM &#45; FiveM External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/740359-simplem-fivem-external-cheat.html)|`2026-12-09 03:36:00`|`Alternative Online Mods`|
+|[Warzone DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/772813-warzone-dma.html)|`2026-12-09 03:32:00`|`Call of Duty: Black Ops 7`|
+|[ROB RUN &#124; NO&#45;RECOIL &#124; LOGITECH G HUB MACRO &#124; PERFECT RECOIL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783222-rob-run-recoil-logitech-hub-macro-perfect-recoil.html)|`2026-12-09 03:27:00`|`ROB RUN`|
+|[Battlefield 1 DMA cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-1-a/782971-battlefield-1-dma-cheat.html)|`2026-12-09 03:22:00`|`Battlefield 1`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-09 03:21:00`|`Other FPS Games`|
+|[Current EAC tiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786459-current-eac-tiers.html)|`2026-12-09 03:20:00`|`ROB RUN`|
+|[&#40;UPDATED&#41;😘😘😘😘 Carspoofer for robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785458-updated-carspoofer-robrun.html)|`2026-12-09 03:15:00`|`ROB RUN`|
 |[TinkerScripts &#124; YimMenuV2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/772902-tinkerscripts-yimmenuv2.html)|`2026-12-09 02:36:00`|`Grand Theft Auto V`|
 |[MSC BlackCat1&#46;sys Grap/NGS Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/778263-msc-blackcat1-sys-grap-ngs-bypass.html)|`2026-12-09 02:35:00`|`Maple Story`|
 |[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-09 02:35:00`|`Other FPS Games`|
