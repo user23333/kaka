@@ -12,6 +12,7 @@
 |40|[Deobfuscating Battleye &#40;LarpDefender&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785445-deobfuscating-battleye-larpdefender.html)|`2026-12-08 00:38:36`|`anti-cheat-research`|
 |56|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-08 00:38:36`|`other-mmorpg-and-strategy`|
 |33|[NC&#45;Emulator &#40;Rob Run, EAC emulator&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786435-nc-emulator-rob-run-eac-emulator.html)|`2026-12-08 06:38:32`|`rob-run`|
+|19|[ROB RUN CLEANER &#43; SRC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786168-rob-run-cleaner-src.html)|`2026-12-08 19:38:27`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -53,9 +54,11 @@
 |2|[Deep Rock Galactic](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60297)|`2026-12-08 18:38:27`|
 |1|[Mambo&#45;DumperV0&#46;0&#46;1&#45;EFT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60295)|`2026-12-08 18:38:27`|
 |2|[DawnOfWar4Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60294)|`2026-12-08 18:38:27`|
+|4|[Brawlhalla Dumper V1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60306)|`2026-12-08 19:38:27`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rextra ROBRUN DMA Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785344-rextra-robrun-dma-source.html)|`2026-12-08 19:31:00`|`ROB RUN`|
 |[How to dump Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786580-dump-rob-run.html)|`2026-12-08 18:23:00`|`ROB RUN`|
 |[Lonely Cheat &#45; L4D2, Legit Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781872-lonely-cheat-l4d2-legit-cheat.html)|`2026-12-08 18:14:00`|`Other FPS Games`|
 |[Battlefield 1 cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-1-a/758674-battlefield-1-cheat.html)|`2026-12-08 18:11:00`|`Battlefield 1`|
