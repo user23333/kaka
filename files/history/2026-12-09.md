@@ -11,6 +11,7 @@
 |63|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-09 00:38:54`|`other-mmorpg-and-strategy`|
 |40|[Deobfuscating Battleye &#40;LarpDefender&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785445-deobfuscating-battleye-larpdefender.html)|`2026-12-09 00:38:54`|`anti-cheat-research`|
 |19|[ROB RUN CLEANER &#43; SRC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786168-rob-run-cleaner-src.html)|`2026-12-09 00:38:54`|`rob-run`|
+|31|[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-09 07:38:41`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How to prevent AC Cross User Signature?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786673-prevent-ac-cross-user-signature.html)|`2026-12-09 07:32:00`|`Anti-Cheat Research`|
+|[TBH: Task Bar Hero CT &#91;September v1&#46;2&#46;8&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773996-tbh-task-bar-hero-ct-september-v1-2-8-a.html)|`2026-12-09 07:28:00`|`Other Games`|
+|[Need recommendations](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/786226-recommendations.html)|`2026-12-09 07:14:00`|`Rust`|
+|[AION 2 — External ESP & Gathering](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777963-aion-2-external-esp-gathering.html)|`2026-12-09 07:13:00`|`Other MMORPG and Strategy`|
+|[Instant Reveal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786682-instant-reveal.html)|`2026-12-09 07:09:00`|`ROB RUN`|
 |[EFT MetadataDecrypt Gui](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/781759-eft-metadatadecrypt-gui.html)|`2026-12-09 06:36:00`|`Escape from Tarkov`|
 |[Need Game Dump&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/785297-game-dump.html)|`2026-12-09 06:36:00`|`HELLDIVERS 2`|
 |[Call of Duty: Black Ops Cold War Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/421778-call-duty-black-ops-cold-war-reversal-structs-offsets.html)|`2026-12-09 06:21:00`|`Call of Duty: Black Ops Cold War`|
