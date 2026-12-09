@@ -28,6 +28,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[BlueChiv&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786718-bluechiv-exe.html)|`2026-12-09 10:37:00`|`Other Games`|
+|[Epic announces EAC Linux V2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/776774-epic-announces-eac-linux-v2.html)|`2026-12-09 10:24:00`|`Anti-Cheat Research`|
+|[NOTCORE / Internal &#40;Rob Run internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786436-notcore-internal-rob-run-internal.html)|`2026-12-09 10:23:00`|`ROB RUN`|
+|[RestedEXP Forever Free 1&#45;60](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/781352-restedexp-forever-free-1-60-a.html)|`2026-12-09 10:21:00`|`World of Warcraft`|
+|[Outlast Trials Tool &#45; Internal Cheat With Auto Inject](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/699404-outlast-trials-tool-internal-cheat-auto-inject.html)|`2026-12-09 10:15:00`|`Other FPS Games`|
+|[Dragonwilds 5&#46;6&#46;1 CE table &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/runescape/786687-dragonwilds-5-6-1-ce-table-external.html)|`2026-12-09 10:12:00`|`RuneScape`|
+|[seo64 &#91;fixed june 26 2026&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/759431-seo64-fixed-june-26-2026-a.html)|`2026-12-09 10:05:00`|`Team Fortress 2`|
+|[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-09 09:46:00`|`Other FPS Games`|
 |[Wardogs Icons](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/773540-wardogs-icons.html)|`2026-12-09 09:25:00`|`Wardogs`|
 |[Help with Xingchi API &#40;GPT&#45;6&#46;1 Sol&#41; integration — Looking for alternatives to Codex C](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-/786705-help-xingchi-api-gpt-6-1-sol-integration-looking-alternatives-codex.html)|`2026-12-09 09:10:00`|`C#`|
 |[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-09 08:37:00`|`Other FPS Games`|
