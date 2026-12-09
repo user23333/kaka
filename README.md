@@ -28,6 +28,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2026-12-09 18:28:00`|`Other MMORPG and Strategy`|
+|[Rob Run Reason for your spoofer not working&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/half-life/785712-rob-run-reason-spoofer.html)|`2026-12-09 18:21:00`|`Half Life`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-09 18:17:00`|`Rust`|
+|[Gigabyte TPM spoof](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/768191-gigabyte-tpm-spoof.html)|`2026-12-09 18:13:00`|`Anti-Cheat Research`|
 |[Pocket TcG Pocket AI Battle Engine](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/android/786760-pocket-tcg-pocket-ai-battle-engine.html)|`2026-12-09 17:29:00`|`Android`|
 |[SCP secret lab global ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780304-scp-secret-lab-global-ban.html)|`2026-12-09 17:08:00`|`Other FPS Games`|
 |[TRACES ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786755-traces-robrun.html)|`2026-12-09 17:07:00`|`ROB RUN`|
