@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Verox FiveM &#91;Enhanced&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/765046-verox-fivem-enhanced.html)|`2026-12-09 16:25:00`|`Alternative Online Mods`|
+|[&#91;Begeerte&#93; ARK Survival Ascended Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786104-begeerte-ark-survival-ascended-internal-cheat.html)|`2026-12-09 16:18:00`|`Other FPS Games`|
+|[Deadlock Dumper &#45; Offsets, Schemas, Interfaces, Sigs, VPK &#124; Offline/Zero&#45;Inject](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/785329-deadlock-dumper-offsets-schemas-interfaces-sigs-vpk-offline-zero-inject.html)|`2026-12-09 16:15:00`|`Deadlock`|
+|[Looking for a Simple and Working Anti&#45;Recoil Solution After the Latest Patch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786471-looking-simple-anti-recoil-solution-patch.html)|`2026-12-09 16:14:00`|`Rainbow Six Siege`|
+|[Rob Run Spoofer/Cleaner/Ext Cheat pack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786736-rob-run-spoofer-cleaner-ext-cheat-pack.html)|`2026-12-09 16:13:00`|`ROB RUN`|
+|[Nenyoo V3 &#124; Free Edition &#124; Free Shopping & Much More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/773057-nenyoo-v3-free-edition-free-shopping.html)|`2026-12-09 16:05:00`|`Grand Theft Auto V`|
 |[Farlight External Updated&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/749122-farlight-external-updated.html)|`2026-12-09 13:37:00`|`Farlight 84`|
 |[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-09 13:28:00`|`Call of Duty: Black Ops 7`|
 |[Warframe Kernel Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/785477-warframe-kernel-cheat.html)|`2026-12-09 13:25:00`|`Other FPS Games`|
