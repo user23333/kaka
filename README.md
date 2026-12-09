@@ -11,6 +11,7 @@
 |67|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-10 00:38:44`|`other-mmorpg-and-strategy`|
 |41|[Deobfuscating Battleye &#40;LarpDefender&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785445-deobfuscating-battleye-larpdefender.html)|`2026-12-10 00:38:44`|`anti-cheat-research`|
 |31|[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-10 00:38:44`|`rob-run`|
+|20|[NOTCORE / Internal &#40;Rob Run internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786436-notcore-internal-rob-run-internal.html)|`2026-12-10 03:38:32`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -33,6 +34,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-10 03:35:00`|`Deadlock`|
+|[PhasmoVision — External Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/780361-phasmovision-external-overlay.html)|`2026-12-10 03:25:00`|`Phasmophobia`|
+|[VASILE &#45; External Roblox Cheat &#40;Aimbot, ESP, Exploits&#41; &#124; Updated for version&#45;6776addb](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/745831-vasile-external-roblox-cheat-aimbot-esp-exploits-updated-version-6776addb.html)|`2026-12-10 03:16:00`|`Roblox`|
+|[SHOWCASE UR CHEAT &#40;WARDOGS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/785494-showcase-ur-cheat-wardogs.html)|`2026-12-10 03:14:00`|`Wardogs`|
+|[RR Studio &#124; ROB RUN External & Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783647-rr-studio-rob-run-external-internal.html)|`2026-12-10 03:13:00`|`ROB RUN`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-10 03:11:00`|`Escape from Tarkov`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-10 02:38:00`|`Other FPS Games`|
 |[Dragonwilds 5&#46;6&#46;1 CE table &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/runescape/786687-dragonwilds-5-6-1-ce-table-external.html)|`2026-12-10 02:35:00`|`RuneScape`|
 |[Gigabyte TPM spoof](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/768191-gigabyte-tpm-spoof.html)|`2026-12-10 02:34:00`|`Anti-Cheat Research`|
