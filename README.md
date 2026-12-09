@@ -24,9 +24,18 @@
 |7|[Mambo&#45;DumperV0&#46;0&#46;3&#45;EFT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60328)|`2026-12-10 00:38:44`|
 |696|[FinalFullytestedIntel&#43;Amd](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60327)|`2026-12-10 00:38:44`|
 |1|[wardogs&#45;icon&#45;font](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60326)|`2026-12-10 00:38:44`|
+|1|[necromancer x64 &#91;AVX2&#93; no network](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60338)|`2026-12-10 01:38:21`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-10 01:35:00`|`Team Fortress 2`|
+|[Rob Rob AC update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786618-rob-rob-ac-update.html)|`2026-12-10 01:34:00`|`ROB RUN`|
+|[MW4 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786273-mw4-dma.html)|`2026-12-10 01:32:00`|`Call of Duty: Black Ops 7`|
+|[The Isle Pak Mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786811-isle-pak-mod.html)|`2026-12-10 01:30:00`|`Other FPS Games`|
+|[Stalzone](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/765194-stalzone.html)|`2026-12-10 01:24:00`|`Other FPS Games`|
+|[Dark RUN &#40;ROB RUN&#41; — Full ESP, Aim &#43; Skeleton &#124; External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781280-dark-run-rob-run-esp-aim-skeleton-external.html)|`2026-12-10 01:23:00`|`ROB RUN`|
+|[Current EAC tiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786459-current-eac-tiers.html)|`2026-12-10 01:22:00`|`ROB RUN`|
+|[PUKEY GODDESS SHOT TRICK &#45; Glass Reveal, God Mode, Unlocks](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786809-pukey-goddess-shot-trick-glass-reveal-god-mode-unlocks.html)|`2026-12-10 01:20:00`|`Other Games`|
 |[Aion2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/726048-aion2-reversal-structs-offsets.html)|`2026-12-10 00:37:00`|`Other MMORPG and Strategy`|
 |[🎯 R6 Recoil Reducer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/730976-r6-recoil-reducer.html)|`2026-12-10 00:37:00`|`Rainbow Six Siege`|
 |[AION 2 — External ESP & Gathering](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777963-aion-2-external-esp-gathering.html)|`2026-12-10 00:36:00`|`Other MMORPG and Strategy`|
