@@ -28,6 +28,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Pocket TcG Pocket AI Battle Engine](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/android/786760-pocket-tcg-pocket-ai-battle-engine.html)|`2026-12-09 17:29:00`|`Android`|
+|[SCP secret lab global ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780304-scp-secret-lab-global-ban.html)|`2026-12-09 17:08:00`|`Other FPS Games`|
+|[TRACES ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786755-traces-robrun.html)|`2026-12-09 17:07:00`|`ROB RUN`|
 |[Verox FiveM &#91;Enhanced&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/765046-verox-fivem-enhanced.html)|`2026-12-09 16:25:00`|`Alternative Online Mods`|
 |[&#91;Begeerte&#93; ARK Survival Ascended Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786104-begeerte-ark-survival-ascended-internal-cheat.html)|`2026-12-09 16:18:00`|`Other FPS Games`|
 |[Deadlock Dumper &#45; Offsets, Schemas, Interfaces, Sigs, VPK &#124; Offline/Zero&#45;Inject](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/785329-deadlock-dumper-offsets-schemas-interfaces-sigs-vpk-offline-zero-inject.html)|`2026-12-09 16:15:00`|`Deadlock`|
