@@ -25,9 +25,20 @@
 |696|[FinalFullytestedIntel&#43;Amd](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60327)|`2026-12-10 00:38:44`|
 |1|[wardogs&#45;icon&#45;font](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60326)|`2026-12-10 00:38:44`|
 |1|[necromancer x64 &#91;AVX2&#93; no network](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60338)|`2026-12-10 01:38:21`|
+|2|[mod&#95;isle](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60344)|`2026-12-10 02:38:43`|
+|5|[Shot Trick Menu for PUKEY GODDESS SHOT TRICK ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60342)|`2026-12-10 02:38:43`|
+|3|[BE&#45;3&#46;2&#45;CU&#45;09&#45;12&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60341)|`2026-12-10 02:38:43`|
+|29|[RobRunCleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60340)|`2026-12-10 02:38:43`|
+|6|[dl&#95;external&#95;extended](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60339)|`2026-12-10 02:38:43`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-10 02:38:00`|`Other FPS Games`|
+|[Dragonwilds 5&#46;6&#46;1 CE table &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/runescape/786687-dragonwilds-5-6-1-ce-table-external.html)|`2026-12-10 02:35:00`|`RuneScape`|
+|[Gigabyte TPM spoof](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/768191-gigabyte-tpm-spoof.html)|`2026-12-10 02:34:00`|`Anti-Cheat Research`|
+|[Warframe Kernel Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/785477-warframe-kernel-cheat.html)|`2026-12-10 02:31:00`|`Other FPS Games`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-10 02:30:00`|`Rust`|
+|[Car Parking Multiplayer 2 &#40;Steam&#41; Cheat Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777684-car-parking-multiplayer-2-steam-cheat-menu.html)|`2026-12-10 02:21:00`|`Other Games`|
 |[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-10 01:35:00`|`Team Fortress 2`|
 |[Rob Rob AC update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786618-rob-rob-ac-update.html)|`2026-12-10 01:34:00`|`ROB RUN`|
 |[MW4 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786273-mw4-dma.html)|`2026-12-10 01:32:00`|`Call of Duty: Black Ops 7`|
