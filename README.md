@@ -36,6 +36,7 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[BlueChiv&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786718-bluechiv-exe.html)|`2026-12-10 17:16:00`|`Other Games`|
 |[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-10 16:31:00`|`Anti-Cheat Research`|
 |[even faster reloading &#40;rapid reload&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/786843-faster-reloading-rapid-reload.html)|`2026-12-10 16:21:00`|`Counter-Strike 2`|
 |[How Does web&#45;based server dumpers work &#40;FiveM & RedM&#41;?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/785380-web-based-server-dumpers-fivem-redm.html)|`2026-12-10 16:05:00`|`Grand Theft Auto V`|
