@@ -36,6 +36,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-10 16:31:00`|`Anti-Cheat Research`|
+|[even faster reloading &#40;rapid reload&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/786843-faster-reloading-rapid-reload.html)|`2026-12-10 16:21:00`|`Counter-Strike 2`|
+|[How Does web&#45;based server dumpers work &#40;FiveM & RedM&#41;?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/785380-web-based-server-dumpers-fivem-redm.html)|`2026-12-10 16:05:00`|`Grand Theft Auto V`|
+|[STB DMA — ROB RUN External &#124; Read&#45;Only, VisCheck, Aimbot, Loot & Base ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786487-stb-dma-rob-run-external-read-vischeck-aimbot-loot-base-esp.html)|`2026-12-10 15:47:00`|`ROB RUN`|
 |[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-10 15:04:00`|`Marvel Rivals`|
 |[Rust Cheat That Works UD For Now](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/780644-rust-cheat-ud.html)|`2026-12-10 14:50:00`|`Rust`|
 |[Remnant 2 WIP &#40;Vibe Coded&#41; &#45; Worth Polishing & Releasing?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/785350-remnant-2-wip-vibe-coded-worth-polishing-releasing.html)|`2026-12-10 14:29:00`|`Other FPS Games`|
