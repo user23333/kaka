@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RWND &#45; Shadow legacy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786208-rwnd-shadow-legacy.html)|`2026-12-11 05:37:00`|`Rainbow Six Siege`|
+|[Advanced HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/742915-advanced-hwid-spoofer.html)|`2026-12-11 05:36:00`|`General Programming and Reversing`|
+|[Deadlock Internal Error, codex refuses to fix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/786978-deadlock-internal-error-codex-refuses-fix.html)|`2026-12-11 05:35:00`|`Deadlock`|
+|[OW2 v2&#46;26&#46;0&#46;0&#46;155905 &#45; ECS entity walk works, player Vec4 position offset unknown in](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/786976-ow2-v2-26-0-0-155905-ecs-entity-walk-player-vec4-position-offset-unknown.html)|`2026-12-11 05:31:00`|`Overwatch`|
+|[Subnautica 2 External ESP & Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780292-subnautica-2-external-esp-trainer.html)|`2026-12-11 05:30:00`|`Other Games`|
+|[Rob Run LFG Discord &#45; Find Other Cheaters to Play With](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786918-rob-run-lfg-discord-cheaters-play.html)|`2026-12-11 05:29:00`|`ROB RUN`|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-11 05:21:00`|`Deadlock`|
+|[TinkerScripts &#124; YimMenuV2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/772902-tinkerscripts-yimmenuv2.html)|`2026-12-11 05:19:00`|`Grand Theft Auto V`|
 |[Afk Farming](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786969-afk-farming.html)|`2026-12-11 04:37:00`|`ROB RUN`|
 |[Back4Blood cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/732197-back4blood-cheat.html)|`2026-12-11 04:36:00`|`Other FPS Games`|
 |[Rust External Xuro Lite &#40;Updated & Working&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/784061-rust-external-xuro-lite-updated.html)|`2026-12-11 04:33:00`|`Rust`|
