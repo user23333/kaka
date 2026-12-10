@@ -36,6 +36,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[7 Days to die Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786878-7-days-die-internal.html)|`2026-12-10 11:38:00`|`Other FPS Games`|
+|[Monkey Business v1&#46;0 – All&#45;in&#45;One SPT Menu by aap](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/764450-monkey-business-v1-0-spt-menu-aap.html)|`2026-12-10 11:25:00`|`Escape from Tarkov`|
+|[Custom Models in ROB RUN — External Rendering Method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/782794-custom-models-rob-run-external-rendering-method.html)|`2026-12-10 10:50:00`|`ROB RUN`|
+|[Instant Reveal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786682-instant-reveal.html)|`2026-12-10 10:48:00`|`ROB RUN`|
 |[PhasmoUnlocker &#40;Cosmetic, Badges, Ids, Clothes&#46;&#46;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/752142-phasmounlocker-cosmetic-badges-ids-clothes.html)|`2026-12-10 10:37:00`|`Phasmophobia`|
 |[State of Decay: Year&#45;One Survival Edition &#45; Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/786522-decay-survival-edition-internal.html)|`2026-12-10 10:34:00`|`Other Single Player Games`|
 |[DMA without fuser or makcu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/pc-hardware/786839-dma-fuser-makcu.html)|`2026-12-10 10:27:00`|`PC Hardware`|
