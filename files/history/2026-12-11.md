@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Pixel Gun 2 &#124; Internal &#124; Hyx](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/757991-pixel-gun-2-internal-hyx.html)|`2026-12-11 13:32:00`|`Other FPS Games`|
+|[&#91;Looking&#93; Reliable Kernel DMA Firmware Dev for Long&#45;Term Partnership &#40;Universal Cover](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787051-looking-reliable-kernel-dma-firmware-dev-term-partnership-universal-cover.html)|`2026-12-11 13:14:00`|`Anti-Cheat Research`|
+|[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-11 13:01:00`|`Call of Duty: Black Ops 7`|
+|[STB DMA — ROB RUN External &#124; Read&#45;Only, VisCheck, Aimbot, Loot & Base ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786487-stb-dma-rob-run-external-read-vischeck-aimbot-loot-base-esp.html)|`2026-12-11 13:01:00`|`ROB RUN`|
+|[Rob Run EAC Breakdown 11/30/26 &#45; 12/4/26 Update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786046-rob-run-eac-breakdown-11-30-26-12-4-26-update.html)|`2026-12-11 12:52:00`|`ROB RUN`|
+|[Where Winds Meet &#124; Lua Script/s](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/730963-winds-meet-lua-script.html)|`2026-12-11 12:51:00`|`Other MMORPG and Strategy`|
 |[ROS ORIGIN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rules-of-survival/786344-ros-origin.html)|`2026-12-11 11:45:00`|`Rules of Survival`|
 |[neu3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/758050-neu3.html)|`2026-12-11 11:27:00`|`Team Fortress 2`|
 |[Apex cheats source code template](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786620-apex-cheats-source-code-template.html)|`2026-12-11 11:14:00`|`Apex Legends`|
