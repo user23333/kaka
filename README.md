@@ -29,6 +29,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-11 16:33:00`|`Tom Clancy's The Division`|
+|[What HWIDs does GameGuard&#46;ac &#40;FastCup&#41; collect?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/787050-hwids-gameguard-ac-fastcup-collect.html)|`2026-12-11 16:27:00`|`CounterStrike 1.5, 1.6 and Mods`|
+|[&#91;Begeerte&#93; ARK Survival Ascended Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786104-begeerte-ark-survival-ascended-internal-cheat.html)|`2026-12-11 16:24:00`|`Other FPS Games`|
+|[Project Zomboid Internal &#124; PienZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/767513-project-zomboid-internal-pienz.html)|`2026-12-11 16:23:00`|`Other MMORPG and Strategy`|
+|[theHunter: Call of the Wild — Function Map / Offsets / Structs / Patterns &#40;9&#46;4&#46;1&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787082-thehunter-call-wild-function-map-offsets-structs-patterns-9-4-1-a.html)|`2026-12-11 16:02:00`|`Other FPS Games`|
+|[Psyko&#46;cs &#45; External CS2 &#124; ESP, Triggerbot, Radar, Glow, Auto&#45;Update Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/786890-psyko-cs-external-cs2-esp-triggerbot-radar-glow-auto-update-offsets.html)|`2026-12-11 15:58:00`|`Counter-Strike 2 Releases`|
 |[safe wall hack ot use?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/784880-safe-wall-hack-ot.html)|`2026-12-11 14:38:00`|`Counter-Strike 2`|
 |[ricochet tpm attestation](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/784960-ricochet-tpm-attestation.html)|`2026-12-11 14:36:00`|`Call of Duty: Black Ops 7`|
 |[Simpe ARC DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/787077-simpe-arc-dma.html)|`2026-12-11 14:21:00`|`ARC Raiders`|
