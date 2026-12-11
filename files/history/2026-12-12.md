@@ -36,6 +36,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Aniimo&#45;Bash&#45;Public &#45; STANDALONE CE table](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787179-aniimo-bash-public-standalone-ce-table.html)|`2026-12-12 05:21:00`|`Other MMORPG and Strategy`|
+|[discord overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787127-discord-overlay.html)|`2026-12-12 05:19:00`|`Anti-Cheat Research`|
+|[PUKEY GODDESS SHOT TRICK &#45; Glass Reveal, God Mode, Unlocks](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786809-pukey-goddess-shot-trick-glass-reveal-god-mode-unlocks.html)|`2026-12-12 05:15:00`|`Other Games`|
+|[Ros Infinity External cheat with aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/ros-releases/787091-ros-infinity-external-cheat-aimbot.html)|`2026-12-12 05:11:00`|`RoS Releases`|
+|[working on razer bypass for r6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787176-razer-bypass-r6.html)|`2026-12-12 04:55:00`|`Rainbow Six Siege`|
 |[Borderlands 4 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782137-borderlands-4-internal.html)|`2026-12-12 04:35:00`|`Other FPS Games`|
 |[Phasmophobia Sardinas Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/776098-phasmophobia-sardinas-menu.html)|`2026-12-12 04:31:00`|`Phasmophobia`|
 |[CSGO/CS2 HWID SPOOFER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787167-csgo-cs2-hwid-spoofer.html)|`2026-12-12 04:29:00`|`Anti-Cheat Research`|
