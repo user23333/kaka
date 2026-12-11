@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[neu3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/758050-neu3.html)|`2026-12-11 11:27:00`|`Team Fortress 2`|
+|[Apex cheats source code template](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786620-apex-cheats-source-code-template.html)|`2026-12-11 11:14:00`|`Apex Legends`|
+|[Free Apex Coins/Cheap Coins Thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/693249-free-apex-coins-cheap-coins-thread.html)|`2026-12-11 11:10:00`|`Apex Legends`|
+|[Understanding bootkit against BattlEye &#40;GTAV Enhanced&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786299-understanding-bootkit-battleye-gtav-enhanced.html)|`2026-12-11 11:08:00`|`Anti-Cheat Research`|
+|[nospread & bhop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787058-nospread-bhop.html)|`2026-12-11 11:07:00`|`Counter-Strike 2`|
 |[Rei : AMD Relive overlay exploit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786917-rei-amd-relive-overlay-exploit.html)|`2026-12-11 10:38:00`|`Anti-Cheat Research`|
 |[Byovd Method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786780-byovd-method.html)|`2026-12-11 10:25:00`|`ROB RUN`|
 |[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-11 10:16:00`|`Other FPS Games`|
