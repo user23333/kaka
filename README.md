@@ -36,6 +36,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-12 07:37:00`|`Other FPS Games`|
+|[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2026-12-12 07:37:00`|`ARC Raiders`|
+|[Looking for help for anti recoil solutions after the latest patc](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787123-looking-help-anti-recoil-solutions-patc.html)|`2026-12-12 07:34:00`|`Rainbow Six Siege`|
+|[STB DMA — ROB RUN External &#124; Read&#45;Only, VisCheck, Aimbot, Loot & Base ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786487-stb-dma-rob-run-external-read-vischeck-aimbot-loot-base-esp.html)|`2026-12-12 07:33:00`|`ROB RUN`|
+|[Lowest&#45;latency capture card → TensorRT pipeline at 240 fps on Windows: please review](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/787196-lowest-latency-capture-card-tensorrt-pipeline-240-fps-windows-please-review.html)|`2026-12-12 07:27:00`|`General Programming and Reversing`|
+|[R6 Dma going forward](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786574-r6-dma-forward.html)|`2026-12-12 07:27:00`|`Rainbow Six Siege`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-12 07:16:00`|`Grand Theft Auto VI`|
 |[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-12 06:32:00`|`Other MMORPG and Strategy`|
 |[SNOWBALLZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787192-snowballz-reversal-structs-offsets.html)|`2026-12-12 06:29:00`|`Other Games`|
 |[Aneurism IV Cheat Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761634-aneurism-iv-cheat-menu.html)|`2026-12-12 06:29:00`|`Other Games`|
