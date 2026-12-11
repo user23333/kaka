@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[KdMapper 4&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787134-kdmapper-4-0-a.html)|`2026-12-12 01:37:00`|`Anti-Cheat Research`|
+|[Rob Rub Internal &#45; Working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787112-rob-rub-internal.html)|`2026-12-12 01:36:00`|`ROB RUN`|
+|[&#91;Begeerte&#93; ARK Survival Ascended Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786104-begeerte-ark-survival-ascended-internal-cheat.html)|`2026-12-12 01:35:00`|`Other FPS Games`|
+|[Half Life RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/787141-half-life-rp.html)|`2026-12-12 01:35:00`|`Garry's Mod`|
+|[spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787113-spoofer.html)|`2026-12-12 01:32:00`|`ROB RUN`|
+|[How to Bypass EAC ? / change driver kdmapper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785833-bypass-eac-change-driver-kdmapper.html)|`2026-12-12 01:31:00`|`ROB RUN`|
+|[what external do i use now?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785714-external.html)|`2026-12-12 01:30:00`|`ROB RUN`|
+|[Explaination of Rob Run HWID bans&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783836-explaination-rob-run-hwid-bans.html)|`2026-12-12 01:30:00`|`ROB RUN`|
 |[YimMenu &#91;1&#46;69 &#45; b3351&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/476972-yimmenu-1-69-b3351.html)|`2026-12-12 00:32:00`|`Grand Theft Auto V`|
 |[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2026-12-12 00:31:00`|`ROB RUN`|
 |[Fully working spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786219-spoofer.html)|`2026-12-12 00:30:00`|`ROB RUN`|
