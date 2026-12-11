@@ -12,6 +12,7 @@
 |24|[Current EAC tiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786459-current-eac-tiers.html)|`2026-12-11 00:38:32`|`rob-run`|
 |24|[STB DMA — ROB RUN External &#124; Read&#45;Only, VisCheck, Aimbot, Loot & Base ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786487-stb-dma-rob-run-external-read-vischeck-aimbot-loot-base-esp.html)|`2026-12-11 00:38:32`|`rob-run`|
 |44|[How to play VET servers on Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786555-play-vet-servers-rob-run.html)|`2026-12-11 14:38:38`|`rob-run`|
+|27|[HWID Ban Solution](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786324-hwid-ban-solution.html)|`2026-12-11 20:38:34`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -29,6 +30,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Aimbot not working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787102-aimbot.html)|`2026-12-11 20:32:00`|`ROB RUN`|
+|[bhop prediction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787101-bhop-prediction.html)|`2026-12-11 20:30:00`|`Counter-Strike 2`|
+|[Evitania Online &#45; Idle RPG internal cheat &#40;PC build&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/772436-evitania-online-idle-rpg-internal-cheat-pc-build.html)|`2026-12-11 20:22:00`|`Other Games`|
+|[wrong offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787100-wrong-offsets.html)|`2026-12-11 20:17:00`|`Other Games`|
 |[Warzone DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/772813-warzone-dma.html)|`2026-12-11 19:31:00`|`Call of Duty: Black Ops 7`|
 |[VASILE fork &#45; External roblox cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/786777-vasile-fork-external-roblox-cheat.html)|`2026-12-11 19:30:00`|`Roblox`|
 |[Dark RUN &#40;ROB RUN&#41; — Full ESP, Aim &#43; Skeleton &#124; External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781280-dark-run-rob-run-esp-aim-skeleton-external.html)|`2026-12-11 19:19:00`|`ROB RUN`|
