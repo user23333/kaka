@@ -30,6 +30,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Wardogs DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/772332-wardogs-dma.html)|`2026-12-11 23:36:00`|`Wardogs`|
+|[Looking for help for anti recoil solutions after the latest patc](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787123-looking-help-anti-recoil-solutions-patc.html)|`2026-12-11 23:35:00`|`Rainbow Six Siege`|
+|[discord overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787127-discord-overlay.html)|`2026-12-11 23:33:00`|`Anti-Cheat Research`|
+|[Hello RobRun cheat lovers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787126-hello-robrun-cheat-lovers.html)|`2026-12-11 23:32:00`|`ROB RUN`|
+|[Explaination of Rob Run HWID bans&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783836-explaination-rob-run-hwid-bans.html)|`2026-12-11 23:28:00`|`ROB RUN`|
+|[what external do i use now?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785714-external.html)|`2026-12-11 23:24:00`|`ROB RUN`|
 |[FSL: local GTAO saves](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/616977-fsl-local-gtao-saves.html)|`2026-12-11 22:36:00`|`Grand Theft Auto V`|
 |[Do EAC HWID bans expire?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786948-eac-hwid-bans-expire.html)|`2026-12-11 22:28:00`|`ROB RUN`|
 |[Rob Rub Internal &#45; Working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787112-rob-rub-internal.html)|`2026-12-11 22:26:00`|`ROB RUN`|
