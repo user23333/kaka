@@ -11,6 +11,7 @@
 |31|[TPM spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785677-tpm-spoofer.html)|`2026-12-11 00:38:32`|`rob-run`|
 |24|[Current EAC tiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786459-current-eac-tiers.html)|`2026-12-11 00:38:32`|`rob-run`|
 |24|[STB DMA — ROB RUN External &#124; Read&#45;Only, VisCheck, Aimbot, Loot & Base ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786487-stb-dma-rob-run-external-read-vischeck-aimbot-loot-base-esp.html)|`2026-12-11 00:38:32`|`rob-run`|
+|44|[How to play VET servers on Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786555-play-vet-servers-rob-run.html)|`2026-12-11 14:38:38`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -28,6 +29,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[safe wall hack ot use?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/784880-safe-wall-hack-ot.html)|`2026-12-11 14:38:00`|`Counter-Strike 2`|
+|[ricochet tpm attestation](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/784960-ricochet-tpm-attestation.html)|`2026-12-11 14:36:00`|`Call of Duty: Black Ops 7`|
+|[Simpe ARC DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/787077-simpe-arc-dma.html)|`2026-12-11 14:21:00`|`ARC Raiders`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-11 14:19:00`|`Overwatch`|
+|[See through walls kinda](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787076-walls-kinda.html)|`2026-12-11 14:16:00`|`Overwatch`|
+|[NVIDIA overlay shared&#45;mapping exploit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/775945-nvidia-overlay-shared-mapping-exploit.html)|`2026-12-11 14:11:00`|`Anti-Cheat Research`|
 |[Pixel Gun 2 &#124; Internal &#124; Hyx](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/757991-pixel-gun-2-internal-hyx.html)|`2026-12-11 13:32:00`|`Other FPS Games`|
 |[&#91;Looking&#93; Reliable Kernel DMA Firmware Dev for Long&#45;Term Partnership &#40;Universal Cover](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787051-looking-reliable-kernel-dma-firmware-dev-term-partnership-universal-cover.html)|`2026-12-11 13:14:00`|`Anti-Cheat Research`|
 |[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-11 13:01:00`|`Call of Duty: Black Ops 7`|
