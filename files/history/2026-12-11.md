@@ -30,6 +30,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How can I start to make a driver mapper for EAC?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786867-start-driver-mapper-eac.html)|`2026-12-11 21:38:00`|`Anti-Cheat Research`|
+|[avoid screen capture from anticheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787108-avoid-screen-capture-anticheats.html)|`2026-12-11 21:34:00`|`Alternative Online Mods`|
+|[Simple Module Editor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/573662-simple-module-editor.html)|`2026-12-11 21:32:00`|`Elite: Dangerous`|
+|[REPO Shade Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780354-repo-shade-internal.html)|`2026-12-11 21:18:00`|`Other Games`|
 |[Aimbot not working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787102-aimbot.html)|`2026-12-11 20:32:00`|`ROB RUN`|
 |[bhop prediction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787101-bhop-prediction.html)|`2026-12-11 20:30:00`|`Counter-Strike 2`|
 |[Evitania Online &#45; Idle RPG internal cheat &#40;PC build&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/772436-evitania-online-idle-rpg-internal-cheat-pc-build.html)|`2026-12-11 20:22:00`|`Other Games`|
