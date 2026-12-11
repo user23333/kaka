@@ -24,9 +24,16 @@
 |36|[Unleashed&#45;Dumper&#45;v2&#46;5&#46;0&#45;source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60336)|`2026-12-11 00:38:32`|
 |47|[rust sdk](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60335)|`2026-12-11 00:38:32`|
 |99|[2612&#46;1&#46;1&#46;51 Full Dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60334)|`2026-12-11 00:38:32`|
+|1|[PhasmoVision 1&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60345)|`2026-12-11 10:38:16`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rei : AMD Relive overlay exploit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786917-rei-amd-relive-overlay-exploit.html)|`2026-12-11 10:38:00`|`Anti-Cheat Research`|
+|[Byovd Method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786780-byovd-method.html)|`2026-12-11 10:25:00`|`ROB RUN`|
+|[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-11 10:16:00`|`Other FPS Games`|
+|[stacked rust ext src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/768225-stacked-rust-ext-src.html)|`2026-12-11 10:09:00`|`Rust`|
+|[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2026-12-11 10:08:00`|`Other FPS Games`|
+|[Is IOCTL Safe?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786846-ioctl-safe.html)|`2026-12-11 10:07:00`|`Call of Duty: Black Ops 7`|
 |[WT/OPS &#124; WoT Blitz Steam cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777837-wt-ops-wot-blitz-steam-cheat.html)|`2026-12-11 09:38:00`|`Other MMORPG and Strategy`|
 |[NOTCORE / Internal &#40;Rob Run internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786436-notcore-internal-rob-run-internal.html)|`2026-12-11 09:35:00`|`ROB RUN`|
 |[&#91;XBOX&#93; external aimbot and esp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare-iii/772021-xbox-external-aimbot-esp.html)|`2026-12-11 09:27:00`|`Call of Duty: Modern Warfare III`|
