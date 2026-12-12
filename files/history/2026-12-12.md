@@ -37,6 +37,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Is IOCTL Safe?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786846-ioctl-safe.html)|`2026-12-12 10:26:00`|`Call of Duty: Black Ops 7`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-12 10:18:00`|`HELLDIVERS 2`|
+|[NC&#45;Emulator &#40;Rob Run, EAC emulator&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786435-nc-emulator-rob-run-eac-emulator.html)|`2026-12-12 10:08:00`|`ROB RUN`|
+|[Call of Duty: Black Ops 7 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/718538-call-duty-black-ops-7-reversal-structs-offsets.html)|`2026-12-12 10:00:00`|`Call of Duty: Black Ops 7`|
+|[Dead By Daylight Trainer Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781425-dead-daylight-trainer-cheat.html)|`2026-12-12 09:58:00`|`Other FPS Games`|
 |[Best EXT/INT Base to work from?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787212-ext-int-base.html)|`2026-12-12 09:35:00`|`ROB RUN`|
 |[Bones &#91;Steam&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787198-bones-steam.html)|`2026-12-12 09:20:00`|`Call of Duty: Black Ops 7`|
 |[how to dump offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787137-dump-offsets.html)|`2026-12-12 09:16:00`|`ROB RUN`|
