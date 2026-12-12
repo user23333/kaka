@@ -38,6 +38,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[External FOV changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/756393-external-fov-changer.html)|`2026-12-12 22:33:00`|`Overwatch`|
+|[War Thunder](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/85949-war-thunder.html)|`2026-12-12 22:28:00`|`Other MMORPG and Strategy`|
+|[DMA CHEAT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787155-dma-cheat.html)|`2026-12-12 22:26:00`|`Alternative Online Mods`|
+|[No Man's Sky "Open Skies" Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777882-mans-sky-skies-internal-menu.html)|`2026-12-12 22:25:00`|`Other Games`|
 |[Shinoko&#45;Azur Promilia &#91;cheat for Azur Promilia&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784013-shinoko-azur-promilia-cheat-azur-promilia.html)|`2026-12-12 21:23:00`|`Other MMORPG and Strategy`|
 |[Are you ready to dive into the FiveM RobRun?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787242-ready-dive-fivem-robrun.html)|`2026-12-12 21:19:00`|`Alternative Online Mods`|
 |[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-12 21:19:00`|`Other Games`|
