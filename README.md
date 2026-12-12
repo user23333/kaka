@@ -37,6 +37,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Help with spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787221-help-spoofer.html)|`2026-12-12 11:28:00`|`ROB RUN`|
+|[Sleepy's Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/738886-sleepys-internal.html)|`2026-12-12 11:04:00`|`Overwatch`|
+|[Current EAC tiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786459-current-eac-tiers.html)|`2026-12-12 10:59:00`|`ROB RUN`|
 |[Is IOCTL Safe?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786846-ioctl-safe.html)|`2026-12-12 10:26:00`|`Call of Duty: Black Ops 7`|
 |[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-12 10:18:00`|`HELLDIVERS 2`|
 |[NC&#45;Emulator &#40;Rob Run, EAC emulator&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786435-nc-emulator-rob-run-eac-emulator.html)|`2026-12-12 10:08:00`|`ROB RUN`|
