@@ -38,6 +38,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[i am looking for a hvh cheat for cs source v95](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/786204-am-looking-hvh-cheat-cs-source-v95.html)|`2026-12-12 23:18:00`|`CounterStrike Source`|
+|[Farlight 84 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/580566-farlight-84-reversal-structs-offsets.html)|`2026-12-12 23:15:00`|`Farlight 84`|
+|[POLYGON Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/496953-polygon-reversal-structs-offsets.html)|`2026-12-12 23:14:00`|`Other FPS Games`|
+|[faceit&#45;physmem: Read arbitrary physical memory using FACEIT&#95;AC&#46;sys](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787285-faceit-physmem-read-arbitrary-physical-memory-using-faceit_ac-sys.html)|`2026-12-12 23:13:00`|`Anti-Cheat Research`|
 |[External FOV changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/756393-external-fov-changer.html)|`2026-12-12 22:33:00`|`Overwatch`|
 |[War Thunder](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/85949-war-thunder.html)|`2026-12-12 22:28:00`|`Other MMORPG and Strategy`|
 |[DMA CHEAT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787155-dma-cheat.html)|`2026-12-12 22:26:00`|`Alternative Online Mods`|
