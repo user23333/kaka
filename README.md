@@ -37,6 +37,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[cs2 bhop stops on thin surfaces / flat ground — obs&#45;drop false positive](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/760037-cs2-bhop-stops-thin-surfaces-flat-ground-obs-drop-false-positive.html)|`2026-12-12 16:36:00`|`Counter-Strike 2`|
+|[Hypervisor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787153-hypervisor.html)|`2026-12-12 15:46:00`|`Anti-Cheat Research`|
 |[Delta Force  UE4 Dump Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786768-delta-force-ue4-dump-tool.html)|`2026-12-12 15:34:00`|`Other FPS Games`|
 |[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-12 15:32:00`|`Palworld`|
 |[isle cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786925-isle-cheats.html)|`2026-12-12 15:12:00`|`Other Games`|
