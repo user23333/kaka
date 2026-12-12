@@ -12,6 +12,7 @@
 |27|[HWID Ban Solution](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786324-hwid-ban-solution.html)|`2026-12-13 00:38:08`|`rob-run`|
 |13|[Instant Reveal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786682-instant-reveal.html)|`2026-12-13 00:38:08`|`rob-run`|
 |13|[Fully working Rob Run Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787109-rob-run-spoofer.html)|`2026-12-13 02:38:15`|`rob-run`|
+|35|[Aimbot not working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787102-aimbot.html)|`2026-12-13 05:38:29`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -35,9 +36,22 @@
 |3|[warzone DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60370)|`2026-12-13 04:38:39`|
 |24|[OwHelper&#46;dll, OwHelperLoader&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60368)|`2026-12-13 04:38:39`|
 |1|[BuckShot Revealer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60366)|`2026-12-13 04:38:39`|
+|2|[theHunter COTW Function Map &#40;9&#46;4&#46;1&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60389)|`2026-12-13 05:38:29`|
+|1|[Mycopunk Mycelium 0&#46;1&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60388)|`2026-12-13 05:38:29`|
+|1|[UNDMA&#95;V3&#95;SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60387)|`2026-12-13 05:38:29`|
+|1|[simple arc dma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60386)|`2026-12-13 05:38:29`|
+|1|[GoonBot&#46;dll](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60384)|`2026-12-13 05:38:29`|
+|7|[TeslaFast](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60383)|`2026-12-13 05:38:29`|
+|0|[HL2DM 64BIT BY UWPUP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60382)|`2026-12-13 05:38:29`|
+|1|[bullet force source code](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60381)|`2026-12-13 05:38:29`|
+|1|[Modern Warfare III Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60380)|`2026-12-13 05:38:29`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SimpleM &#45; FiveM External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/740359-simplem-fivem-external-cheat.html)|`2026-12-13 05:34:00`|`Alternative Online Mods`|
+|[BloodStrike Internal Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/730066-bloodstrike-internal-steam.html)|`2026-12-13 05:32:00`|`Other FPS Games`|
+|[Simple Module Editor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/573662-simple-module-editor.html)|`2026-12-13 05:29:00`|`Elite: Dangerous`|
+|[Battlefield 3 update 2026](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-3-a/787340-battlefield-3-update-2026-a.html)|`2026-12-13 05:25:00`|`Battlefield 3`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-13 04:37:00`|`Tom Clancy's The Division`|
 |[i am looking for a hvh cheat for cs source v95](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/786204-am-looking-hvh-cheat-cs-source-v95.html)|`2026-12-13 04:35:00`|`CounterStrike Source`|
 |[Rei : AMD Relive overlay exploit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786917-rei-amd-relive-overlay-exploit.html)|`2026-12-13 04:32:00`|`Anti-Cheat Research`|
