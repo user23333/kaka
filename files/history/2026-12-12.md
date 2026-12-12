@@ -12,6 +12,7 @@
 |44|[How to play VET servers on Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786555-play-vet-servers-rob-run.html)|`2026-12-12 00:38:37`|`rob-run`|
 |27|[HWID Ban Solution](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786324-hwid-ban-solution.html)|`2026-12-12 00:38:37`|`rob-run`|
 |27|[Rob Rub Internal &#45; Working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787112-rob-rub-internal.html)|`2026-12-12 09:38:26`|`rob-run`|
+|13|[Instant Reveal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786682-instant-reveal.html)|`2026-12-12 18:38:35`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -37,6 +38,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Spankerfield &#45; Beautiful ESP / Code base / Clean screenshots](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/493695-spankerfield-beautiful-esp-code-base-clean-screenshots.html)|`2026-12-12 18:31:00`|`Battlefield 4`|
+|[Hello RobRun cheat lovers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787126-hello-robrun-cheat-lovers.html)|`2026-12-12 18:27:00`|`ROB RUN`|
+|[Emulating the EOS AntiCheat Client: A Comprehensive Investigation with Evidence](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787259-emulating-eos-anticheat-client-comprehensive-investigation-evidence.html)|`2026-12-12 18:23:00`|`ROB RUN`|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-12 18:14:00`|`Escape from Tarkov`|
+|[TD2 Xuro, Read and Write External&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/784311-td2-xuro-read-write-external.html)|`2026-12-12 18:12:00`|`Tom Clancy's The Division`|
+|[State of Decay: Year&#45;One Survival Edition &#45; Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/786522-decay-survival-edition-internal.html)|`2026-12-12 18:03:00`|`Other Single Player Games`|
+|[Activ Matter Cronus Zen](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787253-activ-matter-cronus-zen.html)|`2026-12-12 18:01:00`|`Other FPS Games`|
+|[How can I hide a dll from modules list ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/787254-hide-dll-modules-list.html)|`2026-12-12 18:00:00`|`Programming for Beginners`|
 |[What are the ways to cheat on faceit?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/783370-cheat-faceit.html)|`2026-12-12 17:32:00`|`Counter-Strike 2`|
 |[cs2 visuals&#40;world, skinchanger, chams&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787194-cs2-visuals-world-skinchanger-chams.html)|`2026-12-12 17:31:00`|`Counter-Strike 2`|
 |[The Finals &#45; Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/516372-finals-reversal-structs-offsets.html)|`2026-12-12 17:23:00`|`THE FINALS`|
