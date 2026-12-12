@@ -38,6 +38,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[LUNAR &#124; CS 1&#46;6 HnS/KZ Movement Hack — Advanced Strafe Helper, GroundStrafe & BunnyHop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/782170-lunar-cs-1-6-hns-kz-movement-hack-advanced-strafe-helper-groundstrafe-bunnyhop.html)|`2026-12-12 20:34:00`|`CounterStrike 1.5, 1.6 and Mods`|
+|[DayZ DMA ESP &#43; Radar &#40;source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/777875-dayz-dma-esp-radar-source.html)|`2026-12-12 20:29:00`|`DayZ SA`|
+|[Turco External v1&#46;0 &#45; CS2 External for macOS &#40;CrossOver&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/787266-turco-external-v1-0-cs2-external-macos-crossover.html)|`2026-12-12 20:25:00`|`Counter-Strike 2 Releases`|
+|[ROB RUN CLEANER &#43; SRC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786168-rob-run-cleaner-src.html)|`2026-12-12 20:22:00`|`ROB RUN`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-12 20:10:00`|`Rust`|
+|[Warthunder SLOP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784024-warthunder-slop.html)|`2026-12-12 20:09:00`|`Other MMORPG and Strategy`|
+|[VASILE fork &#45; External roblox cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/786777-vasile-fork-external-roblox-cheat.html)|`2026-12-12 20:00:00`|`Roblox`|
 |[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-12 19:28:00`|`Other FPS Games`|
 |[&#40;ROB RUN&#41; Spoofer And Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784118-rob-run-spoofer-cleaner.html)|`2026-12-12 19:19:00`|`ROB RUN`|
 |[Atari Game Nes Emuletor By Tokal&#46;Dev](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/787264-atari-game-nes-emuletor-tokal-dev.html)|`2026-12-12 19:15:00`|`General Programming and Reversing`|
