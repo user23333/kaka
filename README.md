@@ -11,6 +11,7 @@
 |44|[How to play VET servers on Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786555-play-vet-servers-rob-run.html)|`2026-12-13 00:38:08`|`rob-run`|
 |27|[HWID Ban Solution](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786324-hwid-ban-solution.html)|`2026-12-13 00:38:08`|`rob-run`|
 |13|[Instant Reveal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786682-instant-reveal.html)|`2026-12-13 00:38:08`|`rob-run`|
+|13|[Fully working Rob Run Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787109-rob-run-spoofer.html)|`2026-12-13 02:38:15`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[YimMenu money methods?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/784489-yimmenu-money-methods.html)|`2026-12-13 02:31:00`|`Grand Theft Auto V`|
+|[Sea of Thieves Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/278391-sea-thieves-reversal-structs-offsets.html)|`2026-12-13 02:17:00`|`Sea of Thieves`|
+|[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-13 02:17:00`|`Call of Duty: Black Ops 7`|
+|[Verox FiveM &#91;Enhanced&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/765046-verox-fivem-enhanced.html)|`2026-12-13 02:04:00`|`Alternative Online Mods`|
+|[Aimbot method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787307-aimbot-method.html)|`2026-12-13 02:03:00`|`Call of Duty: Black Ops 7`|
+|[Risebug Not Working on Valve Servers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787268-risebug-valve-servers.html)|`2026-12-13 02:01:00`|`Counter-Strike 2`|
 |[External OW2 skeleton ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787306-external-ow2-skeleton-esp.html)|`2026-12-13 01:37:00`|`Overwatch`|
 |[PandoraDMA Tool v2&#46;1&#46;0 &#45; DNA ID, Flash, Speed Test, Drivers &#40;Windows&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787287-pandoradma-tool-v2-1-0-dna-id-flash-speed-test-drivers-windows.html)|`2026-12-13 01:36:00`|`Anti-Cheat Research`|
 |[Do EAC HWID bans expire?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786948-eac-hwid-bans-expire.html)|`2026-12-13 01:31:00`|`ROB RUN`|
