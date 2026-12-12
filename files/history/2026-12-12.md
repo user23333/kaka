@@ -37,6 +37,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-12 13:33:00`|`Other FPS Games`|
+|[Dying Light](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787139-dying-light.html)|`2026-12-12 13:23:00`|`Other Games`|
+|[Psyko&#46;cs &#45; External CS2 &#124; ESP, Triggerbot, Radar, Glow, Auto&#45;Update Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/786890-psyko-cs-external-cs2-esp-triggerbot-radar-glow-auto-update-offsets.html)|`2026-12-12 13:21:00`|`Counter-Strike 2 Releases`|
+|[decrypt metadata](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/genshin-impact/787054-decrypt-metadata.html)|`2026-12-12 13:04:00`|`Genshin Impact`|
 |[Discord Phoenix Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787225-discord-phoenix-overlay.html)|`2026-12-12 12:08:00`|`Anti-Cheat Research`|
 |[DMA ESP Help: Player Coordinates Update Too Slowly](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/786291-dma-esp-help-player-coordinates-update-slowly.html)|`2026-12-12 11:57:00`|`ARC Raiders`|
 |[Help with spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787221-help-spoofer.html)|`2026-12-12 11:28:00`|`ROB RUN`|
