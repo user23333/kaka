@@ -37,6 +37,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[An analysis of the latest 1212 ROB hardware bans&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787233-analysis-1212-rob-hardware-bans.html)|`2026-12-12 14:37:00`|`ROB RUN`|
+|[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-12 14:35:00`|`Other FPS Games`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-12 14:34:00`|`Escape from Tarkov`|
+|[college laptop, hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/pc-software/787237-college-laptop-hack.html)|`2026-12-12 14:12:00`|`PC Software`|
+|[HI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/786968-hi.html)|`2026-12-12 14:09:00`|`Introductions`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-12 13:33:00`|`Other FPS Games`|
 |[Dying Light](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787139-dying-light.html)|`2026-12-12 13:23:00`|`Other Games`|
 |[Psyko&#46;cs &#45; External CS2 &#124; ESP, Triggerbot, Radar, Glow, Auto&#45;Update Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/786890-psyko-cs-external-cs2-esp-triggerbot-radar-glow-auto-update-offsets.html)|`2026-12-12 13:21:00`|`Counter-Strike 2 Releases`|
