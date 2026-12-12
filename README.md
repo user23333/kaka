@@ -38,6 +38,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Shinoko&#45;Azur Promilia &#91;cheat for Azur Promilia&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784013-shinoko-azur-promilia-cheat-azur-promilia.html)|`2026-12-12 21:23:00`|`Other MMORPG and Strategy`|
+|[Are you ready to dive into the FiveM RobRun?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787242-ready-dive-fivem-robrun.html)|`2026-12-12 21:19:00`|`Alternative Online Mods`|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-12 21:19:00`|`Other Games`|
+|[7 Days to die Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786878-7-days-die-internal.html)|`2026-12-12 21:14:00`|`Other FPS Games`|
+|[rise bug / pixelsurf](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/786080-rise-bug-pixelsurf.html)|`2026-12-12 21:10:00`|`Counter-Strike 2`|
 |[LUNAR &#124; CS 1&#46;6 HnS/KZ Movement Hack — Advanced Strafe Helper, GroundStrafe & BunnyHop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/782170-lunar-cs-1-6-hns-kz-movement-hack-advanced-strafe-helper-groundstrafe-bunnyhop.html)|`2026-12-12 20:34:00`|`CounterStrike 1.5, 1.6 and Mods`|
 |[DayZ DMA ESP &#43; Radar &#40;source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/777875-dayz-dma-esp-radar-source.html)|`2026-12-12 20:29:00`|`DayZ SA`|
 |[Turco External v1&#46;0 &#45; CS2 External for macOS &#40;CrossOver&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/787266-turco-external-v1-0-cs2-external-macos-crossover.html)|`2026-12-12 20:25:00`|`Counter-Strike 2 Releases`|
