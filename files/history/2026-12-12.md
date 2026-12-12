@@ -11,6 +11,7 @@
 |37|[Current EAC tiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786459-current-eac-tiers.html)|`2026-12-12 00:38:37`|`rob-run`|
 |44|[How to play VET servers on Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786555-play-vet-servers-rob-run.html)|`2026-12-12 00:38:37`|`rob-run`|
 |27|[HWID Ban Solution](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786324-hwid-ban-solution.html)|`2026-12-12 00:38:37`|`rob-run`|
+|27|[Rob Rub Internal &#45; Working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787112-rob-rub-internal.html)|`2026-12-12 09:38:26`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -36,6 +37,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Best EXT/INT Base to work from?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787212-ext-int-base.html)|`2026-12-12 09:35:00`|`ROB RUN`|
+|[Bones &#91;Steam&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787198-bones-steam.html)|`2026-12-12 09:20:00`|`Call of Duty: Black Ops 7`|
+|[how to dump offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787137-dump-offsets.html)|`2026-12-12 09:16:00`|`ROB RUN`|
+|[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-12 09:07:00`|`Wardogs`|
 |[why is EAC doing stupid things ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787186-eac-doing-stupid.html)|`2026-12-12 08:36:00`|`ROB RUN`|
 |[Cheat Parameter Automation?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/787204-cheat-parameter-automation.html)|`2026-12-12 08:33:00`|`C and C++`|
 |[external help hitparts](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787203-external-help-hitparts.html)|`2026-12-12 08:27:00`|`Overwatch`|
