@@ -45,9 +45,28 @@
 |0|[HL2DM 64BIT BY UWPUP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60382)|`2026-12-13 05:38:29`|
 |1|[bullet force source code](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60381)|`2026-12-13 05:38:29`|
 |1|[Modern Warfare III Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60380)|`2026-12-13 05:38:29`|
+|3|[PhasmoMenu v0&#46;6&#46;0&#46;4 By PappyG](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60415)|`2026-12-13 06:38:36`|
+|1|[DTRPilot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60414)|`2026-12-13 06:38:36`|
+|4|[R3X&#95;2612&#46;1&#46;1&#46;51&#95;binary&#95;UC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60413)|`2026-12-13 06:38:36`|
+|1|[amnesia the bunker internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60409)|`2026-12-13 06:38:36`|
+|3|[8&#95;ball&#95;pool&#95;simulator&#95;source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60408)|`2026-12-13 06:38:36`|
+|14|[GTA VI &#40;PC Recomp &#45; Xbox&#41; V1&#46;0&#46;4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60407)|`2026-12-13 06:38:36`|
+|4|[seo64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60406)|`2026-12-13 06:38:36`|
+|6|[Yuri&#45;Aniimo v1&#46;5&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60402)|`2026-12-13 06:38:36`|
+|46|[UC&#95;STBDMAV2&#95;RobRun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60400)|`2026-12-13 06:38:36`|
+|5|[Chedule1 v1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60398)|`2026-12-13 06:38:36`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Atari Game Nes Emuletor By Tokal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/787264-atari-game-nes-emuletor-tokal-dev.html)|`2026-12-13 06:32:00`|`General Programming and Reversing`|
+|[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2026-12-13 06:29:00`|`Other FPS Games`|
+|[Desk Top Racer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777648-desk-top-racer.html)|`2026-12-13 06:28:00`|`Other Games`|
+|[PhasmoMenu By PappyG](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/485776-phasmomenu-pappyg.html)|`2026-12-13 06:28:00`|`Phasmophobia`|
+|[Amnesia : the bunker](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787200-amnesia-bunker.html)|`2026-12-13 06:27:00`|`Other Games`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-13 06:27:00`|`Grand Theft Auto VI`|
+|[8&#45;Ball&#45;Pool Physics Simulator &#40;Android&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787199-8-ball-pool-physics-simulator-android.html)|`2026-12-13 06:27:00`|`Other Games`|
+|[seo64 &#91;fixed june 26 2026&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/759431-seo64-fixed-june-26-2026-a.html)|`2026-12-13 06:26:00`|`Team Fortress 2`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-13 06:24:00`|`Rust`|
 |[SimpleM &#45; FiveM External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/740359-simplem-fivem-external-cheat.html)|`2026-12-13 05:34:00`|`Alternative Online Mods`|
 |[BloodStrike Internal Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/730066-bloodstrike-internal-steam.html)|`2026-12-13 05:32:00`|`Other FPS Games`|
 |[Simple Module Editor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/573662-simple-module-editor.html)|`2026-12-13 05:29:00`|`Elite: Dangerous`|
