@@ -38,6 +38,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-12 19:28:00`|`Other FPS Games`|
+|[&#40;ROB RUN&#41; Spoofer And Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784118-rob-run-spoofer-cleaner.html)|`2026-12-12 19:19:00`|`ROB RUN`|
+|[Atari Game Nes Emuletor By Tokal&#46;Dev](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/787264-atari-game-nes-emuletor-tokal-dev.html)|`2026-12-12 19:15:00`|`General Programming and Reversing`|
 |[Spankerfield &#45; Beautiful ESP / Code base / Clean screenshots](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/493695-spankerfield-beautiful-esp-code-base-clean-screenshots.html)|`2026-12-12 18:31:00`|`Battlefield 4`|
 |[Hello RobRun cheat lovers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787126-hello-robrun-cheat-lovers.html)|`2026-12-12 18:27:00`|`ROB RUN`|
 |[Emulating the EOS AntiCheat Client: A Comprehensive Investigation with Evidence](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787259-emulating-eos-anticheat-client-comprehensive-investigation-evidence.html)|`2026-12-12 18:23:00`|`ROB RUN`|
