@@ -25,9 +25,25 @@
 |3|[survivor&#45;posed&#46;glb](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60348)|`2026-12-13 00:38:08`|
 |23|[BE&#45;3&#46;3&#45;HF1&#45;CU&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60346)|`2026-12-13 00:38:08`|
 |90|[PhasmoVision 1&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60345)|`2026-12-13 00:38:08`|
+|1|[CODG Toolbox Overlay v2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60379)|`2026-12-13 04:38:39`|
+|3|[Rei](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60378)|`2026-12-13 04:38:39`|
+|1|[RiskMenu&#45;v0&#46;1&#46;9](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60377)|`2026-12-13 04:38:39`|
+|4|[dl&#95;external&#95;extended](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60375)|`2026-12-13 04:38:39`|
+|1|[5&#46;6&#46;1&#45;0&#43;UE5&#45;Chameleon](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60374)|`2026-12-13 04:38:39`|
+|1|[SoT&#45;SDK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60373)|`2026-12-13 04:38:39`|
+|39|[TarkovAddonsReloaded&#95;v3&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60372)|`2026-12-13 04:38:39`|
+|3|[warzone DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60370)|`2026-12-13 04:38:39`|
+|24|[OwHelper&#46;dll, OwHelperLoader&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60368)|`2026-12-13 04:38:39`|
+|1|[BuckShot Revealer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60366)|`2026-12-13 04:38:39`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-13 04:37:00`|`Tom Clancy's The Division`|
+|[i am looking for a hvh cheat for cs source v95](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/786204-am-looking-hvh-cheat-cs-source-v95.html)|`2026-12-13 04:35:00`|`CounterStrike Source`|
+|[Rei : AMD Relive overlay exploit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786917-rei-amd-relive-overlay-exploit.html)|`2026-12-13 04:32:00`|`Anti-Cheat Research`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-13 04:29:00`|`Escape from Tarkov`|
+|[making a undetected kernel driver using vulr driver for read/write memory&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786927-undetected-kernel-driver-using-vulr-driver-read-write-memory.html)|`2026-12-13 04:28:00`|`Anti-Cheat Research`|
+|[CODG Toolbox Overlay &#45; Extinction, Aimbot & ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-ghosts/779639-codg-toolbox-overlay-extinction-aimbot-esp.html)|`2026-12-13 04:21:00`|`Call of Duty: Ghosts`|
 |[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-13 03:35:00`|`Other FPS Games`|
 |[Battlefield 4 new update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/787034-battlefield-4-update.html)|`2026-12-13 03:31:00`|`Battlefield 4`|
 |[Delta Force  UE4 Dump Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786768-delta-force-ue4-dump-tool.html)|`2026-12-13 03:26:00`|`Other FPS Games`|
