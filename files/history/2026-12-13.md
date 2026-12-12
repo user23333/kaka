@@ -55,9 +55,27 @@
 |6|[Yuri&#45;Aniimo v1&#46;5&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60402)|`2026-12-13 06:38:36`|
 |46|[UC&#95;STBDMAV2&#95;RobRun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60400)|`2026-12-13 06:38:36`|
 |5|[Chedule1 v1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60398)|`2026-12-13 06:38:36`|
+|4|[umbra v1&#46;7&#46;0 ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60435)|`2026-12-13 07:38:26`|
+|1|[Skinchanger](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60434)|`2026-12-13 07:38:26`|
+|1|[FuckAaron 3&#46;00](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60433)|`2026-12-13 07:38:26`|
+|6|[Psyko&#46;cs &#45; External CS2 1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60432)|`2026-12-13 07:38:26`|
+|16|[jlov](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60431)|`2026-12-13 07:38:26`|
+|2|[PandoraDMA Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60430)|`2026-12-13 07:38:26`|
+|1|[External FOV Changer source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60429)|`2026-12-13 07:38:26`|
+|2|[External FOV Changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60428)|`2026-12-13 07:38:26`|
+|3|[basic zh cheat newbiew tutorial](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60427)|`2026-12-13 07:38:26`|
+|5|[abyssrivals11&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60426)|`2026-12-13 07:38:26`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Show your cheat&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783585-cheat.html)|`2026-12-13 07:33:00`|`ROB RUN`|
+|[faceit&#45;physmem: Read arbitrary physical memory using FACEIT&#95;AC&#46;sys](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787285-faceit-physmem-read-arbitrary-physical-memory-using-faceit_ac-sys.html)|`2026-12-13 07:32:00`|`Anti-Cheat Research`|
+|[State of Decay: Year&#45;One Survival Edition &#45; Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/786522-decay-survival-edition-internal.html)|`2026-12-13 07:31:00`|`Other Single Player Games`|
+|[Rocket League Bot that plays for you &#45; Linux only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785116-rocket-league-bot-plays-linux.html)|`2026-12-13 07:30:00`|`Other Games`|
+|[An analysis of the latest 1212 ROB hardware bans&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787233-analysis-1212-rob-hardware-bans.html)|`2026-12-13 07:29:00`|`ROB RUN`|
+|[Steam &#43; Battle&#46;net offsets &#45; stuck on](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787370-steam-battle-net-offsets-stuck.html)|`2026-12-13 07:28:00`|`Call of Duty: Black Ops 7`|
+|[Anyone found a solution to the new EAC Aimbot mousemovement detection?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787331-found-solution-eac-aimbot-mousemovement-detection.html)|`2026-12-13 07:16:00`|`ROB RUN`|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-13 07:15:00`|`Escape from Tarkov`|
 |[Atari Game Nes Emuletor By Tokal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/787264-atari-game-nes-emuletor-tokal-dev.html)|`2026-12-13 06:32:00`|`General Programming and Reversing`|
 |[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2026-12-13 06:29:00`|`Other FPS Games`|
 |[Desk Top Racer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777648-desk-top-racer.html)|`2026-12-13 06:28:00`|`Other Games`|
