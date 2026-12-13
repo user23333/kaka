@@ -81,6 +81,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SPT &#40;Spt&#45;Aki&#41; Cheat Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/759480-spt-spt-aki-cheat-menu.html)|`2026-12-13 22:24:00`|`Escape from Tarkov`|
+|[Need help getting external visuals working in Rob Run &#40;Unity IL2CPP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786919-help-getting-external-visuals-rob-run-unity-il2cpp.html)|`2026-12-13 22:23:00`|`ROB RUN`|
+|[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-13 22:18:00`|`Rainbow Six Siege`|
+|[How to Bypass EAC ? / change driver kdmapper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785833-bypass-eac-change-driver-kdmapper.html)|`2026-12-13 22:16:00`|`ROB RUN`|
 |[Evitania Online &#45; Idle RPG CE Table](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787425-evitania-online-idle-rpg-ce-table.html)|`2026-12-13 21:36:00`|`Other Games`|
 |[&#91;Begeerte&#93; ARK Survival Ascended Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786104-begeerte-ark-survival-ascended-internal-cheat.html)|`2026-12-13 21:35:00`|`Other FPS Games`|
 |[Yuri&#45;DeepDishDungeon](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787426-yuri-deepdishdungeon.html)|`2026-12-13 21:35:00`|`Other MMORPG and Strategy`|
