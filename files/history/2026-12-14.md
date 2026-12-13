@@ -39,6 +39,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Im using a hypervisor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787517-im-using-hypervisor.html)|`2026-12-14 07:14:00`|`Anti-Cheat Research`|
+|[Need help getting external visuals working in Rob Run &#40;Unity IL2CPP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786919-help-getting-external-visuals-rob-run-unity-il2cpp.html)|`2026-12-14 07:08:00`|`ROB RUN`|
+|[Anyone found a solution to the new EAC Aimbot mousemovement detection?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787516-found-solution-eac-aimbot-mousemovement-detection.html)|`2026-12-14 07:07:00`|`ROB RUN`|
+|[ARGUS &#45; OPEN SOURCE DRONE TRACKING](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787514-argus-source-drone-tracking.html)|`2026-12-14 07:05:00`|`Rainbow Six Siege`|
+|[Help cs2 World to screen](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787448-help-cs2-world-screen.html)|`2026-12-14 07:04:00`|`Counter-Strike 2`|
+|[Rob Run &#124; External ESP &#43; Aimbot &#124; Manual&#45;Mapped Kernel Driver &#40;Source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787511-rob-run-external-esp-aimbot-manual-mapped-kernel-driver-source.html)|`2026-12-14 07:02:00`|`ROB RUN`|
 |[Auris &#45; Visualise Audio Tool For R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787493-auris-visualise-audio-tool-r6.html)|`2026-12-14 06:36:00`|`Rainbow Six Siege`|
 |[Overwatch Auto update external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787390-overwatch-auto-update-external.html)|`2026-12-14 06:26:00`|`Overwatch`|
 |[Anyone found a solution to the new EAC Aimbot mousemovement detection?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787331-found-solution-eac-aimbot-mousemovement-detection.html)|`2026-12-14 06:24:00`|`ROB RUN`|
