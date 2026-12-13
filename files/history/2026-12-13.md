@@ -71,6 +71,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[The Finals &#45; Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/516372-finals-reversal-structs-offsets.html)|`2026-12-13 10:30:00`|`THE FINALS`|
+|[New kind of exploit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787392-exploit.html)|`2026-12-13 10:25:00`|`ROB RUN`|
+|[Overwatch Auto update external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787390-overwatch-auto-update-external.html)|`2026-12-13 10:16:00`|`Overwatch`|
+|[Shinoko&#45;Azur Promilia &#91;cheat for Azur Promilia&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784013-shinoko-azur-promilia-cheat-azur-promilia.html)|`2026-12-13 10:04:00`|`Other MMORPG and Strategy`|
 |[Yuri&#45;Aniimo &#124; Aniimo Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777733-yuri-aniimo-aniimo-cheats.html)|`2026-12-13 09:38:00`|`Other MMORPG and Strategy`|
 |[Far Far West Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787389-west-internal.html)|`2026-12-13 09:37:00`|`Other FPS Games`|
 |[Fully working spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786219-spoofer.html)|`2026-12-13 09:37:00`|`ROB RUN`|
