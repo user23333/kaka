@@ -24,9 +24,17 @@
 |6|[FarFarWest](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60442)|`2026-12-14 00:38:22`|
 |3|[DawnOfWar4Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60441)|`2026-12-14 00:38:22`|
 |2|[SubVision 1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60440)|`2026-12-14 00:38:22`|
+|1|[5&#46;6&#46;1&#45;51930&#43;&#43;&#43;RLH&#43;EA&#45;1&#46;0&#45;Hunger](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60454)|`2026-12-14 04:38:33`|
+|1|[Wardogs DMA LITE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60453)|`2026-12-14 04:38:33`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[BTD6 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/775368-btd6-internal.html)|`2026-12-14 04:37:00`|`Unity`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-14 04:37:00`|`Rust`|
+|[7 Days to die Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786878-7-days-die-internal.html)|`2026-12-14 04:36:00`|`Other FPS Games`|
+|[GTA VI Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/782733-gta-vi-reversal-structs-offsets.html)|`2026-12-14 04:34:00`|`Grand Theft Auto VI`|
+|[My Hero Ultra Rumble External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/670348-hero-ultra-rumble-external.html)|`2026-12-14 04:13:00`|`Other Games`|
+|[Deadpoly Free Weekend til Oct 26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/778020-deadpoly-free-weekend-til-oct-26-a.html)|`2026-12-14 04:00:00`|`Other Games`|
 |[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2026-12-14 03:35:00`|`Counter-Strike 2`|
 |[how do i get aimbot working?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787450-aimbot.html)|`2026-12-14 03:34:00`|`ROB RUN`|
 |[Borderlands 4 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782137-borderlands-4-internal.html)|`2026-12-14 03:33:00`|`Other FPS Games`|
