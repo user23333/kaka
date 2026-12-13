@@ -39,6 +39,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Auris &#45; Visualise Audio Tool For R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787493-auris-visualise-audio-tool-r6.html)|`2026-12-14 06:36:00`|`Rainbow Six Siege`|
+|[Overwatch Auto update external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787390-overwatch-auto-update-external.html)|`2026-12-14 06:26:00`|`Overwatch`|
+|[Anyone found a solution to the new EAC Aimbot mousemovement detection?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787331-found-solution-eac-aimbot-mousemovement-detection.html)|`2026-12-14 06:24:00`|`ROB RUN`|
+|[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/787492-hwid-spoofer.html)|`2026-12-14 06:24:00`|`Escape from Tarkov`|
+|[Broken Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/786336-broken-chams.html)|`2026-12-14 06:19:00`|`Counter-Strike 2`|
+|[Steam &#43; Battle&#46;net offsets &#45; stuck on](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787370-steam-battle-net-offsets-stuck.html)|`2026-12-14 06:18:00`|`Call of Duty: Black Ops 7`|
+|[Fully working Rob Run Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787109-rob-run-spoofer.html)|`2026-12-14 06:14:00`|`ROB RUN`|
 |[DayZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/104269-dayz-reversal-structs-offsets.html)|`2026-12-14 05:34:00`|`DayZ SA`|
 |[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-14 05:33:00`|`Wardogs`|
 |[Warthunder SLOP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784024-warthunder-slop.html)|`2026-12-14 05:18:00`|`Other MMORPG and Strategy`|
