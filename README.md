@@ -27,6 +27,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2026-12-14 03:35:00`|`Counter-Strike 2`|
+|[how do i get aimbot working?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787450-aimbot.html)|`2026-12-14 03:34:00`|`ROB RUN`|
+|[Borderlands 4 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782137-borderlands-4-internal.html)|`2026-12-14 03:33:00`|`Other FPS Games`|
+|[GTA VI&#45;6 &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/786289-gta-vi-6-pc-internal-trainer.html)|`2026-12-14 03:31:00`|`Grand Theft Auto VI`|
+|[Seretonin&#46;clinic Fully Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/787158-seretonin-clinic-updated.html)|`2026-12-14 03:22:00`|`Rust`|
+|[NOTCORE / Internal &#40;Rob Run internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786436-notcore-internal-rob-run-internal.html)|`2026-12-14 03:10:00`|`ROB RUN`|
 |[EAC emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787402-eac-emulator.html)|`2026-12-14 02:37:00`|`ROB RUN`|
 |[playdeception &#45; GMODHook](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/782381-playdeception-gmodhook.html)|`2026-12-14 02:33:00`|`Garry's Mod`|
 |[Cyberpunk 2077 2&#46;31 Internal Trainer &#124; ESP, Aimbot, Teleport, Inventory and More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/774955-cyberpunk-2077-2-31-internal-trainer-esp-aimbot-teleport-inventory.html)|`2026-12-14 02:31:00`|`Other Games`|
