@@ -68,9 +68,15 @@
 |5|[abyssrivals11&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60426)|`2026-12-13 07:38:26`|
 |0|[Shinoko&#45;Blue Archive v0&#46;1&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60438)|`2026-12-13 08:38:19`|
 |0|[Shinoko&#45;Resonance&#45;Solstice v0&#46;1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60437)|`2026-12-13 08:38:19`|
+|1|[Deep Rock Galactic](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60446)|`2026-12-13 18:38:20`|
+|0|[FarFarWest](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60442)|`2026-12-13 18:38:20`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[server plugins](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/minecraft/787423-server-plugins.html)|`2026-12-13 18:31:00`|`Minecraft`|
+|[Path Of Exile 2 Full Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/762602-path-exile-2-internal.html)|`2026-12-13 18:30:00`|`Other MMORPG and Strategy`|
+|[GoonBot Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/786886-goonbot-release.html)|`2026-12-13 18:26:00`|`Combat Master`|
+|[Discord Phoenix Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787225-discord-phoenix-overlay.html)|`2026-12-13 18:21:00`|`Anti-Cheat Research`|
 |[ocean robrun DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784741-ocean-robrun-dma.html)|`2026-12-13 17:11:00`|`ROB RUN`|
 |[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-13 17:10:00`|`Marvel Rivals`|
 |[Current maximum heist payout?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/787046-current-maximum-heist-payout.html)|`2026-12-13 17:00:00`|`Grand Theft Auto V`|
