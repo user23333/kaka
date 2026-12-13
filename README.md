@@ -73,6 +73,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Tom Clancy's The Division 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/320082-tom-clancys-division-2-reversal-structs-offsets.html)|`2026-12-13 20:25:00`|`Tom Clancy's The Division`|
+|[Best EXT/INT Base to work from?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787212-ext-int-base.html)|`2026-12-13 19:38:00`|`ROB RUN`|
 |[Apex heirloom changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/787385-apex-heirloom-changer.html)|`2026-12-13 19:33:00`|`Apex Legends`|
 |[EAC static analysis &#45; call sites list](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787427-eac-static-analysis-call-sites-list.html)|`2026-12-13 19:31:00`|`Anti-Cheat Research`|
 |[RR Studio &#124; ROB RUN External & Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783647-rr-studio-rob-run-external-internal.html)|`2026-12-13 19:30:00`|`ROB RUN`|
