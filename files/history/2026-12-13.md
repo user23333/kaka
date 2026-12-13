@@ -65,9 +65,15 @@
 |2|[External FOV Changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60428)|`2026-12-13 07:38:26`|
 |3|[basic zh cheat newbiew tutorial](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60427)|`2026-12-13 07:38:26`|
 |5|[abyssrivals11&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60426)|`2026-12-13 07:38:26`|
+|0|[Shinoko&#45;Blue Archive v0&#46;1&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60438)|`2026-12-13 08:38:19`|
+|0|[Shinoko&#45;Resonance&#45;Solstice v0&#46;1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60437)|`2026-12-13 08:38:19`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RobRun FREE &#124; Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786556-robrun-free-release.html)|`2026-12-13 08:33:00`|`ROB RUN`|
+|[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-13 08:25:00`|`Wardogs`|
+|[Shinoko&#45;Blue Archive &#91; Blue Archive Cheat &#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/771588-shinoko-blue-archive-blue-archive-cheat.html)|`2026-12-13 08:25:00`|`Other MMORPG and Strategy`|
+|[Shinoko&#45;RESONANCE SOLSTICE &#91;RESONANCE SOLSTICE Chetoo&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/771293-shinoko-resonance-solstice-resonance-solstice-chetoo.html)|`2026-12-13 08:21:00`|`Other MMORPG and Strategy`|
 |[Show your cheat&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783585-cheat.html)|`2026-12-13 07:33:00`|`ROB RUN`|
 |[faceit&#45;physmem: Read arbitrary physical memory using FACEIT&#95;AC&#46;sys](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787285-faceit-physmem-read-arbitrary-physical-memory-using-faceit_ac-sys.html)|`2026-12-13 07:32:00`|`Anti-Cheat Research`|
 |[State of Decay: Year&#45;One Survival Edition &#45; Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/786522-decay-survival-edition-internal.html)|`2026-12-13 07:31:00`|`Other Single Player Games`|
