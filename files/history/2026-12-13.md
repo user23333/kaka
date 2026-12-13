@@ -81,6 +81,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Abiotic Factor Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780722-abiotic-factor-cheat.html)|`2026-12-13 23:27:00`|`Other FPS Games`|
+|[VASILE fork &#45; External roblox cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/786777-vasile-fork-external-roblox-cheat.html)|`2026-12-13 23:19:00`|`Roblox`|
+|[how do i get aimbot working?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787450-aimbot.html)|`2026-12-13 23:18:00`|`ROB RUN`|
+|[NiceTrainer Ultimate &#91;BETA&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/772424-nicetrainer-ultimate-beta.html)|`2026-12-13 23:06:00`|`Payday 2`|
 |[SPT &#40;Spt&#45;Aki&#41; Cheat Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/759480-spt-spt-aki-cheat-menu.html)|`2026-12-13 22:24:00`|`Escape from Tarkov`|
 |[Need help getting external visuals working in Rob Run &#40;Unity IL2CPP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786919-help-getting-external-visuals-rob-run-unity-il2cpp.html)|`2026-12-13 22:23:00`|`ROB RUN`|
 |[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-13 22:18:00`|`Rainbow Six Siege`|
