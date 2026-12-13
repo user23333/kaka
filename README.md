@@ -71,6 +71,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[NGS&#45;X / GRAP · MapleStory Classic World — Research Handover](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/779388-ngs-grap-maplestory-classic-world-research-handover.html)|`2026-12-13 13:24:00`|`Maple Story`|
+|[Back4Blood cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/732197-back4blood-cheat.html)|`2026-12-13 13:23:00`|`Other FPS Games`|
+|[college laptop, hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/pc-software/787237-college-laptop-hack.html)|`2026-12-13 13:19:00`|`PC Software`|
+|[MSC BlackCat1&#46;sys Grap/NGS Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/778263-msc-blackcat1-sys-grap-ngs-bypass.html)|`2026-12-13 13:00:00`|`Maple Story`|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-13 12:47:00`|`Other Games`|
+|[wrong offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787100-wrong-offsets.html)|`2026-12-13 12:47:00`|`Other Games`|
+|[Apex Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/716406-apex-reversal-structs-offsets.html)|`2026-12-13 12:47:00`|`Apex Legends`|
 |[EAC emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787402-eac-emulator.html)|`2026-12-13 12:27:00`|`ROB RUN`|
 |[Showcase thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/786563-showcase-thread.html)|`2026-12-13 12:22:00`|`Deadlock`|
 |[PointBlank Log AntiCheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/769872-pointblank-log-anticheat.html)|`2026-12-13 12:15:00`|`Anti-Cheat Research`|
