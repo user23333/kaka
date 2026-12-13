@@ -73,6 +73,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Apex heirloom changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/787385-apex-heirloom-changer.html)|`2026-12-13 19:33:00`|`Apex Legends`|
+|[EAC static analysis &#45; call sites list](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787427-eac-static-analysis-call-sites-list.html)|`2026-12-13 19:31:00`|`Anti-Cheat Research`|
+|[RR Studio &#124; ROB RUN External & Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783647-rr-studio-rob-run-external-internal.html)|`2026-12-13 19:30:00`|`ROB RUN`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-13 19:20:00`|`Palworld`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-13 19:14:00`|`Other FPS Games`|
 |[server plugins](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/minecraft/787423-server-plugins.html)|`2026-12-13 18:31:00`|`Minecraft`|
 |[Path Of Exile 2 Full Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/762602-path-exile-2-internal.html)|`2026-12-13 18:30:00`|`Other MMORPG and Strategy`|
 |[GoonBot Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/786886-goonbot-release.html)|`2026-12-13 18:26:00`|`Combat Master`|
