@@ -71,6 +71,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ocean robrun DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784741-ocean-robrun-dma.html)|`2026-12-13 17:11:00`|`ROB RUN`|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-13 17:10:00`|`Marvel Rivals`|
+|[Current maximum heist payout?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/787046-current-maximum-heist-payout.html)|`2026-12-13 17:00:00`|`Grand Theft Auto V`|
 |[VANTIX SkinChanger&#40;Knives,Gloves,Agents,Stickers,Keychains&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/756621-vantix-skinchanger-knives-gloves-agents-stickers-keychains.html)|`2026-12-13 16:19:00`|`Counter-Strike 2 Releases`|
 |[Fully working Rob Run Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787109-rob-run-spoofer.html)|`2026-12-13 16:17:00`|`ROB RUN`|
 |[External pymew / python cross&#45;platform ESP &#43; Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/star-wars-battlefront-2-a/784355-external-pymew-python-cross-platform-esp-aimbot.html)|`2026-12-13 16:13:00`|`Star Wars Battlefront 2`|
