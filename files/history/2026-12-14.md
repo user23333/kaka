@@ -12,6 +12,7 @@
 |15|[RobRun FREE &#124; Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786556-robrun-free-release.html)|`2026-12-14 00:38:22`|`rob-run`|
 |22|[Rob Rob AC update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786618-rob-rob-ac-update.html)|`2026-12-14 00:38:22`|`rob-run`|
 |10|[Robrun Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786815-robrun-cleaner.html)|`2026-12-14 18:38:29`|`rob-run`|
+|46|[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-14 22:38:32`|`anti-cheat-research`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -37,9 +38,22 @@
 |2|[Reamtch SDK 12/13/26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60459)|`2026-12-14 05:38:37`|
 |19|[seretonin&#46;clinic updated ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60458)|`2026-12-14 05:38:37`|
 |10|[Essentials](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60457)|`2026-12-14 05:38:37`|
+|87|[Rob Run Free &#91;UPDATED&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60487)|`2026-12-14 22:38:32`|
+|1|[Yuri&#45;REPO&#45;1&#46;0&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60486)|`2026-12-14 22:38:32`|
+|6|[NENYOO &#45; GTA VI Mod Menu v2612&#46;14&#46;0420](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60485)|`2026-12-14 22:38:32`|
+|1|[LORT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60484)|`2026-12-14 22:38:32`|
+|47|[Iris Silver Palace Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60483)|`2026-12-14 22:38:32`|
+|1|[sandstorm&#95;ESP&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60481)|`2026-12-14 22:38:32`|
+|2|[This code was NOT Made from scratch XD Pasted](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60480)|`2026-12-14 22:38:32`|
+|4|[dump&#46;py](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60479)|`2026-12-14 22:38:32`|
+|2|[AbioticCheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60478)|`2026-12-14 22:38:32`|
+|1|[OCULUS R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60477)|`2026-12-14 22:38:32`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787577-rob-run-internal-source.html)|`2026-12-14 22:27:00`|`ROB RUN`|
+|[Did anyone found a fix for the new mouse detection in rob run ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787581-found-fix-mouse-detection-rob-run.html)|`2026-12-14 22:24:00`|`ROB RUN`|
+|[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-14 22:09:00`|`Overwatch`|
 |[Chedule1 &#45; Schedule I Internal Cheat and Injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785796-chedule1-schedule-internal-cheat-injector.html)|`2026-12-14 21:36:00`|`Other Games`|
 |[CS2 Internal Gloves not updating in&#45;game](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787491-cs2-internal-gloves-updating-game.html)|`2026-12-14 21:21:00`|`Counter-Strike 2`|
 |[GTA VI &#45; EvNr Quick Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/786293-gta-vi-evnr-quick-loader.html)|`2026-12-14 21:08:00`|`Grand Theft Auto VI`|
