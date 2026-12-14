@@ -40,6 +40,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Chedule1 &#45; Schedule I Internal Cheat and Injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785796-chedule1-schedule-internal-cheat-injector.html)|`2026-12-14 21:36:00`|`Other Games`|
+|[CS2 Internal Gloves not updating in&#45;game](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787491-cs2-internal-gloves-updating-game.html)|`2026-12-14 21:21:00`|`Counter-Strike 2`|
+|[GTA VI &#45; EvNr Quick Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/786293-gta-vi-evnr-quick-loader.html)|`2026-12-14 21:08:00`|`Grand Theft Auto VI`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-14 21:06:00`|`HELLDIVERS 2`|
+|[Evitania Online &#45; Idle RPG CE Table](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787425-evitania-online-idle-rpg-ce-table.html)|`2026-12-14 20:55:00`|`Other Games`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-14 20:18:00`|`Other FPS Games`|
 |[DMA CHEAT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787155-dma-cheat.html)|`2026-12-14 20:11:00`|`Alternative Online Mods`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-14 20:00:00`|`Tom Clancy's The Division`|
