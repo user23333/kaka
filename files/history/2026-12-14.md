@@ -39,6 +39,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Looking for help&#33;&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/786726-looking-help.html)|`2026-12-14 08:36:00`|`C and C++`|
+|[Abiotic Factor Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780722-abiotic-factor-cheat.html)|`2026-12-14 08:31:00`|`Other FPS Games`|
+|[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2026-12-14 08:27:00`|`ARC Raiders`|
+|[OCULUS R6 &#45; HAVE ANY SIGHT ON ANY GUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787522-oculus-r6-sight-gun.html)|`2026-12-14 08:22:00`|`Rainbow Six Siege`|
+|[Rocket League Bot that plays for you &#45; Linux only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785116-rocket-league-bot-plays-linux.html)|`2026-12-14 08:18:00`|`Other Games`|
+|[Yuri&#45;Loftia &#124; Loftia Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/778135-yuri-loftia-loftia-cheats.html)|`2026-12-14 08:18:00`|`Other MMORPG and Strategy`|
+|[RobRun Spoofer / Woofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787523-robrun-spoofer-woofer.html)|`2026-12-14 08:17:00`|`ROB RUN`|
 |[Im using a hypervisor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787517-im-using-hypervisor.html)|`2026-12-14 07:14:00`|`Anti-Cheat Research`|
 |[Need help getting external visuals working in Rob Run &#40;Unity IL2CPP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786919-help-getting-external-visuals-rob-run-unity-il2cpp.html)|`2026-12-14 07:08:00`|`ROB RUN`|
 |[Anyone found a solution to the new EAC Aimbot mousemovement detection?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787516-found-solution-eac-aimbot-mousemovement-detection.html)|`2026-12-14 07:07:00`|`ROB RUN`|
