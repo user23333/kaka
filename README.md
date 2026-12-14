@@ -11,6 +11,7 @@
 |22|[Rob Rob AC update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786618-rob-rob-ac-update.html)|`2026-12-15 00:38:29`|`rob-run`|
 |10|[Robrun Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786815-robrun-cleaner.html)|`2026-12-15 00:38:29`|`rob-run`|
 |15|[Rob Run &#124; External ESP &#43; Aimbot &#124; Manual&#45;Mapped Kernel Driver &#40;Source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787511-rob-run-external-esp-aimbot-manual-mapped-kernel-driver-source.html)|`2026-12-15 00:38:29`|`rob-run`|
+|27|[Patched / Server&#45;Sided / Detected Features &#40;Latest Build&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786837-patched-server-sided-detected-features-build.html)|`2026-12-15 02:38:37`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-15 02:37:00`|`Escape from Tarkov`|
+|[Silver Palace Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787611-silver-palace-reversal-structs-offsets.html)|`2026-12-15 02:36:00`|`Other MMORPG and Strategy`|
+|[Sayless for Paladins &#45; &#40;Internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/paladins/787610-sayless-paladins-internal.html)|`2026-12-15 02:33:00`|`Paladins`|
+|[Did anyone found a fix for the new mouse detection in rob run ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787581-found-fix-mouse-detection-rob-run.html)|`2026-12-15 02:33:00`|`ROB RUN`|
+|[Battlefield 4 new update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/787034-battlefield-4-update.html)|`2026-12-15 02:24:00`|`Battlefield 4`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-15 02:19:00`|`Grand Theft Auto VI`|
+|[Simple Module Editor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/573662-simple-module-editor.html)|`2026-12-15 02:18:00`|`Elite: Dangerous`|
 |[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-15 01:36:00`|`Deadlock`|
 |[Apex lurch strafer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786305-apex-lurch-strafer.html)|`2026-12-15 01:35:00`|`Apex Legends`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-15 01:33:00`|`Other FPS Games`|
