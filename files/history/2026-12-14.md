@@ -39,6 +39,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[What should my next step be?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/786195-step.html)|`2026-12-14 08:50:00`|`Programming for Beginners`|
+|[Apex IA Traking Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786395-apex-ia-traking-aimbot.html)|`2026-12-14 08:48:00`|`Apex Legends`|
+|[beginner cheater](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/786233-beginner-cheater.html)|`2026-12-14 08:43:00`|`Programming for Beginners`|
+|[Driver signature](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/787188-driver-signature.html)|`2026-12-14 08:41:00`|`Programming for Beginners`|
 |[Looking for help&#33;&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/786726-looking-help.html)|`2026-12-14 08:36:00`|`C and C++`|
 |[Abiotic Factor Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780722-abiotic-factor-cheat.html)|`2026-12-14 08:31:00`|`Other FPS Games`|
 |[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2026-12-14 08:27:00`|`ARC Raiders`|
