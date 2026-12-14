@@ -28,6 +28,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-15 07:31:00`|`Team Fortress 2`|
+|[Full IDA Analysis Structure](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786540-ida-analysis-structure.html)|`2026-12-15 07:23:00`|`ROB RUN`|
+|[SmmMem &#45; Driverless Windows Memory Access Through SMM](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html)|`2026-12-15 07:03:00`|`Anti-Cheat Research`|
+|[Subnautica 2 External ESP & Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780292-subnautica-2-external-esp-trainer.html)|`2026-12-15 06:44:00`|`Other Games`|
 |[NiceTrainer Ultimate &#91;BETA&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/772424-nicetrainer-ultimate-beta.html)|`2026-12-15 06:38:00`|`Payday 2`|
 |[Is robrun external can be made with rust or stay with c&#43;&#43;?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787631-robrun-external-rust-stay.html)|`2026-12-15 06:38:00`|`ROB RUN`|
 |[Need help whit arena breakout infinite pls](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787632-help-whit-arena-breakout-infinite-pls.html)|`2026-12-15 06:34:00`|`Other FPS Games`|
