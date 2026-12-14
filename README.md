@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-15 01:36:00`|`Deadlock`|
+|[Apex lurch strafer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786305-apex-lurch-strafer.html)|`2026-12-15 01:35:00`|`Apex Legends`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-15 01:33:00`|`Other FPS Games`|
+|[Byovd Method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786780-byovd-method.html)|`2026-12-15 01:32:00`|`ROB RUN`|
+|[Fully working spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786219-spoofer.html)|`2026-12-15 01:24:00`|`ROB RUN`|
+|[Rob Run &#124; External ESP &#43; Aimbot &#124; Manual&#45;Mapped Kernel Driver &#40;Source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787511-rob-run-external-esp-aimbot-manual-mapped-kernel-driver-source.html)|`2026-12-15 01:15:00`|`ROB RUN`|
+|[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-15 00:56:00`|`Call of Duty: Black Ops 7`|
+|[How do you create a stable and optimized ESP?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/786913-create-stable-optimized-esp.html)|`2026-12-15 00:52:00`|`Wardogs`|
 |[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-15 00:36:00`|`Counter-Strike 2`|
 |[Alternative methods for aimbot without write mem](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787578-alternative-methods-aimbot-write-mem.html)|`2026-12-15 00:28:00`|`ROB RUN`|
 |[working on razer bypass for r6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787176-razer-bypass-r6.html)|`2026-12-15 00:26:00`|`Rainbow Six Siege`|
