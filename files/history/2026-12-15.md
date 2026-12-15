@@ -30,6 +30,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Roulette Cheat RobRun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787702-roulette-cheat-robrun.html)|`2026-12-15 17:07:00`|`ROB RUN`|
+|[CODG Toolbox Overlay &#45; Extinction, Aimbot & ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-ghosts/779639-codg-toolbox-overlay-extinction-aimbot-esp.html)|`2026-12-15 17:06:00`|`Call of Duty: Ghosts`|
 |[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-15 16:36:00`|`Other Games`|
 |[Need help with perm spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786672-help-perm-spoofing.html)|`2026-12-15 16:31:00`|`Rainbow Six Siege`|
 |[CSS Mikuware Internal Multihack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/766417-css-mikuware-internal-multihack.html)|`2026-12-15 16:05:00`|`CounterStrike Source`|
