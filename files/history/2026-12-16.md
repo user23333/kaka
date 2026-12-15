@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run &#124; External ESP &#43; Aimbot &#124; Manual&#45;Mapped Kernel Driver &#40;Source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787511-rob-run-external-esp-aimbot-manual-mapped-kernel-driver-source.html)|`2026-12-16 04:34:00`|`ROB RUN`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-16 04:23:00`|`Grand Theft Auto VI`|
+|[NGS&#45;X / GRAP · MapleStory Classic World — Research Handover](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/779388-ngs-grap-maplestory-classic-world-research-handover.html)|`2026-12-16 04:20:00`|`Maple Story`|
+|[Rob Run perm spoofer question?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787777-rob-run-perm-spoofer-question.html)|`2026-12-16 04:12:00`|`ROB RUN`|
+|[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-16 04:10:00`|`Overwatch`|
+|[GTA IV &#45; Port for Windows](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/783388-gta-iv-port-windows.html)|`2026-12-16 04:09:00`|`Grand Theft Auto VI`|
+|[Aimbot not working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787102-aimbot.html)|`2026-12-16 04:03:00`|`ROB RUN`|
 |[hi i am trying to make an auto parry in balde ball in roblox](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787774-hi-am-trying-auto-parry-balde-ball-roblox.html)|`2026-12-16 03:32:00`|`Roblox`|
 |[ARGUS &#45; OPEN SOURCE DRONE TRACKING](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787514-argus-source-drone-tracking.html)|`2026-12-16 03:30:00`|`Rainbow Six Siege`|
 |[Need help with perm spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786672-help-perm-spoofing.html)|`2026-12-16 03:28:00`|`Rainbow Six Siege`|
