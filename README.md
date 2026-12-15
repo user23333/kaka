@@ -30,6 +30,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Does EAC inspect network and disk filter drivers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787661-eac-inspect-network-disk-filter-drivers.html)|`2026-12-15 12:32:00`|`ROB RUN`|
+|[Finals DMA Windows](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/787659-finals-dma-windows.html)|`2026-12-15 11:56:00`|`THE FINALS`|
+|[Project Zomboid Internal &#124; PienZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/767513-project-zomboid-internal-pienz.html)|`2026-12-15 11:46:00`|`Other MMORPG and Strategy`|
+|[Help with fast&#45;loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/787630-help-fast-loot.html)|`2026-12-15 11:46:00`|`Rust`|
 |[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-15 11:29:00`|`Overwatch`|
 |[External Vibecoded ESP for Bodycam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780220-external-vibecoded-esp-bodycam.html)|`2026-12-15 11:28:00`|`Other FPS Games`|
 |[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-15 11:15:00`|`Other MMORPG and Strategy`|
