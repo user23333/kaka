@@ -28,6 +28,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Psyko&#46;cs &#45; External CS2 &#124; ESP, Triggerbot, Radar, Glow, Auto&#45;Update Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/786890-psyko-cs-external-cs2-esp-triggerbot-radar-glow-auto-update-offsets.html)|`2026-12-16 07:08:00`|`Counter-Strike 2 Releases`|
+|[Rodblox Rivals &#45; ESP &#43; Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787460-rodblox-rivals-esp-aimbot.html)|`2026-12-16 06:59:00`|`Roblox`|
+|[Frontier Companion — Red Dead Online Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/784487-frontier-companion-red-dead-online-internal-menu.html)|`2026-12-16 06:49:00`|`Red Dead Redemption 2`|
 |[Looking for a Simple and Working Anti&#45;Recoil Solution After the Latest Patch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786471-looking-simple-anti-recoil-solution-patch.html)|`2026-12-16 06:11:00`|`Rainbow Six Siege`|
 |[Back4Blood cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/732197-back4blood-cheat.html)|`2026-12-16 06:10:00`|`Other FPS Games`|
 |[complex weather system](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/787788-complex-weather-system.html)|`2026-12-16 06:00:00`|`Team Fortress 2`|
