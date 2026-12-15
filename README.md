@@ -11,6 +11,7 @@
 |46|[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-16 00:38:45`|`anti-cheat-research`|
 |21|[Rob Run Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787577-rob-run-internal-source.html)|`2026-12-16 00:38:45`|`rob-run`|
 |20|[Iris Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787467-iris-silver-palace.html)|`2026-12-16 00:38:45`|`other-mmorpg-and-strategy`|
+|8|[RobRun Spoofer / Woofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787523-robrun-spoofer-woofer.html)|`2026-12-16 06:38:54`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Looking for a Simple and Working Anti&#45;Recoil Solution After the Latest Patch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786471-looking-simple-anti-recoil-solution-patch.html)|`2026-12-16 06:11:00`|`Rainbow Six Siege`|
+|[Back4Blood cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/732197-back4blood-cheat.html)|`2026-12-16 06:10:00`|`Other FPS Games`|
+|[complex weather system](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/787788-complex-weather-system.html)|`2026-12-16 06:00:00`|`Team Fortress 2`|
+|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-16 05:54:00`|`Other MMORPG and Strategy`|
 |[NENYOO &#45; GTA VI Mod Menu &#40;ASI&#41; &#124; Spooner, Model Changer, Addon Peds & Fun Guns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787560-nenyoo-gta-vi-mod-menu-asi-spooner-model-changer-addon-peds-fun-guns.html)|`2026-12-16 05:35:00`|`Grand Theft Auto VI`|
 |[EAC EOS h1&#46;sys — HWID & manual&#45;map detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787783-eac-eos-h1-sys-hwid-manual-map-detection.html)|`2026-12-16 05:34:00`|`ROB RUN`|
 |[VeoxDMA Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/780960-veoxdma-rob-run.html)|`2026-12-16 05:34:00`|`ROB RUN`|
