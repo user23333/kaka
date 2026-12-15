@@ -31,6 +31,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Any working spoofers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787730-spoofers.html)|`2026-12-15 21:24:00`|`ROB RUN`|
+|[The Isle Pak Mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786811-isle-pak-mod.html)|`2026-12-15 21:20:00`|`Other FPS Games`|
+|[Desync method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/766339-desync-method.html)|`2026-12-15 21:12:00`|`Roblox`|
 |[NGS&#45;X / GRAP · MapleStory Classic World — Research Handover](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/779388-ngs-grap-maplestory-classic-world-research-handover.html)|`2026-12-15 20:11:00`|`Maple Story`|
 |[ROS ORIGIN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rules-of-survival/786344-ros-origin.html)|`2026-12-15 19:58:00`|`Rules of Survival`|
 |[High&#45;Tech Crimebound IDs](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/787726-tech-crimebound-ids.html)|`2026-12-15 19:52:00`|`Payday 3`|
