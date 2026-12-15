@@ -27,6 +27,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[hi i am trying to make an auto parry in balde ball in roblox](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787774-hi-am-trying-auto-parry-balde-ball-roblox.html)|`2026-12-16 03:32:00`|`Roblox`|
+|[ARGUS &#45; OPEN SOURCE DRONE TRACKING](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787514-argus-source-drone-tracking.html)|`2026-12-16 03:30:00`|`Rainbow Six Siege`|
+|[Need help with perm spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786672-help-perm-spoofing.html)|`2026-12-16 03:28:00`|`Rainbow Six Siege`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-16 03:25:00`|`HELLDIVERS 2`|
+|[fully rebuilt Source2 gamemovement](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787763-rebuilt-source2-gamemovement.html)|`2026-12-16 03:22:00`|`Counter-Strike 2`|
+|[DMA detections](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786783-dma-detections.html)|`2026-12-16 03:22:00`|`Rainbow Six Siege`|
 |[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-16 02:32:00`|`Apex Legends`|
 |[DayZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/104269-dayz-reversal-structs-offsets.html)|`2026-12-16 02:28:00`|`DayZ SA`|
 |[Fully working spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786219-spoofer.html)|`2026-12-16 02:26:00`|`ROB RUN`|
