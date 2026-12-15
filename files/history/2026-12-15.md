@@ -12,6 +12,8 @@
 |10|[Robrun Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786815-robrun-cleaner.html)|`2026-12-15 00:38:29`|`rob-run`|
 |15|[Rob Run &#124; External ESP &#43; Aimbot &#124; Manual&#45;Mapped Kernel Driver &#40;Source&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787511-rob-run-external-esp-aimbot-manual-mapped-kernel-driver-source.html)|`2026-12-15 00:38:29`|`rob-run`|
 |27|[Patched / Server&#45;Sided / Detected Features &#40;Latest Build&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786837-patched-server-sided-detected-features-build.html)|`2026-12-15 02:38:37`|`rob-run`|
+|46|[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-15 10:38:53`|`anti-cheat-research`|
+|19|[Anyone found a solution to the new EAC Aimbot mousemovement detection?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787331-found-solution-eac-aimbot-mousemovement-detection.html)|`2026-12-15 10:38:53`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -28,6 +30,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-15 10:37:00`|`Other MMORPG and Strategy`|
+|[my spoofer didnt work today](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787652-spoofer-didnt.html)|`2026-12-15 10:35:00`|`ROB RUN`|
+|[RobRun Spoofer / Woofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787523-robrun-spoofer-woofer.html)|`2026-12-15 10:32:00`|`ROB RUN`|
+|[&#91;OW2&#93; Unleashed DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/780397-ow2-unleashed-dma.html)|`2026-12-15 10:27:00`|`Overwatch`|
+|[Essentials Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787472-essentials-internal.html)|`2026-12-15 10:23:00`|`Counter-Strike 2`|
 |[Deadpoly Free Weekend til Oct 26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/778020-deadpoly-free-weekend-til-oct-26-a.html)|`2026-12-15 09:37:00`|`Other Games`|
 |[Deadlock Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/787648-deadlock-chams.html)|`2026-12-15 09:37:00`|`Deadlock`|
 |[AraOps v2 &#45; BO2 pluto ZM &#43; MP &#45; internal cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-2-a/786422-araops-v2-bo2-pluto-zm-mp-internal-cheat.html)|`2026-12-15 09:28:00`|`Call of Duty: Black Ops 2`|
