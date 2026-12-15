@@ -31,6 +31,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[DMA detections](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786783-dma-detections.html)|`2026-12-15 22:36:00`|`Rainbow Six Siege`|
+|[R6 Dma going forward](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786574-r6-dma-forward.html)|`2026-12-15 22:32:00`|`Rainbow Six Siege`|
+|[Auris &#45; Visualise Audio Tool For R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787493-auris-visualise-audio-tool-r6.html)|`2026-12-15 22:30:00`|`Rainbow Six Siege`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-15 22:29:00`|`Palworld`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-15 22:28:00`|`Rust`|
+|[PandoraDMA Tool v2&#46;1&#46;0 &#45; DNA ID, Flash, Speed Test, Drivers &#40;Windows&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787287-pandoradma-tool-v2-1-0-dna-id-flash-speed-test-drivers-windows.html)|`2026-12-15 22:21:00`|`Anti-Cheat Research`|
 |[Any working spoofers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787730-spoofers.html)|`2026-12-15 21:24:00`|`ROB RUN`|
 |[The Isle Pak Mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786811-isle-pak-mod.html)|`2026-12-15 21:20:00`|`Other FPS Games`|
 |[Desync method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/766339-desync-method.html)|`2026-12-15 21:12:00`|`Roblox`|
