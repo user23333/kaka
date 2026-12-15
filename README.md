@@ -31,6 +31,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-15 19:26:00`|`Other FPS Games`|
+|[Rob Run Clumsy Dupe item method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785617-rob-run-clumsy-dupe-item-method.html)|`2026-12-15 19:12:00`|`ROB RUN`|
 |[AION 2 ABYSS GLITCH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787663-aion-2-abyss-glitch.html)|`2026-12-15 18:32:00`|`Other MMORPG and Strategy`|
 |[CS2 Gamers&#45;Club ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787716-cs2-gamers-club-esp.html)|`2026-12-15 18:20:00`|`Counter-Strike 2`|
 |[Roulette Cheat RobRun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787702-roulette-cheat-robrun.html)|`2026-12-15 17:07:00`|`ROB RUN`|
