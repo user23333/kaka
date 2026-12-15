@@ -15,6 +15,7 @@
 |46|[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-15 10:38:53`|`anti-cheat-research`|
 |19|[Anyone found a solution to the new EAC Aimbot mousemovement detection?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787331-found-solution-eac-aimbot-mousemovement-detection.html)|`2026-12-15 10:38:53`|`rob-run`|
 |18|[Rob Run Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787577-rob-run-internal-source.html)|`2026-12-15 18:38:19`|`rob-run`|
+|20|[Iris Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787467-iris-silver-palace.html)|`2026-12-15 23:38:36`|`other-mmorpg-and-strategy`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -28,9 +29,16 @@
 |10|[dump&#46;py](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60479)|`2026-12-15 00:38:29`|
 |3|[AbioticCheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60478)|`2026-12-15 00:38:29`|
 |13|[OCULUS R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60477)|`2026-12-15 00:38:29`|
+|1|[Psyko&#46;cs &#45; External CS2 1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60491)|`2026-12-15 23:38:36`|
+|1|[EvNr Quick Loader v1&#46;0&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60490)|`2026-12-15 23:38:36`|
+|8|[robruninternalsource](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60489)|`2026-12-15 23:38:36`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[GTA VI &#45; EvNr Quick Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/786293-gta-vi-evnr-quick-loader.html)|`2026-12-15 23:37:00`|`Grand Theft Auto VI`|
+|[Could someone please help me with ESP and radar integration in MW4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787743-please-help-esp-radar-integration-mw4.html)|`2026-12-15 23:27:00`|`Call of Duty: Black Ops 7`|
+|[Arc Raiders DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/777569-arc-raiders-dma.html)|`2026-12-15 23:26:00`|`ARC Raiders`|
+|[A New Joker Has Entered the Game &#124; joker47H](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/787234-joker-entered-game-joker47h.html)|`2026-12-15 23:23:00`|`Introductions`|
 |[DMA detections](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786783-dma-detections.html)|`2026-12-15 22:36:00`|`Rainbow Six Siege`|
 |[R6 Dma going forward](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786574-r6-dma-forward.html)|`2026-12-15 22:32:00`|`Rainbow Six Siege`|
 |[Auris &#45; Visualise Audio Tool For R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787493-auris-visualise-audio-tool-r6.html)|`2026-12-15 22:30:00`|`Rainbow Six Siege`|
