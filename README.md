@@ -29,6 +29,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SmmMem &#45; Driverless Windows Memory Access Through SMM](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html)|`2026-12-16 19:37:00`|`Anti-Cheat Research`|
+|[HumanitZ 1&#46;0 Psyko Trainer SoloPlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784634-humanitz-1-0-psyko-trainer-soloplay.html)|`2026-12-16 19:04:00`|`Other FPS Games`|
+|[Lowest&#45;latency capture card → TensorRT pipeline at 240 fps on Windows: please review](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/787196-lowest-latency-capture-card-tensorrt-pipeline-240-fps-windows-please-review.html)|`2026-12-16 18:47:00`|`General Programming and Reversing`|
 |[Halloween: The Game External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/772033-halloween-game-external.html)|`2026-12-16 18:30:00`|`Other Games`|
 |[what is the latest public driver shared here?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787834-public-driver-shared.html)|`2026-12-16 18:18:00`|`ROB RUN`|
 |[EAC&#45;EOS Emulator / Proxy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/774464-eac-eos-emulator-proxy.html)|`2026-12-16 18:04:00`|`Anti-Cheat Research`|
