@@ -29,6 +29,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How to make own kernel driver and how to sign it?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787846-own-kernel-driver-sign.html)|`2026-12-16 21:35:00`|`ROB RUN`|
+|[Aniimo Arkhan Reloaded](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/780135-aniimo-arkhan-reloaded.html)|`2026-12-16 21:33:00`|`Other MMORPG and Strategy`|
+|[Palworld Internal for 0&#46;7&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/760449-palworld-internal-0-7-3-a.html)|`2026-12-16 21:19:00`|`Palworld`|
+|[7 Days to die Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786878-7-days-die-internal.html)|`2026-12-16 21:01:00`|`Other FPS Games`|
 |[Forge Method Perfect Recoil](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/781769-forge-method-perfect-recoil.html)|`2026-12-16 20:31:00`|`Rainbow Six Siege`|
 |[fully rebuilt Source2 bullet penetration](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787841-rebuilt-source2-bullet-penetration.html)|`2026-12-16 20:28:00`|`Counter-Strike 2`|
 |[CSGO/CS2 HWID SPOOFER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787167-csgo-cs2-hwid-spoofer.html)|`2026-12-16 20:24:00`|`Anti-Cheat Research`|
