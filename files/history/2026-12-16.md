@@ -29,6 +29,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Forge Method Perfect Recoil](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/781769-forge-method-perfect-recoil.html)|`2026-12-16 20:31:00`|`Rainbow Six Siege`|
+|[fully rebuilt Source2 bullet penetration](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787841-rebuilt-source2-bullet-penetration.html)|`2026-12-16 20:28:00`|`Counter-Strike 2`|
+|[CSGO/CS2 HWID SPOOFER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787167-csgo-cs2-hwid-spoofer.html)|`2026-12-16 20:24:00`|`Anti-Cheat Research`|
+|[avoid screen capture from anticheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787108-avoid-screen-capture-anticheats.html)|`2026-12-16 20:23:00`|`Alternative Online Mods`|
+|[looking for ideas on improving trigger and silent for fivem external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787640-looking-ideas-improving-trigger-silent-fivem-external.html)|`2026-12-16 20:20:00`|`Alternative Online Mods`|
+|[Current maximum heist payout?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/787046-current-maximum-heist-payout.html)|`2026-12-16 19:56:00`|`Grand Theft Auto V`|
 |[SmmMem &#45; Driverless Windows Memory Access Through SMM](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html)|`2026-12-16 19:37:00`|`Anti-Cheat Research`|
 |[HumanitZ 1&#46;0 Psyko Trainer SoloPlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784634-humanitz-1-0-psyko-trainer-soloplay.html)|`2026-12-16 19:04:00`|`Other FPS Games`|
 |[Lowest&#45;latency capture card → TensorRT pipeline at 240 fps on Windows: please review](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/787196-lowest-latency-capture-card-tensorrt-pipeline-240-fps-windows-please-review.html)|`2026-12-16 18:47:00`|`General Programming and Reversing`|
