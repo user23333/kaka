@@ -29,6 +29,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run Clumsy Dupe item method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785617-rob-run-clumsy-dupe-item-method.html)|`2026-12-16 22:36:00`|`ROB RUN`|
+|[EFT MetadataDecrypt Gui](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/781759-eft-metadatadecrypt-gui.html)|`2026-12-16 22:35:00`|`Escape from Tarkov`|
 |[How to make own kernel driver and how to sign it?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787846-own-kernel-driver-sign.html)|`2026-12-16 21:35:00`|`ROB RUN`|
 |[Aniimo Arkhan Reloaded](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/780135-aniimo-arkhan-reloaded.html)|`2026-12-16 21:33:00`|`Other MMORPG and Strategy`|
 |[Palworld Internal for 0&#46;7&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/760449-palworld-internal-0-7-3-a.html)|`2026-12-16 21:19:00`|`Palworld`|
