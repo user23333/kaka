@@ -27,6 +27,16 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Vulnerable Drivers Using MmMapIoSpace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787473-vulnerable-drivers-using-mmmapiospace.html)|`2026-12-17 01:36:00`|`Anti-Cheat Research`|
+|[Natural Selection 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780729-natural-selection-2-a.html)|`2026-12-17 01:30:00`|`Other Games`|
+|[Aimbot cs2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787854-aimbot-cs2.html)|`2026-12-17 01:29:00`|`Counter-Strike 2`|
+|[RobRun FREE &#124; Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786556-robrun-free-release.html)|`2026-12-17 01:24:00`|`ROB RUN`|
+|[Vampir Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/779672-vampir-internal.html)|`2026-12-17 01:21:00`|`Other MMORPG and Strategy`|
+|[apex 1pc MAKCU COLORBOT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/777505-apex-1pc-makcu-colorbot.html)|`2026-12-17 01:17:00`|`Apex Legends`|
+|[Warzone DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/772813-warzone-dma.html)|`2026-12-17 01:12:00`|`Call of Duty: Black Ops 7`|
+|[Vanguard Devirt Dump &#40;vgk&#46;sys &#43; vgc&#46;exe &#43; vgm&#46;exe &#43; vgrl&#46;dll&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787642-vanguard-devirt-dump-vgk-sys-vgc-exe-vgm-exe-vgrl-dll.html)|`2026-12-17 01:12:00`|`Anti-Cheat Research`|
+|[POLYGON &#45; polysucks new vibecoded external cheet](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/783357-polygon-polysucks-vibecoded-external-cheet.html)|`2026-12-17 01:10:00`|`Other FPS Games`|
+|[Patched / Server&#45;Sided / Detected Features &#40;Latest Build&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786837-patched-server-sided-detected-features-build.html)|`2026-12-17 01:10:00`|`ROB RUN`|
 |[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2026-12-17 00:35:00`|`ROB RUN`|
 |[Asuna Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787833-asuna-silver-palace.html)|`2026-12-17 00:29:00`|`Other MMORPG and Strategy`|
 |[OCULUS R6 &#45; HAVE ANY SIGHT ON ANY GUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787522-oculus-r6-sight-gun.html)|`2026-12-17 00:27:00`|`Rainbow Six Siege`|
