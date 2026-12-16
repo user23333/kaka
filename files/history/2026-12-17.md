@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-17 02:37:00`|`Escape from Tarkov`|
+|[BOCW Internal &#45;2D ESP &#43; Aimbot &#45; Only Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/767457-bocw-internal-2d-esp-aimbot-steam.html)|`2026-12-17 02:27:00`|`Call of Duty: Black Ops Cold War`|
+|[REPO Shade Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780354-repo-shade-internal.html)|`2026-12-17 02:27:00`|`Other Games`|
+|[Seretonin&#46;clinic Fully Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/787158-seretonin-clinic-updated.html)|`2026-12-17 02:25:00`|`Rust`|
+|[High&#45;Tech Crimebound IDs](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/787726-tech-crimebound-ids.html)|`2026-12-17 02:21:00`|`Payday 3`|
+|[fully rebuilt Source2 bullet penetration](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787841-rebuilt-source2-bullet-penetration.html)|`2026-12-17 02:17:00`|`Counter-Strike 2`|
+|[Wardogs DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/772332-wardogs-dma.html)|`2026-12-17 02:15:00`|`Wardogs`|
 |[BF6 simple base](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-6-a/787551-bf6-simple-base.html)|`2026-12-17 01:55:00`|`Battlefield 6`|
 |[Driver signature](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/787188-driver-signature.html)|`2026-12-17 01:55:00`|`Programming for Beginners`|
 |[My Source Code Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/gunbound/744565-source-code-aimbot.html)|`2026-12-17 01:51:00`|`Gunbound`|
