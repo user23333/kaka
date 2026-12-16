@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[What's backtrack?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/787782-whats-backtrack.html)|`2026-12-17 07:32:00`|`Garry's Mod`|
+|[RWND &#45; Shadow legacy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786208-rwnd-shadow-legacy.html)|`2026-12-17 07:20:00`|`Rainbow Six Siege`|
+|[Standard Procedures ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787902-standard-procedures.html)|`2026-12-17 07:00:00`|`Other FPS Games`|
+|[Anyone tried MouseClassServiceCallback on Rob Run?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787798-tried-mouseclassservicecallback-rob-run.html)|`2026-12-17 06:52:00`|`ROB RUN`|
+|[Sea of Thieves Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/278391-sea-thieves-reversal-structs-offsets.html)|`2026-12-17 06:47:00`|`Sea of Thieves`|
+|[Hwid ban&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/787908-hwid-ban.html)|`2026-12-17 06:46:00`|`Apex Legends`|
 |[WillowMS v179](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/787906-willowms-v179.html)|`2026-12-17 06:34:00`|`Maple Story`|
 |[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-17 06:32:00`|`Anti-Cheat Research`|
 |[GTA6 &#124; Simple Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787905-gta6-simple-mod-menu.html)|`2026-12-17 06:29:00`|`Grand Theft Auto VI`|
