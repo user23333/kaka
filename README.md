@@ -28,6 +28,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[redm tx admin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/787140-redm-tx-admin.html)|`2026-12-17 05:32:00`|`Introductions`|
+|[umbra &#45; external esp/skeleton/aimbot/triggerbot &#43; optional kernal module mode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/770676-umbra-external-esp-skeleton-aimbot-triggerbot-optional-kernal-module-mode.html)|`2026-12-17 05:28:00`|`THE FINALS`|
+|[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-17 05:25:00`|`Counter-Strike 2`|
+|[NEW cs2 CHEATS](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787644-cs2-cheats.html)|`2026-12-17 05:24:00`|`Counter-Strike 2`|
+|[fully rebuilt Source2 gamemovement](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787763-rebuilt-source2-gamemovement.html)|`2026-12-17 05:22:00`|`Counter-Strike 2`|
+|[Any updated SDK?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/787898-updated-sdk.html)|`2026-12-17 05:22:00`|`Wardogs`|
+|[Internal Cheeto](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/736601-internal-cheeto.html)|`2026-12-17 05:21:00`|`Payday 3`|
+|[What music are you listening right now?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/music-and-videos/86098-music-listening.html)|`2026-12-17 05:21:00`|`Music and Videos`|
+|[Tom Clancy's Ghost Recon Crimebond IDs](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/783521-tom-clancys-ghost-recon-crimebond-ids.html)|`2026-12-17 05:19:00`|`Payday 3`|
 |[Frontier Companion — Red Dead Online Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/784487-frontier-companion-red-dead-online-internal-menu.html)|`2026-12-17 04:36:00`|`Red Dead Redemption 2`|
 |[Fully working spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786219-spoofer.html)|`2026-12-17 04:32:00`|`ROB RUN`|
 |[High&#45;Performance FindPattern](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/779912-performance-findpattern.html)|`2026-12-17 04:30:00`|`C and C++`|
