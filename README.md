@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Darkest Hour: Europe '44&#45;'45](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782105-darkest-hour-europe-44-45-a.html)|`2026-12-16 12:29:00`|`Other FPS Games`|
+|[Vampir Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/779672-vampir-internal.html)|`2026-12-16 12:21:00`|`Other MMORPG and Strategy`|
+|[Ros Infinity External cheat with aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/ros-releases/787091-ros-infinity-external-cheat-aimbot.html)|`2026-12-16 12:04:00`|`RoS Releases`|
+|[&#91;Question&#93; EAC&#45;EOS emulator after 2 Dec &#45; what actually gates the session?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785446-question-eac-eos-emulator-2-dec-actually-gates-session.html)|`2026-12-16 11:49:00`|`ROB RUN`|
+|[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-16 11:42:00`|`Call of Duty: Black Ops Cold War`|
+|[Project Zomboid Internal &#124; PienZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/767513-project-zomboid-internal-pienz.html)|`2026-12-16 11:40:00`|`Other MMORPG and Strategy`|
 |[Wonderking Classsic hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/786566-wonderking-classsic-hack.html)|`2026-12-16 11:19:00`|`Other MMORPG and Strategy`|
 |[Dark RUN &#40;ROB RUN&#41; — Full ESP, Aim &#43; Skeleton &#124; External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781280-dark-run-rob-run-esp-aim-skeleton-external.html)|`2026-12-16 11:15:00`|`ROB RUN`|
 |[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-16 11:13:00`|`Other Games`|
