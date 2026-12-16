@@ -11,6 +11,7 @@
 |11|[RobRun Spoofer / Woofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787523-robrun-spoofer-woofer.html)|`2026-12-17 00:38:07`|`rob-run`|
 |23|[Iris Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787467-iris-silver-palace.html)|`2026-12-17 00:38:07`|`other-mmorpg-and-strategy`|
 |28|[my spoofer didnt work today](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787652-spoofer-didnt.html)|`2026-12-17 00:38:07`|`rob-run`|
+|2|[Fearly Client Spoofer &#45; ROB RUN HWID Spoofer & Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787247-fearly-client-spoofer-rob-run-hwid-spoofer-cleaner.html)|`2026-12-17 04:38:28`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Frontier Companion — Red Dead Online Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/784487-frontier-companion-red-dead-online-internal-menu.html)|`2026-12-17 04:36:00`|`Red Dead Redemption 2`|
+|[Fully working spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786219-spoofer.html)|`2026-12-17 04:32:00`|`ROB RUN`|
+|[High&#45;Performance FindPattern](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/779912-performance-findpattern.html)|`2026-12-17 04:30:00`|`C and C++`|
+|[discord overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787127-discord-overlay.html)|`2026-12-17 04:27:00`|`Anti-Cheat Research`|
+|[Reason u cant play if ur new](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787884-reason-cant-play-ur.html)|`2026-12-17 04:21:00`|`ROB RUN`|
+|[CRSED F&#46;O&#46;A&#46;D upcoming cheat release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780944-crsed-upcoming-cheat-release.html)|`2026-12-17 04:15:00`|`Other Games`|
+|[RP2040&#95;HOST implements apex macro](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/721478-rp2040_host-implements-apex-macro.html)|`2026-12-17 04:14:00`|`Apex Legends`|
 |[Rob Run EAC Breakdown 11/30/26 &#45; 12/4/26 Update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786046-rob-run-eac-breakdown-11-30-26-12-4-26-update.html)|`2026-12-17 03:34:00`|`ROB RUN`|
 |[Own tickets own heartbeats clients still zero](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/784210-own-tickets-own-heartbeats-clients-zero.html)|`2026-12-17 03:31:00`|`Alternative Online Mods`|
 |[Discord Phoenix Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787225-discord-phoenix-overlay.html)|`2026-12-17 03:29:00`|`Anti-Cheat Research`|
