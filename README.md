@@ -29,6 +29,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RazeHack &#124; Counter&#45;Strike: Source x64 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/half-life/787992-razehack-counter-strike-source-x64-internal.html)|`2026-12-17 23:32:00`|`Half Life`|
+|[Tom Clancy's The Division 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/320082-tom-clancys-division-2-reversal-structs-offsets.html)|`2026-12-17 23:30:00`|`Tom Clancy's The Division`|
+|[Are you ready to dive into the FiveM RobRun?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787242-ready-dive-fivem-robrun.html)|`2026-12-17 23:26:00`|`Alternative Online Mods`|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-17 23:15:00`|`Tom Clancy's The Division`|
 |[TD2 Xuro, Read and Write External&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/784311-td2-xuro-read-write-external.html)|`2026-12-17 22:33:00`|`Tom Clancy's The Division`|
 |[I just wanna have my own cheat :c](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare/786944-wanna-own-cheat.html)|`2026-12-17 22:29:00`|`Call of Duty: Modern Warfare`|
 |[Robrun Spoofer &#91;Cracked&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787975-robrun-spoofer-cracked.html)|`2026-12-17 22:27:00`|`ROB RUN`|
