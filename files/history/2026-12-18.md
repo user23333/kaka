@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Nexon Game Security &#40;NGS&#41; reversal and information](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/774474-nexon-game-security-ngs-reversal-information.html)|`2026-12-18 04:37:00`|`Anti-Cheat Research`|
+|[looking for ideas on improving trigger and silent for fivem external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787640-looking-ideas-improving-trigger-silent-fivem-external.html)|`2026-12-18 04:32:00`|`Alternative Online Mods`|
+|[Finals DMA Windows](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/787659-finals-dma-windows.html)|`2026-12-18 04:32:00`|`THE FINALS`|
+|[CRSED F&#46;O&#46;A&#46;D upcoming cheat release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780944-crsed-upcoming-cheat-release.html)|`2026-12-18 04:31:00`|`Other Games`|
+|[Vanguard Devirt Dump &#40;vgk&#46;sys &#43; vgc&#46;exe &#43; vgm&#46;exe &#43; vgrl&#46;dll&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787642-vanguard-devirt-dump-vgk-sys-vgc-exe-vgm-exe-vgrl-dll.html)|`2026-12-18 04:24:00`|`Anti-Cheat Research`|
+|[OW2 2&#46;26&#46;0&#46;0&#46;155905 multiplayer entity list](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/788000-ow2-2-26-0-0-155905-multiplayer-entity-list.html)|`2026-12-18 04:23:00`|`Overwatch`|
+|[SHOWCASE UR CHEAT &#40;WARDOGS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/785494-showcase-ur-cheat-wardogs.html)|`2026-12-18 04:21:00`|`Wardogs`|
 |[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-18 03:37:00`|`Rust`|
 |[kdmapper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788020-kdmapper.html)|`2026-12-18 03:30:00`|`Rust`|
 |[Essentials Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787472-essentials-internal.html)|`2026-12-18 03:27:00`|`Counter-Strike 2`|
