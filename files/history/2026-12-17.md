@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dead Frontier 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/483551-dead-frontier-2-a.html)|`2026-12-17 11:37:00`|`Other FPS Games`|
+|[Marvel Rivals Parallax](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/775506-marvel-rivals-parallax.html)|`2026-12-17 11:33:00`|`Marvel Rivals`|
+|[Poltergeist Internal &#45; Legit &#40;No rage&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/779724-poltergeist-internal-legit-rage.html)|`2026-12-17 11:14:00`|`Counter-Strike 2`|
+|[&#91;OW2 2&#46;26&#46;x&#93; External reader — need current health &#43; local player offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787923-ow2-2-26-external-reader-current-health-local-player-offsets.html)|`2026-12-17 10:58:00`|`Overwatch`|
+|[Learning about Drivers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786870-learning-drivers.html)|`2026-12-17 10:43:00`|`Anti-Cheat Research`|
 |[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-17 10:18:00`|`Other MMORPG and Strategy`|
 |[ROB RUN EXTERNAL &#45; new features](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/782768-rob-run-external-features.html)|`2026-12-17 10:12:00`|`ROB RUN`|
 |[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-17 09:53:00`|`HELLDIVERS 2`|
