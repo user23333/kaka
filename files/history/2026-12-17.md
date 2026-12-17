@@ -12,6 +12,7 @@
 |23|[Iris Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787467-iris-silver-palace.html)|`2026-12-17 00:38:07`|`other-mmorpg-and-strategy`|
 |28|[my spoofer didnt work today](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787652-spoofer-didnt.html)|`2026-12-17 00:38:07`|`rob-run`|
 |2|[Fearly Client Spoofer &#45; ROB RUN HWID Spoofer & Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787247-fearly-client-spoofer-rob-run-hwid-spoofer-cleaner.html)|`2026-12-17 04:38:28`|`rob-run`|
+|8|[EAC EOS h1&#46;sys — HWID & manual&#45;map detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787783-eac-eos-h1-sys-hwid-manual-map-detection.html)|`2026-12-17 13:38:14`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -28,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Offests](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/787932-offests.html)|`2026-12-17 13:35:00`|`All Points Bulletin`|
+|[Project Zomboid Internal &#124; PienZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/767513-project-zomboid-internal-pienz.html)|`2026-12-17 13:33:00`|`Other MMORPG and Strategy`|
+|[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-17 13:25:00`|`Other FPS Games`|
+|[AION 2 ABYSS GLITCH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787663-aion-2-abyss-glitch.html)|`2026-12-17 13:20:00`|`Other MMORPG and Strategy`|
+|[Launcher ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/787131-launcher-ban.html)|`2026-12-17 13:20:00`|`Escape from Tarkov`|
 |[Deadlock &#124; Vibecode Cheat &#124; ft&#46; Andromeda](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/777388-deadlock-vibecode-cheat-ft-andromeda.html)|`2026-12-17 12:32:00`|`Deadlock`|
 |[EOS AntiCheat Protocol Internals — Handshake, K0, DH, and Building an Emu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787047-eos-anticheat-protocol-internals-handshake-k0-dh-building-emu.html)|`2026-12-17 11:46:00`|`ROB RUN`|
 |[Dead Frontier 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/483551-dead-frontier-2-a.html)|`2026-12-17 11:37:00`|`Other FPS Games`|
