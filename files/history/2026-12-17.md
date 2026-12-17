@@ -29,6 +29,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Updated APB Reloaded x64 Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/787942-updated-apb-reloaded-x64-offsets.html)|`2026-12-17 15:34:00`|`All Points Bulletin`|
+|[GTA Vice city Definitive Edition Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/787940-gta-vice-city-definitive-edition-mod-menu.html)|`2026-12-17 15:32:00`|`Off Topic`|
+|[SHOWCASE UR CHEAT &#40;WARDOGS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/785494-showcase-ur-cheat-wardogs.html)|`2026-12-17 15:19:00`|`Wardogs`|
+|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-17 15:15:00`|`Other MMORPG and Strategy`|
+|[Farlight 84 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/580566-farlight-84-reversal-structs-offsets.html)|`2026-12-17 15:07:00`|`Farlight 84`|
+|[Farlight 84 Internal cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/715803-farlight-84-internal-cheat.html)|`2026-12-17 15:03:00`|`Farlight 84`|
+|[BlueChiv&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786718-bluechiv-exe.html)|`2026-12-17 14:58:00`|`Other Games`|
 |[Rematch cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777094-rematch-cheats.html)|`2026-12-17 14:38:00`|`Other Games`|
 |[The Finals — SDK, Offsets & any cheat source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/787938-finals-sdk-offsets-cheat-source.html)|`2026-12-17 14:34:00`|`THE FINALS`|
 |[The Finals &#45; Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/516372-finals-reversal-structs-offsets.html)|`2026-12-17 14:23:00`|`THE FINALS`|
