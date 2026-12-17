@@ -29,6 +29,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-17 21:36:00`|`Wardogs`|
+|[Evitania Online &#45; Idle RPG CE Table](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787425-evitania-online-idle-rpg-ce-table.html)|`2026-12-17 21:34:00`|`Other Games`|
 |[internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/774391-internal.html)|`2026-12-17 20:56:00`|`Overwatch`|
 |[The Division 2 New AntiCheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/787970-division-2-anticheat.html)|`2026-12-17 20:52:00`|`Tom Clancy's The Division`|
 |[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785244-hwid-spoofer.html)|`2026-12-17 20:48:00`|`ROB RUN`|
