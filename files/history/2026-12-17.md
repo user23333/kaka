@@ -28,6 +28,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-17 10:18:00`|`Other MMORPG and Strategy`|
+|[ROB RUN EXTERNAL &#45; new features](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/782768-rob-run-external-features.html)|`2026-12-17 10:12:00`|`ROB RUN`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-17 09:53:00`|`HELLDIVERS 2`|
 |[ESP Help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787921-esp-help.html)|`2026-12-17 09:37:00`|`ROB RUN`|
 |[Silver Palace Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/763878-silver-palace-reversal-structs-offsets.html)|`2026-12-17 09:02:00`|`Other MMORPG and Strategy`|
 |[Humanitz Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787919-humanitz-internal.html)|`2026-12-17 09:00:00`|`Other FPS Games`|
