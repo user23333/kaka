@@ -29,6 +29,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[fully rebuilt Source2 spread, inacuraccy and recoil](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787954-rebuilt-source2-spread-inacuraccy-recoil.html)|`2026-12-17 17:29:00`|`Counter-Strike 2`|
+|[my spoofer didnt work today](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787652-spoofer-didnt.html)|`2026-12-17 17:00:00`|`ROB RUN`|
 |[TBH: Task Bar Hero CT &#91;September v1&#46;2&#46;8&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773996-tbh-task-bar-hero-ct-september-v1-2-8-a.html)|`2026-12-17 16:25:00`|`Other Games`|
 |[Steam Overlay IPC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/787948-steam-overlay-ipc.html)|`2026-12-17 16:25:00`|`C and C++`|
 |[I need some help adding the health visuals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787145-help-adding-health-visuals.html)|`2026-12-17 16:24:00`|`ROB RUN`|
