@@ -29,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[TBH: Task Bar Hero CT &#91;September v1&#46;2&#46;8&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773996-tbh-task-bar-hero-ct-september-v1-2-8-a.html)|`2026-12-17 16:25:00`|`Other Games`|
+|[Steam Overlay IPC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/787948-steam-overlay-ipc.html)|`2026-12-17 16:25:00`|`C and C++`|
+|[I need some help adding the health visuals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787145-help-adding-health-visuals.html)|`2026-12-17 16:24:00`|`ROB RUN`|
+|[HI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/786968-hi.html)|`2026-12-17 16:23:00`|`Introductions`|
+|[Meccha Chameleon Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/760596-meccha-chameleon-reversal-structs-offsets.html)|`2026-12-17 16:19:00`|`Other Games`|
 |[Updated APB Reloaded x64 Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/787942-updated-apb-reloaded-x64-offsets.html)|`2026-12-17 15:34:00`|`All Points Bulletin`|
 |[GTA Vice city Definitive Edition Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/787940-gta-vice-city-definitive-edition-mod-menu.html)|`2026-12-17 15:32:00`|`Off Topic`|
 |[SHOWCASE UR CHEAT &#40;WARDOGS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/785494-showcase-ur-cheat-wardogs.html)|`2026-12-17 15:19:00`|`Wardogs`|
