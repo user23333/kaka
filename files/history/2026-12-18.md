@@ -13,6 +13,7 @@
 |31|[my spoofer didnt work today](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787652-spoofer-didnt.html)|`2026-12-18 00:38:27`|`rob-run`|
 |68|[Reason u cant play if ur new](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787884-reason-cant-play-ur.html)|`2026-12-18 17:35:59`|`rob-run`|
 |26|[Seretonin&#46;clinic Fully Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/787158-seretonin-clinic-updated.html)|`2026-12-18 21:38:27`|`rust`|
+|15|[Any working spoofers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787730-spoofers.html)|`2026-12-18 22:38:02`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -29,6 +30,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-18 22:37:00`|`ROB RUN`|
+|[Wardogs Launcher](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/782339-wardogs-launcher.html)|`2026-12-18 22:32:00`|`Wardogs`|
+|[Back 4 Blood Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/464219-4-blood-reversal-structs-offsets.html)|`2026-12-18 22:32:00`|`Other FPS Games`|
 |[EAC static analysis &#45; call sites list](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787427-eac-static-analysis-call-sites-list.html)|`2026-12-18 21:29:00`|`Anti-Cheat Research`|
 |[Risebug Not Working on Valve Servers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787268-risebug-valve-servers.html)|`2026-12-18 21:19:00`|`Counter-Strike 2`|
 |[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-18 20:34:00`|`Escape from Tarkov`|
