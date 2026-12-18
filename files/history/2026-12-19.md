@@ -29,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Sea of Thieves Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/278391-sea-thieves-reversal-structs-offsets.html)|`2026-12-19 07:31:00`|`Sea of Thieves`|
+|[EAC Breakdown &#45;&#62; 12/18/2026 &#60;&#45; LATEST UPDATE&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788206-eac-breakdown-12-18-2026-update.html)|`2026-12-19 07:27:00`|`ROB RUN`|
+|[Standard Procedures ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787902-standard-procedures.html)|`2026-12-19 07:24:00`|`Other FPS Games`|
+|[7 Days to die Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786878-7-days-die-internal.html)|`2026-12-19 07:22:00`|`Other FPS Games`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-19 07:03:00`|`Grand Theft Auto VI`|
 |[RobRun Spoofer / Woofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787523-robrun-spoofer-woofer.html)|`2026-12-19 06:32:00`|`ROB RUN`|
 |[is injecting a tiny dll into ROB RUN &#40;EAC EOS&#41; risky?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788190-injecting-tiny-dll-rob-run-eac-eos-risky.html)|`2026-12-19 06:29:00`|`ROB RUN`|
 |[Counter&#45;Strike 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/576077-counter-strike-2-reversal-structs-offsets.html)|`2026-12-19 06:28:00`|`Counter-Strike 2`|
