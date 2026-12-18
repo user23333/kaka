@@ -11,6 +11,7 @@
 |5|[Fearly Client Spoofer &#45; ROB RUN HWID Spoofer & Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787247-fearly-client-spoofer-rob-run-hwid-spoofer-cleaner.html)|`2026-12-18 00:38:27`|`rob-run`|
 |23|[Iris Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787467-iris-silver-palace.html)|`2026-12-18 00:38:27`|`other-mmorpg-and-strategy`|
 |31|[my spoofer didnt work today](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787652-spoofer-didnt.html)|`2026-12-18 00:38:27`|`rob-run`|
+|68|[Reason u cant play if ur new](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787884-reason-cant-play-ur.html)|`2026-12-18 17:35:59`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,7 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Clean way to capture K&#95;gcm from a live EOS EAC &#40;EasyAntiCheat&#95;EOS&#46;sys&#41; session?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788006-clean-capture-k_gcm-live-eos-eac-easyanticheat_eos-sys-session.html)|`2026-12-18 17:23:00`|`ROB RUN`|
 |[STOP POSTING SPOOFERS/CHEATS&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788076-stop-posting-spoofers-cheats.html)|`2026-12-18 16:28:00`|`ROB RUN`|
 |[SmmMem &#45; Driverless Windows Memory Access Through SMM](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html)|`2026-12-18 16:17:00`|`Anti-Cheat Research`|
 |[DuneCore &#45; CS2 Best legit hack so far](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/751313-dunecore-cs2-legit-hack.html)|`2026-12-18 16:16:00`|`Counter-Strike 2`|
