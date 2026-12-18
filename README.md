@@ -29,6 +29,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RobRun Spoofer / Woofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787523-robrun-spoofer-woofer.html)|`2026-12-19 06:32:00`|`ROB RUN`|
+|[is injecting a tiny dll into ROB RUN &#40;EAC EOS&#41; risky?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788190-injecting-tiny-dll-rob-run-eac-eos-risky.html)|`2026-12-19 06:29:00`|`ROB RUN`|
+|[Counter&#45;Strike 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/576077-counter-strike-2-reversal-structs-offsets.html)|`2026-12-19 06:28:00`|`Counter-Strike 2`|
+|[Showcase your ESP / Visuals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/605571-showcase-esp-visuals.html)|`2026-12-19 06:19:00`|`Counter-Strike 2`|
 |[kdmapper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788020-kdmapper.html)|`2026-12-19 05:05:00`|`Rust`|
 |[PC Check &#45; pre&#45;check cleanup tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787727-pc-check-pre-check-cleanup-tool.html)|`2026-12-19 05:01:00`|`Alternative Online Mods`|
 |[likely the reason why the spoofer isn't working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788069-reason-spoofer-isnt.html)|`2026-12-19 04:51:00`|`ROB RUN`|
