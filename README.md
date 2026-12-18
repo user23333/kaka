@@ -27,6 +27,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Apex Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/716406-apex-reversal-structs-offsets.html)|`2026-12-18 09:22:00`|`Apex Legends`|
+|[PhasmoVision — External Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/780361-phasmovision-external-overlay.html)|`2026-12-18 09:20:00`|`Phasmophobia`|
+|[Enlisted Reborn &#45; Modern Internal Source Code&#124; ESP, Aimbot, Chams, Stream Proof](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780342-enlisted-reborn-modern-internal-source-code-esp-aimbot-chams-stream-proof.html)|`2026-12-18 09:11:00`|`Other FPS Games`|
+|[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-18 09:09:00`|`Other FPS Games`|
+|[R6 Dma going forward](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786574-r6-dma-forward.html)|`2026-12-18 08:59:00`|`Rainbow Six Siege`|
+|[Counter&#45;Strike 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/576077-counter-strike-2-reversal-structs-offsets.html)|`2026-12-18 08:57:00`|`Counter-Strike 2`|
 |[Full IDA Analysis Structure](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786540-ida-analysis-structure.html)|`2026-12-18 08:04:00`|`ROB RUN`|
 |[New bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/788027-bypass.html)|`2026-12-18 08:01:00`|`HELLDIVERS 2`|
 |[AI Tag](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788045-ai-tag.html)|`2026-12-18 07:58:00`|`Off Topic`|
