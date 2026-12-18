@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ARMA Reforger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arma-3-a/499858-arma-reforger-reversal-structs-offsets.html)|`2026-12-19 01:37:00`|`ARMA 3`|
+|[kernel driver eac](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/788168-kernel-driver-eac.html)|`2026-12-19 01:28:00`|`Forum General`|
+|[ORMOD: Directive &#45; New survival PVP / PVE game](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/774975-ormod-directive-survival-pvp-pve-game.html)|`2026-12-19 01:25:00`|`Other FPS Games`|
+|[Rob Run Skeleton Bug](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788086-rob-run-skeleton-bug.html)|`2026-12-19 01:20:00`|`ROB RUN`|
+|[OW2 2&#46;26&#46;0&#46;0&#46;155905 multiplayer entity list](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/788000-ow2-2-26-0-0-155905-multiplayer-entity-list.html)|`2026-12-19 01:15:00`|`Overwatch`|
+|[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-19 01:13:00`|`Call of Duty: Black Ops Cold War`|
+|[Vanguard Devirt Dump &#40;vgk&#46;sys &#43; vgc&#46;exe &#43; vgm&#46;exe &#43; vgrl&#46;dll&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787642-vanguard-devirt-dump-vgk-sys-vgc-exe-vgm-exe-vgrl-dll.html)|`2026-12-19 01:01:00`|`Anti-Cheat Research`|
 |[Rob Run Eac emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786490-rob-run-eac-emulator.html)|`2026-12-19 00:14:00`|`ROB RUN`|
 |[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-19 00:13:00`|`Escape from Tarkov`|
 |[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2026-12-19 00:09:00`|`ROB RUN`|
