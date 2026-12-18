@@ -27,6 +27,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-18 12:33:00`|`Anti-Cheat Research`|
+|[CSGO/CS2 HWID SPOOFER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787167-csgo-cs2-hwid-spoofer.html)|`2026-12-18 12:28:00`|`Anti-Cheat Research`|
+|[Warthunder SLOP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784024-warthunder-slop.html)|`2026-12-18 12:13:00`|`Other MMORPG and Strategy`|
+|[Spoofed Hardware Ban Timers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788061-spoofed-hardware-ban-timers.html)|`2026-12-18 12:08:00`|`ROB RUN`|
 |[The Division 2 New AntiCheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/787970-division-2-anticheat.html)|`2026-12-18 11:33:00`|`Tom Clancy's The Division`|
 |[EAC EOS h1&#46;sys — HWID & manual&#45;map detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787783-eac-eos-h1-sys-hwid-manual-map-detection.html)|`2026-12-18 11:26:00`|`ROB RUN`|
 |[Yuri&#45;Aniimo &#124; Aniimo Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777733-yuri-aniimo-aniimo-cheats.html)|`2026-12-18 11:22:00`|`Other MMORPG and Strategy`|
