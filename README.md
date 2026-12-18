@@ -12,6 +12,7 @@
 |26|[Seretonin&#46;clinic Fully Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/787158-seretonin-clinic-updated.html)|`2026-12-19 00:14:37`|`rust`|
 |15|[Any working spoofers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787730-spoofers.html)|`2026-12-19 00:14:37`|`rob-run`|
 |23|[Asuna Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787833-asuna-silver-palace.html)|`2026-12-19 03:38:14`|`other-mmorpg-and-strategy`|
+|20|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-19 05:08:52`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -28,6 +29,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[kdmapper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788020-kdmapper.html)|`2026-12-19 05:05:00`|`Rust`|
+|[PC Check &#45; pre&#45;check cleanup tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/787727-pc-check-pre-check-cleanup-tool.html)|`2026-12-19 05:01:00`|`Alternative Online Mods`|
+|[likely the reason why the spoofer isn't working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788069-reason-spoofer-isnt.html)|`2026-12-19 04:51:00`|`ROB RUN`|
+|[Asuna Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787833-asuna-silver-palace.html)|`2026-12-19 04:41:00`|`Other MMORPG and Strategy`|
 |[New RazeHack menu hack for Left 4 Dead 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/707581-razehack-menu-hack-left-4-dead-2-a.html)|`2026-12-19 04:38:00`|`Other FPS Games`|
 |[CS2 Inferno ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787357-cs2-inferno-esp.html)|`2026-12-19 04:34:00`|`Counter-Strike 2`|
 |[RP2040&#95;HOST implements apex macro](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/721478-rp2040_host-implements-apex-macro.html)|`2026-12-19 04:28:00`|`Apex Legends`|
