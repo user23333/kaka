@@ -29,6 +29,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[I need help Offsets b3889](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/788238-help-offsets-b3889.html)|`2026-12-19 11:34:00`|`Alternative Online Mods`|
+|[Thicket &#45; Sons of the Forest External Overlay & Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780547-thicket-sons-forest-external-overlay-trainer.html)|`2026-12-19 11:30:00`|`Other Games`|
+|[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-19 11:25:00`|`Counter-Strike 2 Releases`|
+|[Map Parsing without map file](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788237-map-parsing-map-file.html)|`2026-12-19 11:20:00`|`Counter-Strike 2`|
+|[kaizer osu&#33; internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777778-kaizer-osu-internal.html)|`2026-12-19 11:08:00`|`Other Games`|
+|[How to unspoof pc](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788180-unspoof-pc.html)|`2026-12-19 11:04:00`|`ROB RUN`|
 |[NarakaBladepointWip &#45; Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/775126-narakabladepointwip-internal-cheat.html)|`2026-12-19 10:34:00`|`Other Games`|
 |[hyperjacking bootkit &#40;hvci&#43;sb&#43;tpm&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788235-hyperjacking-bootkit-hvci-sb-tpm.html)|`2026-12-19 10:20:00`|`Anti-Cheat Research`|
 |[AI aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788233-ai-aimbot.html)|`2026-12-19 10:11:00`|`ROB RUN`|
