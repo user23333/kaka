@@ -13,6 +13,7 @@
 |15|[Any working spoofers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787730-spoofers.html)|`2026-12-19 00:14:37`|`rob-run`|
 |23|[Asuna Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787833-asuna-silver-palace.html)|`2026-12-19 03:38:14`|`other-mmorpg-and-strategy`|
 |20|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-19 05:08:52`|`rob-run`|
+|22|[EAC Breakdown &#45;&#62; 12/18/2026 &#60;&#45; LATEST UPDATE&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788206-eac-breakdown-12-18-2026-update.html)|`2026-12-19 23:38:36`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -34,6 +35,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Melvor Idle 2 &#45; AIO Pilot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/782409-melvor-idle-2-aio-pilot.html)|`2026-12-19 23:30:00`|`Other Single Player Games`|
+|[ROS ORIGIN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rules-of-survival/786344-ros-origin.html)|`2026-12-19 23:30:00`|`Rules of Survival`|
+|[Injecting an internal DLL into ROB RUN &#40;EAC&#41; &#45; what I tried](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788287-injecting-internal-dll-rob-run-eac-tried.html)|`2026-12-19 23:27:00`|`ROB RUN`|
 |[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-19 22:29:00`|`Other MMORPG and Strategy`|
 |[WarHaX – WarDogs External Cheat &#124; ESP, Memory Aimbot, Silent Aim, Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/781940-warhax-wardogs-external-cheat-esp-memory-aimbot-silent-aim-chams.html)|`2026-12-19 22:25:00`|`Wardogs`|
 |[Akebi Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788274-akebi-silver-palace.html)|`2026-12-19 22:19:00`|`Other MMORPG and Strategy`|
