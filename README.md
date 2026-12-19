@@ -29,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[NarakaBladepointWip &#45; Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/775126-narakabladepointwip-internal-cheat.html)|`2026-12-19 10:34:00`|`Other Games`|
+|[hyperjacking bootkit &#40;hvci&#43;sb&#43;tpm&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788235-hyperjacking-bootkit-hvci-sb-tpm.html)|`2026-12-19 10:20:00`|`Anti-Cheat Research`|
+|[AI aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788233-ai-aimbot.html)|`2026-12-19 10:11:00`|`ROB RUN`|
+|[Marvel Rivals Parallax](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/775506-marvel-rivals-parallax.html)|`2026-12-19 09:49:00`|`Marvel Rivals`|
+|[Few questions about making cheat with and without AI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/787778-questions-cheat-ai.html)|`2026-12-19 09:38:00`|`Forum General`|
 |[help aim doesnt work](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788232-help-aim-doesnt.html)|`2026-12-19 09:36:00`|`ROB RUN`|
 |[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-19 09:33:00`|`Call of Duty: Black Ops 7`|
 |[Hyper&#45;V Virtualization and Low&#45;Level Detection Research in Apex Legends](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/778815-hyper-virtualization-low-level-detection-research-apex-legends.html)|`2026-12-19 09:25:00`|`Apex Legends`|
