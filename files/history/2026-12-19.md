@@ -29,6 +29,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-19 13:34:00`|`Marvel Rivals`|
+|[Rust External Xuro Lite &#40;Updated & Working&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/784061-rust-external-xuro-lite-updated.html)|`2026-12-19 13:26:00`|`Rust`|
+|[Bullet Force Internal &#91;Release&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/782618-bullet-force-internal-release.html)|`2026-12-19 13:25:00`|`Other Games`|
+|[Vulnerable Signed driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788213-vulnerable-signed-driver.html)|`2026-12-19 13:25:00`|`Apex Legends`|
+|[Hwid ban&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/787908-hwid-ban.html)|`2026-12-19 13:23:00`|`Apex Legends`|
+|[Xeni : V3 Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/star-wars-battlefront-2-a/788247-xeni-v3-release.html)|`2026-12-19 13:22:00`|`Star Wars Battlefront 2`|
+|[Wardogs DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/772332-wardogs-dma.html)|`2026-12-19 13:21:00`|`Wardogs`|
+|[Rob Run Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787577-rob-run-internal-source.html)|`2026-12-19 13:19:00`|`ROB RUN`|
 |[APB reloaded internal cheat with auto update &#42;source with instructions&#42;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/788243-apb-reloaded-internal-cheat-auto-update-source-instructions.html)|`2026-12-19 12:27:00`|`All Points Bulletin`|
 |[Phasmophobia Sardinas Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/776098-phasmophobia-sardinas-menu.html)|`2026-12-19 12:25:00`|`Phasmophobia`|
 |[Dead By Daylight Trainer Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781425-dead-daylight-trainer-cheat.html)|`2026-12-19 12:24:00`|`Other FPS Games`|
