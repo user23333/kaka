@@ -29,6 +29,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Arc Raiders DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/777569-arc-raiders-dma.html)|`2026-12-19 17:35:00`|`ARC Raiders`|
+|[Any new working aimbot methode guys im stick](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788165-aimbot-methode-guys-im-stick.html)|`2026-12-19 17:32:00`|`ROB RUN`|
+|[Clean way to capture K&#95;gcm from a live EOS EAC &#40;EasyAntiCheat&#95;EOS&#46;sys&#41; session?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788006-clean-capture-k_gcm-live-eos-eac-easyanticheat_eos-sys-session.html)|`2026-12-19 17:18:00`|`ROB RUN`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-19 17:02:00`|`Other FPS Games`|
+|[STOP POSTING SPOOFERS/CHEATS&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788076-stop-posting-spoofers-cheats.html)|`2026-12-19 17:02:00`|`ROB RUN`|
+|[Marvel Rivals Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/652967-marvel-rivals-reversal-structs-offsets.html)|`2026-12-19 17:01:00`|`Marvel Rivals`|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-19 17:00:00`|`Escape from Tarkov`|
 |[I want to know if anybody here has a working spoofer from their private build?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788255-spoofer-private-build.html)|`2026-12-19 16:36:00`|`ROB RUN`|
 |[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-19 16:35:00`|`Other FPS Games`|
 |[Zx9 Roblox&#95;ext](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/788049-zx9-roblox_ext.html)|`2026-12-19 16:22:00`|`Roblox`|
