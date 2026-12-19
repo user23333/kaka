@@ -24,9 +24,23 @@
 |12|[Display helper 0&#46;7](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60524)|`2026-12-20 00:38:43`|
 |2|[bad ap](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60521)|`2026-12-20 00:38:43`|
 |6|[Mod menu release v&#46;5&#46;7](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60517)|`2026-12-20 00:38:43`|
+|10|[warhax](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60634)|`2026-12-20 01:38:17`|
+|15|[akebi&#45;silver&#45;v0&#46;1&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60633)|`2026-12-20 01:38:17`|
+|38|[GTA VI &#40;PC Recomp &#45; Xbox&#41; V1&#46;0&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60631)|`2026-12-20 01:38:17`|
+|2|[abyssrivals11&#46;5&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60630)|`2026-12-20 01:38:17`|
+|1|[MacOS League HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60629)|`2026-12-20 01:38:17`|
+|85|[robrun for sell](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60627)|`2026-12-20 01:38:17`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[NAOTomy &#45; a dumper for &#46;NET NativeAOT binaries](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788197-naotomy-dumper-net-nativeaot-binaries.html)|`2026-12-20 01:34:00`|`Rust`|
+|[EAC Breakdown &#45;&#62; 12/18/2026 &#60;&#45; LATEST UPDATE&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788206-eac-breakdown-12-18-2026-update.html)|`2026-12-20 01:30:00`|`ROB RUN`|
+|[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-20 01:30:00`|`Other FPS Games`|
+|[RWND R6 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788268-rwnd-r6-dma.html)|`2026-12-20 01:28:00`|`Rainbow Six Siege`|
+|[EAC EOS h1&#46;sys — HWID & manual&#45;map detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787783-eac-eos-h1-sys-hwid-manual-map-detection.html)|`2026-12-20 01:28:00`|`ROB RUN`|
+|[Dead by Daylight Internal Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788220-dead-daylight-internal-tool.html)|`2026-12-20 01:27:00`|`Other FPS Games`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-20 01:25:00`|`Palworld`|
+|[Barony Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787893-barony-internal.html)|`2026-12-20 01:25:00`|`Other Games`|
 |[What makes spoofer detected?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788187-makes-spoofer-detected.html)|`2026-12-20 00:34:00`|`ROB RUN`|
 |[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-20 00:27:00`|`Other MMORPG and Strategy`|
 |[Rob Run Skeleton Bug](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788086-rob-run-skeleton-bug.html)|`2026-12-20 00:26:00`|`ROB RUN`|
