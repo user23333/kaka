@@ -29,6 +29,16 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[I want to know if anybody here has a working spoofer from their private build?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788255-spoofer-private-build.html)|`2026-12-19 16:36:00`|`ROB RUN`|
+|[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-19 16:35:00`|`Other FPS Games`|
+|[Zx9 Roblox&#95;ext](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/788049-zx9-roblox_ext.html)|`2026-12-19 16:22:00`|`Roblox`|
+|[Deadlock Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/639185-deadlock-reversal-structs-offsets.html)|`2026-12-19 16:14:00`|`Deadlock`|
+|[Car Parking Multiplayer 2 &#40;Steam&#41; Cheat Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777684-car-parking-multiplayer-2-steam-cheat-menu.html)|`2026-12-19 16:08:00`|`Other Games`|
+|[My Hero Ultra Rumble](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/748871-hero-ultra-rumble.html)|`2026-12-19 16:04:00`|`Other Games`|
+|[BEDaisy&#46;sys &#45; Reports & Detections &#40;Analysis&#41; &#45; 2026/12](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/785610-bedaisy-sys-reports-detections-analysis-2026-12-a.html)|`2026-12-19 16:01:00`|`Anti-Cheat Research`|
+|[EFT AC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788256-eft-ac.html)|`2026-12-19 16:00:00`|`Escape from Tarkov`|
+|[ROB RUN IL2CPP / DUMP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788205-rob-run-il2cpp-dump.html)|`2026-12-19 15:51:00`|`ROB RUN`|
+|[Riot Vanguard Devirtualized Binaries & C &#40;vgk 1&#46;19&#46;4&#46;11/1&#46;19&#46;3&#46;24, vgc, vgm, vgrl&#41;&#46;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788218-riot-vanguard-devirtualized-binaries-vgk-1-19-4-11-1-19-3-24-vgc-vgm-vgrl.html)|`2026-12-19 15:44:00`|`Anti-Cheat Research`|
 |[Any know who UC founder is?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/496897-uc-founder.html)|`2026-12-19 15:28:00`|`Forum General`|
 |[ROB RUN EXTARNL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788172-rob-run-extarnl.html)|`2026-12-19 15:25:00`|`ROB RUN`|
 |[R6 Dma going forward](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786574-r6-dma-forward.html)|`2026-12-19 15:24:00`|`Rainbow Six Siege`|
