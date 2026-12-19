@@ -32,9 +32,16 @@
 |85|[robrun for sell](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60627)|`2026-12-20 01:38:17`|
 |1|[Hogwards Legacy Internal ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60640)|`2026-12-20 03:38:22`|
 |1|[Forward Assault Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60639)|`2026-12-20 03:38:22`|
+|38|[ocean&#45;RB](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60644)|`2026-12-20 04:38:03`|
+|7|[pulzar&#45;hypervisor&#45;next](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60643)|`2026-12-20 04:38:03`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rodblox Rivals &#45; ESP &#43; Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787460-rodblox-rivals-esp-aimbot.html)|`2026-12-20 04:29:00`|`Roblox`|
+|[Deadpoly Free Weekend til Oct 26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/778020-deadpoly-free-weekend-til-oct-26-a.html)|`2026-12-20 04:26:00`|`Other Games`|
+|[Kernel mouse aim freezing on RobRun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788331-kernel-mouse-aim-freezing-robrun.html)|`2026-12-20 04:20:00`|`ROB RUN`|
+|[Hello everyone&#33; Glad to be here&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/788277-hello-glad.html)|`2026-12-20 04:17:00`|`Introductions`|
+|[noob is learning](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/788275-noob-learning.html)|`2026-12-20 04:17:00`|`Introductions`|
 |[PUKEY GODDESS SHOT TRICK &#45; Glass Reveal, God Mode, Unlocks](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786809-pukey-goddess-shot-trick-glass-reveal-god-mode-unlocks.html)|`2026-12-20 03:38:00`|`Other Games`|
 |[Gray Zone Warfare Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/634880-gray-zone-warfare-reversal-structs-offsets.html)|`2026-12-20 03:37:00`|`Other FPS Games`|
 |[issue with skelletons](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788313-issue-skelletons.html)|`2026-12-20 03:36:00`|`ROB RUN`|
