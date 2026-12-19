@@ -30,9 +30,20 @@
 |2|[abyssrivals11&#46;5&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60630)|`2026-12-20 01:38:17`|
 |1|[MacOS League HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60629)|`2026-12-20 01:38:17`|
 |85|[robrun for sell](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60627)|`2026-12-20 01:38:17`|
+|1|[Hogwards Legacy Internal ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60640)|`2026-12-20 03:38:22`|
+|1|[Forward Assault Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60639)|`2026-12-20 03:38:22`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[PUKEY GODDESS SHOT TRICK &#45; Glass Reveal, God Mode, Unlocks](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786809-pukey-goddess-shot-trick-glass-reveal-god-mode-unlocks.html)|`2026-12-20 03:38:00`|`Other Games`|
+|[Gray Zone Warfare Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/634880-gray-zone-warfare-reversal-structs-offsets.html)|`2026-12-20 03:37:00`|`Other FPS Games`|
+|[issue with skelletons](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788313-issue-skelletons.html)|`2026-12-20 03:36:00`|`ROB RUN`|
+|[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2026-12-20 03:36:00`|`ROB RUN`|
+|[INCURSION RED RIVER Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784712-incursion-red-river-internal.html)|`2026-12-20 03:35:00`|`Other FPS Games`|
+|[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-20 03:34:00`|`Anti-Cheat Research`|
+|[WarHaX – WarDogs External Cheat &#124; ESP, Memory Aimbot, Silent Aim, Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/781940-warhax-wardogs-external-cheat-esp-memory-aimbot-silent-aim-chams.html)|`2026-12-20 03:32:00`|`Wardogs`|
+|[Forward Assault internal ESP SilentAim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788312-forward-assault-internal-esp-silentaim.html)|`2026-12-20 03:27:00`|`Off Topic`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-20 03:26:00`|`Overwatch`|
 |[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-20 02:38:00`|`Other FPS Games`|
 |[B&#33;LLZ MW2 RTM UNLOCK ALL TOOL &#40;Steam&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-6-modern-warfare-2-a/788090-llz-mw2-rtm-unlock-tool-steam.html)|`2026-12-20 02:36:00`|`Call of Duty 6: Modern Warfare 2`|
 |[fully rebuilt Source2 weapon&#95;knife](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788319-rebuilt-source2-weapon_knife.html)|`2026-12-20 02:34:00`|`Counter-Strike 2`|
