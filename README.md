@@ -29,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Saints Row Series Trainers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780467-saints-row-series-trainers.html)|`2026-12-19 18:36:00`|`Other Games`|
+|[FiveM Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/340232-fivem-reversal-structs-offsets.html)|`2026-12-19 18:23:00`|`Alternative Online Mods`|
+|[How do you create a stable and optimized ESP?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/786913-create-stable-optimized-esp.html)|`2026-12-19 18:21:00`|`Wardogs`|
+|[Deleted EPS on my fTPM, HELP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/750943-deleted-eps-ftpm-help.html)|`2026-12-19 18:19:00`|`Anti-Cheat Research`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-19 18:15:00`|`Overwatch`|
 |[Arc Raiders DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/777569-arc-raiders-dma.html)|`2026-12-19 17:35:00`|`ARC Raiders`|
 |[Any new working aimbot methode guys im stick](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788165-aimbot-methode-guys-im-stick.html)|`2026-12-19 17:32:00`|`ROB RUN`|
 |[Clean way to capture K&#95;gcm from a live EOS EAC &#40;EasyAntiCheat&#95;EOS&#46;sys&#41; session?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788006-clean-capture-k_gcm-live-eos-eac-easyanticheat_eos-sys-session.html)|`2026-12-19 17:18:00`|`ROB RUN`|
