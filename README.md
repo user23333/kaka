@@ -29,6 +29,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[APB reloaded internal cheat with auto update &#42;source with instructions&#42;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/788243-apb-reloaded-internal-cheat-auto-update-source-instructions.html)|`2026-12-19 12:27:00`|`All Points Bulletin`|
+|[Phasmophobia Sardinas Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/phasmophobia/776098-phasmophobia-sardinas-menu.html)|`2026-12-19 12:25:00`|`Phasmophobia`|
+|[Dead By Daylight Trainer Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781425-dead-daylight-trainer-cheat.html)|`2026-12-19 12:24:00`|`Other FPS Games`|
+|[Internal Cheeto](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/736601-internal-cheeto.html)|`2026-12-19 12:23:00`|`Payday 3`|
+|[New bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/788027-bypass.html)|`2026-12-19 12:14:00`|`HELLDIVERS 2`|
+|[Standard Procedure Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788066-standard-procedure-internal.html)|`2026-12-19 12:10:00`|`Other Games`|
 |[I need help Offsets b3889](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/788238-help-offsets-b3889.html)|`2026-12-19 11:34:00`|`Alternative Online Mods`|
 |[Thicket &#45; Sons of the Forest External Overlay & Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780547-thicket-sons-forest-external-overlay-trainer.html)|`2026-12-19 11:30:00`|`Other Games`|
 |[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-19 11:25:00`|`Counter-Strike 2 Releases`|
