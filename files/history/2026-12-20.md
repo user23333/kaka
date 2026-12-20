@@ -41,6 +41,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-20 09:25:00`|`Escape from Tarkov`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-20 09:13:00`|`HELLDIVERS 2`|
+|[Hogwarts Legacy mod menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788179-hogwarts-legacy-mod-menu.html)|`2026-12-20 09:03:00`|`Off Topic`|
 |[VEKTOR — Universal Razer Driver Middleman](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787213-vektor-universal-razer-driver-middleman.html)|`2026-12-20 08:48:00`|`Rainbow Six Siege`|
 |[If you're looking for simple hacks, just use Amalgam&#46; Only come here for quality hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/784883-youre-looking-simple-hacks-amalgam-quality-hack.html)|`2026-12-20 08:39:00`|`Team Fortress 2`|
 |[So no cheats work for GTAV Enhanced?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/788211-cheats-gtav-enhanced.html)|`2026-12-20 08:26:00`|`Grand Theft Auto V`|
