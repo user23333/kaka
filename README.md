@@ -38,9 +38,16 @@
 |2|[ReadyOrNotInternal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60645)|`2026-12-20 05:17:42`|
 |1|[CFramework&#95;&#91;unknowncheats&#46;me&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60647)|`2026-12-20 06:38:10`|
 |8|[driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60646)|`2026-12-20 06:38:10`|
+|0|[EscapeTheBackrooms](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60659)|`2026-12-20 16:38:06`|
+|0|[SNOWBALLZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60658)|`2026-12-20 16:38:06`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SNOWBALLZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787192-snowballz-reversal-structs-offsets.html)|`2026-12-20 16:29:00`|`Other Games`|
+|[Escape the Backrooms Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/779768-escape-backrooms-internal.html)|`2026-12-20 16:29:00`|`Other FPS Games`|
+|[Eft dma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788412-eft-dma.html)|`2026-12-20 16:24:00`|`Escape from Tarkov`|
+|[Apex lurch strafer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786305-apex-lurch-strafer.html)|`2026-12-20 16:23:00`|`Apex Legends`|
+|[EFT AC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788256-eft-ac.html)|`2026-12-20 16:20:00`|`Escape from Tarkov`|
 |[internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/788280-internal.html)|`2026-12-20 15:32:00`|`Overwatch`|
 |[Internal Cheeto](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/736601-internal-cheeto.html)|`2026-12-20 15:30:00`|`Payday 3`|
 |[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-20 15:11:00`|`ROB RUN`|
