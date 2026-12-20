@@ -12,6 +12,7 @@
 |74|[Reason u cant play if ur new](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787884-reason-cant-play-ur.html)|`2026-12-21 00:38:03`|`rob-run`|
 |26|[Iris Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787467-iris-silver-palace.html)|`2026-12-21 00:38:03`|`other-mmorpg-and-strategy`|
 |31|[Asuna Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787833-asuna-silver-palace.html)|`2026-12-21 01:38:34`|`other-mmorpg-and-strategy`|
+|29|[EAC 24 Hours Security Violation Ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788097-eac-24-hours-security-violation-ban.html)|`2026-12-21 07:38:03`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -30,6 +31,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[BloodStrike Internal Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/730066-bloodstrike-internal-steam.html)|`2026-12-21 07:37:00`|`Other FPS Games`|
+|[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-21 07:35:00`|`Other MMORPG and Strategy`|
+|[Read this before your next thread&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788529-read-thread.html)|`2026-12-21 07:26:00`|`ROB RUN`|
+|[How do I cheat using YOLO?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/773165-cheat-using-yolo.html)|`2026-12-21 07:26:00`|`Apex Legends`|
+|[Any update regarding HWID bans?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788522-update-regarding-hwid-bans.html)|`2026-12-21 07:23:00`|`ROB RUN`|
+|[SHOWCASE UR CHEAT &#40;WARDOGS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/785494-showcase-ur-cheat-wardogs.html)|`2026-12-21 07:22:00`|`Wardogs`|
+|[Path Of Exile 2 Full Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/762602-path-exile-2-internal.html)|`2026-12-21 07:20:00`|`Other MMORPG and Strategy`|
+|[VASILE fork &#45; External roblox cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/786777-vasile-fork-external-roblox-cheat.html)|`2026-12-21 07:15:00`|`Roblox`|
 |[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-21 06:16:00`|`Overwatch`|
 |[External Apex Visuals Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/774384-external-apex-visuals-cheat.html)|`2026-12-21 06:12:00`|`Apex Legends`|
 |[Use The Same Chinese Anti&#45;Cheat Driver to Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788390-chinese-anti-cheat-driver-cheat.html)|`2026-12-21 06:08:00`|`Anti-Cheat Research`|
