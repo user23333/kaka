@@ -41,6 +41,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Far Far West Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787389-west-internal.html)|`2026-12-20 12:30:00`|`Other FPS Games`|
+|[Wuthering Waves dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788396-wuthering-waves-dump.html)|`2026-12-20 12:29:00`|`Other MMORPG and Strategy`|
+|[Use The Same Chinese Anti&#45;Cheat Driver to Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788390-chinese-anti-cheat-driver-cheat.html)|`2026-12-20 12:26:00`|`Anti-Cheat Research`|
+|[The isle evrima dll &#42;PUBLIC&#42;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/759496-isle-evrima-dll-public.html)|`2026-12-20 12:24:00`|`Other FPS Games`|
+|[How to make a spoofer with AI?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788279-spoofer-ai.html)|`2026-12-20 12:22:00`|`ROB RUN`|
+|[Lua Script Executor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/778623-lua-script-executor.html)|`2026-12-20 12:19:00`|`Roblox`|
+|[Updating ENSD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/788395-updating-ensd.html)|`2026-12-20 12:13:00`|`Elite: Dangerous`|
 |[Cargo Hunters Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786097-cargo-hunters-internal.html)|`2026-12-20 11:35:00`|`Other FPS Games`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-20 11:17:00`|`Tom Clancy's The Division`|
 |[FiveM Lua Executor Crashing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/788387-fivem-lua-executor-crashing.html)|`2026-12-20 11:11:00`|`Alternative Online Mods`|
