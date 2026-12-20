@@ -30,6 +30,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[eac emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788492-eac-emulator-help.html)|`2026-12-21 04:25:00`|`ROB RUN`|
+|[Honos &#40;Open Source Menu&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788491-honos-source-menu.html)|`2026-12-21 04:24:00`|`Grand Theft Auto VI`|
+|[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-21 04:22:00`|`Apex Legends`|
+|[decided to release this rebooted&#46;lol spoofer crack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788483-decided-release-rebooted-lol-spoofer-crack.html)|`2026-12-21 04:16:00`|`ROB RUN`|
+|[roll no spread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/778906-roll-spread.html)|`2026-12-21 04:14:00`|`Counter-Strike 2`|
+|[NENYOO &#45; GTA VI Mod Menu &#40;ASI&#41; &#124; Spooner, Model Changer, Addon Peds & Fun Guns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787560-nenyoo-gta-vi-mod-menu-asi-spooner-model-changer-addon-peds-fun-guns.html)|`2026-12-21 04:10:00`|`Grand Theft Auto VI`|
 |[vulnerable driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788347-vulnerable-driver.html)|`2026-12-21 03:37:00`|`Anti-Cheat Research`|
 |[Steam Crash](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788447-steam-crash.html)|`2026-12-21 03:35:00`|`ROB RUN`|
 |[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-21 03:34:00`|`Other FPS Games`|
