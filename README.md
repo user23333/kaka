@@ -43,6 +43,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Day of Dragons Function Signature, VTable Index](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788423-day-dragons-function-signature-vtable-index.html)|`2026-12-20 18:33:00`|`Other MMORPG and Strategy`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-20 18:32:00`|`Rust`|
+|[Showcase thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/786563-showcase-thread.html)|`2026-12-20 18:27:00`|`Deadlock`|
+|[ARK: Survival Ascended Function Signature, VTable Index](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788421-ark-survival-ascended-function-signature-vtable-index.html)|`2026-12-20 18:21:00`|`Other FPS Games`|
 |[SHOWCASE UR CHEAT &#40;WARDOGS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/785494-showcase-ur-cheat-wardogs.html)|`2026-12-20 17:32:00`|`Wardogs`|
 |[sending message to lobby](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788416-sending-message-lobby.html)|`2026-12-20 17:18:00`|`Counter-Strike 2`|
 |[AssaultCube v1&#46;3&#46;0&#46;2 Internal Cheat &#43; Source &#40;ImGui &#124; Silent Aim, Aimbot, Godmode, Fl](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788154-assaultcube-v1-3-0-2-internal-cheat-source-imgui-silent-aim-aimbot-godmode-fl.html)|`2026-12-20 17:16:00`|`Other FPS Games`|
