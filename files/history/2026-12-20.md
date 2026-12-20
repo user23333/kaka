@@ -43,6 +43,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SHOWCASE UR CHEAT &#40;WARDOGS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/785494-showcase-ur-cheat-wardogs.html)|`2026-12-20 17:32:00`|`Wardogs`|
+|[sending message to lobby](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788416-sending-message-lobby.html)|`2026-12-20 17:18:00`|`Counter-Strike 2`|
+|[AssaultCube v1&#46;3&#46;0&#46;2 Internal Cheat &#43; Source &#40;ImGui &#124; Silent Aim, Aimbot, Godmode, Fl](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788154-assaultcube-v1-3-0-2-internal-cheat-source-imgui-silent-aim-aimbot-godmode-fl.html)|`2026-12-20 17:16:00`|`Other FPS Games`|
 |[SNOWBALLZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787192-snowballz-reversal-structs-offsets.html)|`2026-12-20 16:29:00`|`Other Games`|
 |[Escape the Backrooms Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/779768-escape-backrooms-internal.html)|`2026-12-20 16:29:00`|`Other FPS Games`|
 |[Eft dma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788412-eft-dma.html)|`2026-12-20 16:24:00`|`Escape from Tarkov`|
