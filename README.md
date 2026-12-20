@@ -26,9 +26,19 @@
 |13|[Forward Assault Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60639)|`2026-12-21 00:38:03`|
 |6|[Melvor2Pilot&#95;Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60638)|`2026-12-21 00:38:03`|
 |2|[Standard Procedure v1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60648)|`2026-12-21 01:38:34`|
+|16|[PoE 2 &#45; External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60671)|`2026-12-21 02:22:42`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[AIMbot Color](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/770622-aimbot-color.html)|`2026-12-21 02:20:00`|`Overwatch`|
+|[Hyper&#45;V Virtualization and Low&#45;Level Detection Research in Apex Legends](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/778815-hyper-virtualization-low-level-detection-research-apex-legends.html)|`2026-12-21 02:19:00`|`Apex Legends`|
+|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-21 02:16:00`|`ROB RUN`|
+|[Anti aim via external?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare-iii/788474-anti-aim-via-external.html)|`2026-12-21 02:16:00`|`Call of Duty: Modern Warfare III`|
+|[Is there anything working for samples/ship modules?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/788473-samples-ship-modules.html)|`2026-12-21 02:14:00`|`HELLDIVERS 2`|
+|[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-21 02:13:00`|`ROB RUN`|
+|[Does anyone have a 2022 build of beta helldivers 2?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/788472-2022-build-beta-helldivers-2-a.html)|`2026-12-21 02:11:00`|`HELLDIVERS 2`|
+|[Far Far West Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787389-west-internal.html)|`2026-12-21 02:08:00`|`Other FPS Games`|
+|[Arena Breakout DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/776318-arena-breakout-dma.html)|`2026-12-21 02:07:00`|`Other FPS Games`|
 |[Battlefield 4 new update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/787034-battlefield-4-update.html)|`2026-12-21 01:37:00`|`Battlefield 4`|
 |[Farlight External Updated&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/749122-farlight-external-updated.html)|`2026-12-21 01:36:00`|`Farlight 84`|
 |[Standard Procedure Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788066-standard-procedure-internal.html)|`2026-12-21 01:35:00`|`Other Games`|
