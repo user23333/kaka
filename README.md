@@ -33,6 +33,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-22 06:37:00`|`Apex Legends`|
+|[Magic bullet in Deadlock &#45; how it's actually done](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/787829-magic-bullet-deadlock-actually.html)|`2026-12-22 06:31:00`|`Deadlock`|
+|[YimMenu money methods?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/784489-yimmenu-money-methods.html)|`2026-12-22 06:20:00`|`Grand Theft Auto V`|
+|[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-22 06:13:00`|`Other FPS Games`|
+|[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2026-12-22 06:09:00`|`Combat Master`|
+|[RuneScape: Dragonwilds Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/runescape/781369-runescape-dragonwilds-internal.html)|`2026-12-22 06:08:00`|`RuneScape`|
+|[ROB RUN &#45; RUNTIME OFFSET DUMP 21/12/2026 and GOM Scan](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788690-rob-run-runtime-offset-dump-21-12-2026-gom-scan.html)|`2026-12-22 06:08:00`|`ROB RUN`|
 |[PoE 2 &#45; External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788457-poe-2-external-cheat.html)|`2026-12-22 05:37:00`|`Other MMORPG and Strategy`|
 |[External BF4 обновлен](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/788657-external-bf4.html)|`2026-12-22 05:30:00`|`Battlefield 4`|
 |[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-22 05:19:00`|`Other Games`|
