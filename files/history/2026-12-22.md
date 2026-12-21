@@ -27,9 +27,21 @@
 |13|[Bugtopia Launcher v3&#46;6&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60694)|`2026-12-22 00:38:10`|
 |8|[Rob Run Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60705)|`2026-12-22 01:38:02`|
 |1|[Xeniware v3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60704)|`2026-12-22 01:38:02`|
+|2|[wardogs anti tamper remove](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60708)|`2026-12-22 04:38:05`|
+|3|[STWBF2 tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60707)|`2026-12-22 04:38:05`|
+|1|[Yuri&#45;TaskBarHero&#45;1&#46;0&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60706)|`2026-12-22 04:38:05`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Does EAC care about a pure usermode ESP overlay?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786539-eac-care-pure-usermode-esp-overlay.html)|`2026-12-22 04:34:00`|`Apex Legends`|
+|[Apex unlock all](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/787801-apex-unlock.html)|`2026-12-22 04:34:00`|`Apex Legends`|
+|[Learn about Cheats/Spoofers in Robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788225-learn-cheats-spoofers-robrun.html)|`2026-12-22 04:32:00`|`ROB RUN`|
+|[roblox dll injection what still works](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/775944-roblox-dll-injection.html)|`2026-12-22 04:31:00`|`Roblox`|
+|[Loading a driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/783314-loading-driver.html)|`2026-12-22 04:30:00`|`ARC Raiders`|
+|[Hatch TP Failure & Findings](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/781547-hatch-tp-failure-findings.html)|`2026-12-22 04:29:00`|`ARC Raiders`|
+|[Considerations for an undetected aimbot?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/780344-considerations-undetected-aimbot.html)|`2026-12-22 04:28:00`|`ARC Raiders`|
+|[Warhammer Darktide Lua Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/725212-warhammer-darktide-lua-aimbot.html)|`2026-12-22 04:28:00`|`Other FPS Games`|
+|[valve anti&#45;cheat detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787256-valve-anti-cheat-detection.html)|`2026-12-22 04:28:00`|`Counter-Strike 2`|
 |[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-22 03:37:00`|`Sea of Thieves`|
 |[I need help with dma iommu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/788523-help-dma-iommu.html)|`2026-12-22 03:35:00`|`Programming for Beginners`|
 |[Running cheats on linux](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/767062-running-cheats-linux.html)|`2026-12-22 03:33:00`|`Deadlock`|
