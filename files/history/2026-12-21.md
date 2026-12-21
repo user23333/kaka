@@ -43,6 +43,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-21 11:21:00`|`Rust`|
+|[Arma Reforger Script Exploits](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arma-3-a/750123-arma-reforger-script-exploits.html)|`2026-12-21 11:14:00`|`ARMA 3`|
+|[Apex Legends build 26772072 &#40;Dec 2026&#41; — ViewMatrix pointer chain &#43; m&#95;vecAbsOrigin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788552-apex-legends-build-26772072-dec-2026-viewmatrix-pointer-chain-m_vecabsorigin.html)|`2026-12-21 11:13:00`|`Apex Legends`|
+|[Brownie &#45; Realm of The Mad God Modded Client](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/769179-brownie-realm-mad-god-modded-client.html)|`2026-12-21 10:49:00`|`Other MMORPG and Strategy`|
 |[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-21 10:22:00`|`Marvel Rivals`|
 |[Updating ENSD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/788395-updating-ensd.html)|`2026-12-21 10:18:00`|`Elite: Dangerous`|
 |[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-21 10:09:00`|`Wardogs`|
