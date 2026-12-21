@@ -29,9 +29,23 @@
 |6|[Melvor2Pilot&#95;Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60638)|`2026-12-21 00:38:03`|
 |2|[Standard Procedure v1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60648)|`2026-12-21 01:38:34`|
 |16|[PoE 2 &#45; External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60671)|`2026-12-21 02:22:42`|
+|3|[kill&#46;ac updated ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60655)|`2026-12-21 09:38:25`|
+|1|[dopamine&#46;clinic updated ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60654)|`2026-12-21 09:38:25`|
+|1|[is&#45;real&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60653)|`2026-12-21 09:38:25`|
+|1|[Vanguard dump and Reversal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60652)|`2026-12-21 09:38:25`|
+|1|[AntiInstaller&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60651)|`2026-12-21 09:38:25`|
+|1|[necromancer x64 &#91;AVX2&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60650)|`2026-12-21 09:38:25`|
+|2|[RedRiverTrainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60649)|`2026-12-21 09:38:25`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dopamine&#46;clinic Rust Internal Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788382-dopamine-clinic-rust-internal-updated.html)|`2026-12-21 09:36:00`|`Rust`|
+|[External GC Classic Hack &#45; AUTO KILL/One Hit/HP,MP/Monster VAC/STATUS SS/Item Hack/&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788543-external-gc-classic-hack-auto-kill-hit-hp-mp-monster-vac-status-ss-item-hack.html)|`2026-12-21 09:35:00`|`Other MMORPG and Strategy`|
+|[Kill&#46;ac Rust Internal Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788384-kill-ac-rust-internal-updated.html)|`2026-12-21 09:34:00`|`Rust`|
+|[No Cheats Working??](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/788509-cheats.html)|`2026-12-21 09:33:00`|`Deadlock`|
+|[Rob Run Eac emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781327-rob-run-eac-emulator.html)|`2026-12-21 09:31:00`|`ROB RUN`|
+|[Weird gmod internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/788375-weird-gmod-internal.html)|`2026-12-21 09:29:00`|`Garry's Mod`|
+|[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2026-12-21 09:26:00`|`ARC Raiders`|
 |[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2026-12-21 08:33:00`|`Other FPS Games`|
 |[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-21 08:32:00`|`Other FPS Games`|
 |[Instant loot / insta view loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/782774-instant-loot-insta-view-loot.html)|`2026-12-21 08:31:00`|`ROB RUN`|
