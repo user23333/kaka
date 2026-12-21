@@ -43,6 +43,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Nuclear Nightmare internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/718268-nuclear-nightmare-internal.html)|`2026-12-21 12:33:00`|`Other Games`|
+|[Stalzone Esp External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/771932-stalzone-esp-external.html)|`2026-12-21 12:12:00`|`Other FPS Games`|
+|[Rematch Goalkeeper script?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/743899-rematch-goalkeeper-script.html)|`2026-12-21 12:10:00`|`Other Games`|
+|[Deadpoly Free Weekend til Oct 26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/778020-deadpoly-free-weekend-til-oct-26-a.html)|`2026-12-21 12:07:00`|`Other Games`|
+|[Offering a reward for information on the latest item&#45;duplication bug in DMZ mode&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/788438-offering-reward-information-item-duplication-bug-dmz-mode.html)|`2026-12-21 12:00:00`|`Call of Duty: Black Ops 7`|
+|[I need help Offsets b3889](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/788238-help-offsets-b3889.html)|`2026-12-21 11:55:00`|`Alternative Online Mods`|
 |[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-21 11:21:00`|`Rust`|
 |[Arma Reforger Script Exploits](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arma-3-a/750123-arma-reforger-script-exploits.html)|`2026-12-21 11:14:00`|`ARMA 3`|
 |[Apex Legends build 26772072 &#40;Dec 2026&#41; — ViewMatrix pointer chain &#43; m&#95;vecAbsOrigin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788552-apex-legends-build-26772072-dec-2026-viewmatrix-pointer-chain-m_vecabsorigin.html)|`2026-12-21 11:13:00`|`Apex Legends`|
