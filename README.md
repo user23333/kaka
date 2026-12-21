@@ -14,6 +14,7 @@
 |31|[Asuna Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787833-asuna-silver-palace.html)|`2026-12-21 01:38:34`|`other-mmorpg-and-strategy`|
 |29|[EAC 24 Hours Security Violation Ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788097-eac-24-hours-security-violation-ban.html)|`2026-12-21 07:38:03`|`rob-run`|
 |16|[Any working spoofers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787730-spoofers.html)|`2026-12-21 08:38:24`|`rob-run`|
+|26|[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-21 22:38:13`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
