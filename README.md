@@ -49,9 +49,18 @@
 |2|[WWM Mod Only EU/ No CN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60667)|`2026-12-21 15:38:27`|
 |1|[Mod menu release v&#46;5&#46;9](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60666)|`2026-12-21 15:38:27`|
 |2|[v1&#46;0&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60665)|`2026-12-21 15:38:27`|
+|1|[R3XLauncher&#95;21&#46;12&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60697)|`2026-12-21 20:38:07`|
+|11|[driverless&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60696)|`2026-12-21 20:38:07`|
+|2|[RevolutionDownfall](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60695)|`2026-12-21 20:38:07`|
+|2|[Bugtopia Launcher v3&#46;6&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60694)|`2026-12-21 20:38:07`|
+|14|[OwHelper&#46;dll, OwHelperLoader&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60693)|`2026-12-21 20:38:07`|
+|2|[Fluff Ctrl UC&#46;dll](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60691)|`2026-12-21 20:38:07`|
+|3|[&#91;Combat Master&#93; Oxcy External Cheat &#124; ESP, Ai](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60689)|`2026-12-21 20:38:07`|
+|5|[AntiInstaller&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60688)|`2026-12-21 20:38:07`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[&#91;Release / Source&#93; TicTacRobexV2 — external cheat for ROB RUN &#40;Unity IL2CPP&#41; &#43; TicTac](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788515-release-source-tictacrobexv2-external-cheat-rob-run-unity-il2cpp-tictac.html)|`2026-12-21 20:21:00`|`ROB RUN`|
 |["driverless" driver to write/read virtual memory](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788582-driverless-driver-write-read-virtual-memory.html)|`2026-12-21 19:26:00`|`Anti-Cheat Research`|
 |[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-21 19:06:00`|`Call of Duty: Black Ops Cold War`|
 |[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-21 19:01:00`|`Deadlock`|
