@@ -40,9 +40,18 @@
 |1|[XHunter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60657)|`2026-12-21 10:03:54`|
 |2|[XIPEX&#45;Injector&#43;XIPEX&#45;Palworld1&#46;7&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60656)|`2026-12-21 10:03:54`|
 |1|[abyssrivals11&#46;5&#46;2 fix ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60663)|`2026-12-21 10:38:23`|
+|0|[keygen de hwid viewer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60690)|`2026-12-21 14:38:21`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[HWID Viewer With Key System](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/788025-hwid-viewer-key-system.html)|`2026-12-21 14:28:00`|`C and C++`|
+|[Hogwarts Legacy mod menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788179-hogwarts-legacy-mod-menu.html)|`2026-12-21 14:25:00`|`Off Topic`|
+|[Esp&#45;glow vs box](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788485-esp-glow-vs-box.html)|`2026-12-21 14:24:00`|`Apex Legends`|
+|[POLYGON &#45; polysucks new vibecoded external cheet](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/783357-polygon-polysucks-vibecoded-external-cheet.html)|`2026-12-21 14:14:00`|`Other FPS Games`|
+|[Need current lua&#95;State offsets for version&#45;dd5930ab197f4590](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/788562-current-lua_state-offsets-version-dd5930ab197f4590.html)|`2026-12-21 14:08:00`|`Roblox`|
+|[NetworkManager and ProfileManager RVAS](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788561-networkmanager-profilemanager-rvas.html)|`2026-12-21 14:08:00`|`Rainbow Six Siege`|
+|[MW4 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786273-mw4-dma.html)|`2026-12-21 13:57:00`|`Call of Duty: Black Ops 7`|
+|[Lie Detector &#40;LD&#41; Solver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/760084-lie-detector-ld-solver.html)|`2026-12-21 13:53:00`|`Maple Story`|
 |[Click here if you think youre good at making cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788460-click-youre-cheats.html)|`2026-12-21 13:16:00`|`ROB RUN`|
 |[24Hr Security Violation](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788487-24hr-security-violation.html)|`2026-12-21 13:14:00`|`ROB RUN`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-21 13:10:00`|`Tom Clancy's The Division`|
