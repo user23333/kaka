@@ -52,6 +52,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[FC27 Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788574-fc27-cheat.html)|`2026-12-21 16:38:00`|`Other Games`|
+|[ROB RUN &#124; NO&#45;RECOIL &#124; LOGITECH G HUB MACRO &#124; PERFECT RECOIL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783222-rob-run-recoil-logitech-hub-macro-perfect-recoil.html)|`2026-12-21 16:30:00`|`ROB RUN`|
+|[Killing Floor 2 Fully Featured External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773915-killing-floor-2-featured-external.html)|`2026-12-21 16:25:00`|`Other Games`|
+|[Executor/dumper for sixm/fastermp for gta 6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788571-executor-dumper-sixm-fastermp-gta-6-a.html)|`2026-12-21 16:24:00`|`ROB RUN`|
+|[New Member Introduction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/788489-introduction.html)|`2026-12-21 16:17:00`|`Introductions`|
+|[Finals DMA Windows](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/787659-finals-dma-windows.html)|`2026-12-21 16:03:00`|`THE FINALS`|
 |[How long it usually can take to get banned again if was banned for cheating?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/787874-usually-banned-banned-cheating.html)|`2026-12-21 15:31:00`|`Escape from Tarkov`|
 |[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-21 15:23:00`|`Counter-Strike 2`|
 |[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-21 15:21:00`|`Sea of Thieves`|
