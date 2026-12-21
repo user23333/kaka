@@ -30,6 +30,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-22 03:37:00`|`Sea of Thieves`|
+|[I need help with dma iommu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/788523-help-dma-iommu.html)|`2026-12-22 03:35:00`|`Programming for Beginners`|
+|[Running cheats on linux](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/767062-running-cheats-linux.html)|`2026-12-22 03:33:00`|`Deadlock`|
+|[How long it usually can take to get banned again if was banned for cheating?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/787874-usually-banned-banned-cheating.html)|`2026-12-22 03:32:00`|`Escape from Tarkov`|
+|[Could any expert provide an external entity traversal algorithm for player objects? M](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788436-expert-provide-external-entity-traversal-algorithm-player-objects.html)|`2026-12-22 03:25:00`|`Apex Legends`|
+|[Hardware ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/788398-hardware-ban.html)|`2026-12-22 03:25:00`|`Marvel Rivals`|
+|[Esp&#45;glow vs box](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788485-esp-glow-vs-box.html)|`2026-12-22 03:23:00`|`Apex Legends`|
 |[Eli Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787823-eli-internal.html)|`2026-12-22 02:55:00`|`Overwatch`|
 |[Any working spoofers?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787730-spoofers.html)|`2026-12-22 02:54:00`|`ROB RUN`|
 |[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-22 02:50:00`|`Other FPS Games`|
