@@ -41,9 +41,22 @@
 |2|[XIPEX&#45;Injector&#43;XIPEX&#45;Palworld1&#46;7&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60656)|`2026-12-21 10:03:54`|
 |1|[abyssrivals11&#46;5&#46;2 fix ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60663)|`2026-12-21 10:38:23`|
 |0|[keygen de hwid viewer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60690)|`2026-12-21 14:38:21`|
+|1|[VGK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60692)|`2026-12-21 15:38:27`|
+|2|[DumperS11&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60680)|`2026-12-21 15:38:27`|
+|1|[Sea Of Thieves ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60679)|`2026-12-21 15:38:27`|
+|1|[Dragonwilds](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60676)|`2026-12-21 15:38:27`|
+|1|[AssaultCube v1&#46;3&#46;0&#46;2 Internal Cheat &#43; Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60668)|`2026-12-21 15:38:27`|
+|2|[WWM Mod Only EU/ No CN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60667)|`2026-12-21 15:38:27`|
+|1|[Mod menu release v&#46;5&#46;9](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60666)|`2026-12-21 15:38:27`|
+|2|[v1&#46;0&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60665)|`2026-12-21 15:38:27`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How long it usually can take to get banned again if was banned for cheating?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/787874-usually-banned-banned-cheating.html)|`2026-12-21 15:31:00`|`Escape from Tarkov`|
+|[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-21 15:23:00`|`Counter-Strike 2`|
+|[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-21 15:21:00`|`Sea of Thieves`|
+|[OpenChanger &#45; Internal Skinchanger with Panorama GUI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/779692-openchanger-internal-skinchanger-panorama-gui.html)|`2026-12-21 15:19:00`|`Counter-Strike 2`|
+|[AssaultCube v1&#46;3&#46;0&#46;2 Internal Cheat &#43; Source &#40;ImGui &#124; Silent Aim, Aimbot, Godmode, Fl](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788154-assaultcube-v1-3-0-2-internal-cheat-source-imgui-silent-aim-aimbot-godmode-fl.html)|`2026-12-21 15:19:00`|`Other FPS Games`|
 |[HWID Viewer With Key System](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/788025-hwid-viewer-key-system.html)|`2026-12-21 14:28:00`|`C and C++`|
 |[Hogwarts Legacy mod menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788179-hogwarts-legacy-mod-menu.html)|`2026-12-21 14:25:00`|`Off Topic`|
 |[Esp&#45;glow vs box](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788485-esp-glow-vs-box.html)|`2026-12-21 14:24:00`|`Apex Legends`|
