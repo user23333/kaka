@@ -60,6 +60,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-21 21:29:00`|`HELLDIVERS 2`|
+|[Warhammer Darktide Lua Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/725212-warhammer-darktide-lua-aimbot.html)|`2026-12-21 21:26:00`|`Other FPS Games`|
 |[&#91;Release / Source&#93; TicTacRobexV2 — external cheat for ROB RUN &#40;Unity IL2CPP&#41; &#43; TicTac](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788515-release-source-tictacrobexv2-external-cheat-rob-run-unity-il2cpp-tictac.html)|`2026-12-21 20:21:00`|`ROB RUN`|
 |["driverless" driver to write/read virtual memory](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788582-driverless-driver-write-read-virtual-memory.html)|`2026-12-21 19:26:00`|`Anti-Cheat Research`|
 |[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-21 19:06:00`|`Call of Duty: Black Ops Cold War`|
