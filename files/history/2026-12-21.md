@@ -39,9 +39,13 @@
 |3|[smartDoc1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60660)|`2026-12-21 10:03:54`|
 |1|[XHunter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60657)|`2026-12-21 10:03:54`|
 |2|[XIPEX&#45;Injector&#43;XIPEX&#45;Palworld1&#46;7&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60656)|`2026-12-21 10:03:54`|
+|1|[abyssrivals11&#46;5&#46;2 fix ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60663)|`2026-12-21 10:38:23`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-21 10:22:00`|`Marvel Rivals`|
+|[Updating ENSD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/788395-updating-ensd.html)|`2026-12-21 10:18:00`|`Elite: Dangerous`|
+|[WARDOGS Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/759678-wardogs-reversal-structs-offsets.html)|`2026-12-21 10:09:00`|`Wardogs`|
 |[MapleRoyals Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/788380-mapleroyals-bypass.html)|`2026-12-21 10:03:00`|`Maple Story`|
 |[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-21 09:54:00`|`Palworld`|
 |[Could any expert provide an external entity traversal algorithm for player objects? M](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788436-expert-provide-external-entity-traversal-algorithm-player-objects.html)|`2026-12-21 09:50:00`|`Apex Legends`|
