@@ -52,6 +52,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Deadlock &#124; Vibecode Cheat &#124; ft&#46; Andromeda](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/777388-deadlock-vibecode-cheat-ft-andromeda.html)|`2026-12-21 18:16:00`|`Deadlock`|
+|[AI tools to use when vibecoding your own cheats?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/785653-ai-tools-vibecoding-own-cheats.html)|`2026-12-21 17:42:00`|`General Programming and Reversing`|
 |[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-21 17:34:00`|`Other Games`|
 |[Running cheats on linux](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/767062-running-cheats-linux.html)|`2026-12-21 17:27:00`|`Deadlock`|
 |[CozaNex v0&#46;16&#46;35 // Premium Features, Completely Free by C4SP3R](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/age-of-empires/787620-cozanex-v0-16-35-premium-features-completely-free-c4sp3r.html)|`2026-12-21 17:27:00`|`Age of Empires`|
