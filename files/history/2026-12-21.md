@@ -36,9 +36,19 @@
 |1|[AntiInstaller&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60651)|`2026-12-21 09:38:25`|
 |1|[necromancer x64 &#91;AVX2&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60650)|`2026-12-21 09:38:25`|
 |2|[RedRiverTrainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60649)|`2026-12-21 09:38:25`|
+|3|[smartDoc1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60660)|`2026-12-21 10:03:54`|
+|1|[XHunter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60657)|`2026-12-21 10:03:54`|
+|2|[XIPEX&#45;Injector&#43;XIPEX&#45;Palworld1&#46;7&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60656)|`2026-12-21 10:03:54`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[MapleRoyals Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/maple-story/788380-mapleroyals-bypass.html)|`2026-12-21 10:03:00`|`Maple Story`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-21 09:54:00`|`Palworld`|
+|[Could any expert provide an external entity traversal algorithm for player objects? M](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788436-expert-provide-external-entity-traversal-algorithm-player-objects.html)|`2026-12-21 09:50:00`|`Apex Legends`|
+|[Revolution Idle Anti Cheat Bypass/Freeshop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/711124-revolution-idle-anti-cheat-bypass-freeshop.html)|`2026-12-21 09:46:00`|`Other Games`|
+|[ROB RUN External &#45; ESP / Aimbot / Silent Aim / Instant Loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788547-rob-run-external-esp-aimbot-silent-aim-instant-loot.html)|`2026-12-21 09:44:00`|`ROB RUN`|
+|[umbra &#45; external esp/skeleton/aimbot/triggerbot &#43; optional kernal module mode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/770676-umbra-external-esp-skeleton-aimbot-triggerbot-optional-kernal-module-mode.html)|`2026-12-21 09:44:00`|`THE FINALS`|
+|[AION 2 — External ESP & Gathering](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777963-aion-2-external-esp-gathering.html)|`2026-12-21 09:44:00`|`Other MMORPG and Strategy`|
 |[Dopamine&#46;clinic Rust Internal Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788382-dopamine-clinic-rust-internal-updated.html)|`2026-12-21 09:36:00`|`Rust`|
 |[External GC Classic Hack &#45; AUTO KILL/One Hit/HP,MP/Monster VAC/STATUS SS/Item Hack/&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788543-external-gc-classic-hack-auto-kill-hit-hp-mp-monster-vac-status-ss-item-hack.html)|`2026-12-21 09:35:00`|`Other MMORPG and Strategy`|
 |[Kill&#46;ac Rust Internal Updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788384-kill-ac-rust-internal-updated.html)|`2026-12-21 09:34:00`|`Rust`|
