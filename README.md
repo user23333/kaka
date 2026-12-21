@@ -52,6 +52,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-21 17:34:00`|`Other Games`|
+|[Running cheats on linux](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/767062-running-cheats-linux.html)|`2026-12-21 17:27:00`|`Deadlock`|
+|[CozaNex v0&#46;16&#46;35 // Premium Features, Completely Free by C4SP3R](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/age-of-empires/787620-cozanex-v0-16-35-premium-features-completely-free-c4sp3r.html)|`2026-12-21 17:27:00`|`Age of Empires`|
+|[MW4 spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/788576-mw4-spoofer.html)|`2026-12-21 17:17:00`|`Call of Duty: Black Ops 7`|
+|[Iris Petit Planet Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785771-iris-petit-planet-cheat.html)|`2026-12-21 17:09:00`|`Other MMORPG and Strategy`|
 |[&#91;Help&#93; FC27 Cheat Opponent Info](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788574-help-fc27-cheat-opponent-info.html)|`2026-12-21 16:38:00`|`Other Games`|
 |[FC27 Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788574-fc27-cheat.html)|`2026-12-21 16:38:00`|`Other Games`|
 |[ROB RUN &#124; NO&#45;RECOIL &#124; LOGITECH G HUB MACRO &#124; PERFECT RECOIL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783222-rob-run-recoil-logitech-hub-macro-perfect-recoil.html)|`2026-12-21 16:30:00`|`ROB RUN`|
