@@ -27,6 +27,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[PokéBonk Bot with Auto Play, Auto League, Custom Profiles & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787759-pok-bonk-bot-auto-play-auto-league-custom-profiles.html)|`2026-12-23 01:38:00`|`Other MMORPG and Strategy`|
+|[ROB RUN External &#45; ESP / Aimbot / Silent Aim / Instant Loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788547-rob-run-external-esp-aimbot-silent-aim-instant-loot.html)|`2026-12-23 01:34:00`|`ROB RUN`|
+|[Path of Exile 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/676435-path-exile-2-reversal-structs-offsets.html)|`2026-12-23 01:34:00`|`Other MMORPG and Strategy`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-23 01:34:00`|`Other FPS Games`|
+|[bunnyhopping 100% accuracy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788816-bunnyhopping-100-accuracy.html)|`2026-12-23 01:24:00`|`Counter-Strike 2`|
+|[Vehicle / Stationary Vehicle detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/788815-vehicle-stationary-vehicle-detection.html)|`2026-12-23 01:20:00`|`Wardogs`|
+|[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-23 01:16:00`|`ROB RUN`|
+|[EOS AntiCheat Protocol Internals — Handshake, K0, DH, and Building an Emu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787047-eos-anticheat-protocol-internals-handshake-k0-dh-building-emu.html)|`2026-12-23 01:16:00`|`ROB RUN`|
+|[Question about new PC, HWID ban, ROB RUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788812-question-pc-hwid-ban-rob-run.html)|`2026-12-23 01:05:00`|`ROB RUN`|
 |[PAYDAY 3 &#40;Steam&#41; — Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/781210-payday-3-steam-internal-trainer.html)|`2026-12-23 00:43:00`|`Payday 3`|
 |[BOCW Internal &#45;2D ESP &#43; Aimbot &#45; Only Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/767457-bocw-internal-2d-esp-aimbot-steam.html)|`2026-12-23 00:41:00`|`Call of Duty: Black Ops Cold War`|
 |[ARK Ascended Unreal Engine New Update 97&#46;14](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780359-ark-ascended-unreal-engine-update-97-14-a.html)|`2026-12-23 00:38:00`|`Other FPS Games`|
