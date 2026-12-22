@@ -11,6 +11,7 @@
 |30|[EAC 24 Hours Security Violation Ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788097-eac-24-hours-security-violation-ban.html)|`2026-12-23 00:38:23`|`rob-run`|
 |35|[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-23 00:38:23`|`rob-run`|
 |25|[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2026-12-23 00:38:23`|`rob-run`|
+|13|[Spoofed Hardware Ban Timers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788061-spoofed-hardware-ban-timers.html)|`2026-12-23 05:38:22`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -24,9 +25,25 @@
 |95|[NENYOO &#45; GTA VI Mod Menu v2612&#46;21&#46;0839](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60701)|`2026-12-23 00:38:23`|
 |12|[NuclearNightmareInternal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60700)|`2026-12-23 00:38:23`|
 |7|[megabonk internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60699)|`2026-12-23 00:38:23`|
+|2|[NeonGator&#45;3&#46;1&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60728)|`2026-12-23 05:38:22`|
+|2|[NLWW](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60727)|`2026-12-23 05:38:22`|
+|5|[&#91;Combat Master&#93; Oxcy Internal Cheat &#124; ESP, Ai](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60726)|`2026-12-23 05:38:22`|
+|1|[megabonk internalv1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60725)|`2026-12-23 05:38:22`|
+|3|[PokeBonk Bot v1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60724)|`2026-12-23 05:38:22`|
+|2|[GTA&#45;Script&#45;Decompiler&#45;VI&#45;source&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60723)|`2026-12-23 05:38:22`|
+|1|[GTA&#45;Script&#45;Decompiler&#45;VI&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60722)|`2026-12-23 05:38:22`|
+|17|[Robrun SDK 22/12/2026](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60721)|`2026-12-23 05:38:22`|
+|2|[ wardogs anti tamper remove fix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60720)|`2026-12-23 05:38:22`|
+|2|[Lucid &#45; Dead by Daylight DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60719)|`2026-12-23 05:38:22`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-23 05:35:00`|`Rust`|
+|[Marvel Rivals Parallax](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/775506-marvel-rivals-parallax.html)|`2026-12-23 05:30:00`|`Marvel Rivals`|
+|[ocean robrun DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784741-ocean-robrun-dma.html)|`2026-12-23 05:26:00`|`ROB RUN`|
+|[vulnerable driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788347-vulnerable-driver.html)|`2026-12-23 05:25:00`|`Anti-Cheat Research`|
+|[Bullet Force Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789008-bullet-force-internal.html)|`2026-12-23 05:09:00`|`Other Games`|
+|[NLWW internal &#45; Banana Shooter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788661-nlww-internal-banana-shooter.html)|`2026-12-23 05:07:00`|`Other FPS Games`|
 |[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-23 04:36:00`|`Other FPS Games`|
 |[APB GFAC anti cheat information &#43; HWID ban info](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/788240-apb-gfac-anti-cheat-information-hwid-ban-info.html)|`2026-12-23 04:36:00`|`All Points Bulletin`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-23 04:32:00`|`Tom Clancy's The Division`|
