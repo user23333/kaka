@@ -33,6 +33,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ROS ORIGIN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rules-of-survival/786344-ros-origin.html)|`2026-12-22 14:37:00`|`Rules of Survival`|
+|[TBH: Task Bar Hero CT &#91;September v1&#46;2&#46;8&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773996-tbh-task-bar-hero-ct-september-v1-2-8-a.html)|`2026-12-22 14:36:00`|`Other Games`|
+|[External GC Classic Hack &#45; AUTO KILL/One Hit/HP,MP/Monster VAC/STATUS SS/Item Hack/&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788543-external-gc-classic-hack-auto-kill-hit-hp-mp-monster-vac-status-ss-item-hack.html)|`2026-12-22 14:36:00`|`Other MMORPG and Strategy`|
+|[Yo guys, someone know how to sign a driver?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788733-yo-guys-sign-driver.html)|`2026-12-22 14:06:00`|`Anti-Cheat Research`|
+|[Seraph &#45; macOS external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/788028-seraph-macos-external.html)|`2026-12-22 13:56:00`|`Roblox`|
+|[EAC Breakdown &#45;&#62; 12/18/2026 &#60;&#45; LATEST UPDATE&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788206-eac-breakdown-12-18-2026-update.html)|`2026-12-22 13:52:00`|`ROB RUN`|
 |[HWID Explorer &#45; Windows hardware fingerprint and snapshot comparison tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/788730-hwid-explorer-windows-hardware-fingerprint-snapshot-comparison-tool.html)|`2026-12-22 13:18:00`|`General Programming and Reversing`|
 |[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-22 13:18:00`|`Team Fortress 2`|
 |[chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788729-chams.html)|`2026-12-22 13:13:00`|`Rust`|
