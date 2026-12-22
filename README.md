@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run Eac emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781327-rob-run-eac-emulator.html)|`2026-12-23 03:23:00`|`ROB RUN`|
+|[Neon Gator – Internal Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788706-neon-gator-internal-mod-menu.html)|`2026-12-23 03:19:00`|`Grand Theft Auto VI`|
+|[Crash Inject Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/788743-crash-inject-internal-menu.html)|`2026-12-23 03:13:00`|`Wardogs`|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-23 03:06:00`|`Other FPS Games`|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-23 03:00:00`|`Other Games`|
+|[on external is it possible make material chams and shader sky?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787952-external-material-chams-shader-sky.html)|`2026-12-23 02:59:00`|`ROB RUN`|
+|[Evitania Online &#45; Idle Rpg Cheat Table](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/765472-evitania-online-idle-rpg-cheat-table.html)|`2026-12-23 02:59:00`|`Other Games`|
+|[hyperjacking bootkit &#40;hvci&#43;sb&#43;tpm&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788235-hyperjacking-bootkit-hvci-sb-tpm.html)|`2026-12-23 02:59:00`|`Anti-Cheat Research`|
 |[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-23 02:36:00`|`Apex Legends`|
 |[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-23 02:30:00`|`Overwatch`|
 |[NENYOO &#45; GTA VI Mod Menu &#40;ASI&#41; &#124; Spooner, Model Changer, Addon Peds & Fun Guns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787560-nenyoo-gta-vi-mod-menu-asi-spooner-model-changer-addon-peds-fun-guns.html)|`2026-12-23 02:30:00`|`Grand Theft Auto VI`|
