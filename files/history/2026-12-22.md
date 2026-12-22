@@ -33,6 +33,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Bullet Force External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/781220-bullet-force-external.html)|`2026-12-22 11:26:00`|`Other Games`|
+|[BSProject &#45; How to Fish](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/768671-bsproject-fish.html)|`2026-12-22 11:04:00`|`Other FPS Games`|
+|[capturing full protocol &#43; heartbeat of robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788716-capturing-protocol-heartbeat-robrun.html)|`2026-12-22 11:03:00`|`ROB RUN`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-22 11:02:00`|`Escape from Tarkov`|
+|[Yuri&#45;TaskBarHero &#124; Task Bar Hero Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788227-yuri-taskbarhero-task-bar-hero-cheats.html)|`2026-12-22 10:40:00`|`Other MMORPG and Strategy`|
 |[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2026-12-22 10:36:00`|`Counter-Strike 2`|
 |[EAC free tier vs EAC max](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/786900-eac-free-tier-vs-eac-max.html)|`2026-12-22 10:11:00`|`Anti-Cheat Research`|
 |[Executor/dumper for sixm/fastermp for gta 6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788571-executor-dumper-sixm-fastermp-gta-6-a.html)|`2026-12-22 10:10:00`|`ROB RUN`|
