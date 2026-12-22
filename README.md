@@ -33,6 +33,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dead By Daylight External Tool &#40;Linux&#43;Flatpak&#41;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/750598-dead-daylight-external-tool-linux-flatpak.html)|`2026-12-22 12:31:00`|`Other FPS Games`|
+|[Humanitz Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787919-humanitz-internal.html)|`2026-12-22 11:50:00`|`Other FPS Games`|
 |[Bullet Force External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/781220-bullet-force-external.html)|`2026-12-22 11:26:00`|`Other Games`|
 |[BSProject &#45; How to Fish](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/768671-bsproject-fish.html)|`2026-12-22 11:04:00`|`Other FPS Games`|
 |[capturing full protocol &#43; heartbeat of robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788716-capturing-protocol-heartbeat-robrun.html)|`2026-12-22 11:03:00`|`ROB RUN`|
