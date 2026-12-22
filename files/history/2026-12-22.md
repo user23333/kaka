@@ -34,6 +34,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[does rust shuffle CR3??](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788748-rust-shuffle-cr3.html)|`2026-12-22 23:37:00`|`Rust`|
+|[looking for best troll features cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788800-looking-troll-features-cheat.html)|`2026-12-22 23:29:00`|`Counter-Strike 2`|
+|[BetterUC&#46;js](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/788797-betteruc-js.html)|`2026-12-22 23:26:00`|`Forum General`|
+|[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-22 23:20:00`|`Call of Duty: Black Ops Cold War`|
 |[Menu showcase thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/605536-menu-showcase-thread.html)|`2026-12-22 22:27:00`|`Counter-Strike 2`|
 |[Hogwarts Legacy mod menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788179-hogwarts-legacy-mod-menu.html)|`2026-12-22 22:24:00`|`Off Topic`|
 |[dota 2 neutral item abuse?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788793-dota-2-neutral-item-abuse.html)|`2026-12-22 22:15:00`|`Other MMORPG and Strategy`|
