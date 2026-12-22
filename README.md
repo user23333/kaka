@@ -33,6 +33,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Neon Gator – Internal Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788706-neon-gator-internal-mod-menu.html)|`2026-12-22 08:28:00`|`Grand Theft Auto VI`|
+|[Far Far West Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787389-west-internal.html)|`2026-12-22 08:12:00`|`Other FPS Games`|
+|[Light Response &#124; Developed by 0x&#45;&#62;Kh0d3XD, Powered by Y&#46;&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788704-light-response-developed-0x-kh0d3xd-powered.html)|`2026-12-22 08:00:00`|`Other FPS Games`|
+|[POLYGON Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/496953-polygon-reversal-structs-offsets.html)|`2026-12-22 07:56:00`|`Other FPS Games`|
 |[Help with identifiers / 24 hr ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788702-help-identifiers-24-hr-ban.html)|`2026-12-22 07:36:00`|`ROB RUN`|
 |[Standard Procedures ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787902-standard-procedures.html)|`2026-12-22 07:33:00`|`Other FPS Games`|
 |[6ZY2 – Chess Assistant &#124; Stockfish 19 &#124; 3,000&#43; Openings &#124;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788406-6zy2-chess-assistant-stockfish-19-3-000-openings.html)|`2026-12-22 07:32:00`|`Other Games`|
