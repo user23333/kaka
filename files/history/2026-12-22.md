@@ -33,6 +33,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-22 20:36:00`|`Overwatch`|
+|[LOOKING FOR COD MW4 SOURCE PAID](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-4-modern-warfare/788787-looking-cod-mw4-source-paid.html)|`2026-12-22 20:35:00`|`Call of Duty 4: Modern Warfare`|
+|[Vulnerable Signed driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788213-vulnerable-signed-driver.html)|`2026-12-22 20:32:00`|`Apex Legends`|
+|[fake ping other players see](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788310-fake-ping-players.html)|`2026-12-22 20:22:00`|`Counter-Strike 2`|
+|[GoonBot Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/786886-goonbot-release.html)|`2026-12-22 20:19:00`|`Combat Master`|
 |[fully rebuilt Source2 weapon&#95;grenades](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788770-rebuilt-source2-weapon_grenades.html)|`2026-12-22 19:30:00`|`Counter-Strike 2`|
 |[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-22 19:25:00`|`Palworld`|
 |[ragebot shots miss](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788454-ragebot-shots-miss.html)|`2026-12-22 19:17:00`|`Counter-Strike 2`|
