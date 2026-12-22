@@ -33,6 +33,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Clean way to capture K&#95;gcm from a live EOS EAC &#40;EasyAntiCheat&#95;EOS&#46;sys&#41; session?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788006-clean-capture-k_gcm-live-eos-eac-easyanticheat_eos-sys-session.html)|`2026-12-22 09:21:00`|`ROB RUN`|
+|[Spoofed Hardware Ban Timers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788061-spoofed-hardware-ban-timers.html)|`2026-12-22 09:14:00`|`ROB RUN`|
+|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-22 09:05:00`|`ROB RUN`|
+|[Autowall Issue](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/785723-autowall-issue.html)|`2026-12-22 09:04:00`|`Counter-Strike 2`|
+|[Apex ESP bug](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/786227-apex-esp-bug.html)|`2026-12-22 09:04:00`|`Apex Legends`|
+|[NetworkManager and ProfileManager RVAS](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788561-networkmanager-profilemanager-rvas.html)|`2026-12-22 09:02:00`|`Rainbow Six Siege`|
+|[Help making Aimbot work&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/784639-help-aimbot.html)|`2026-12-22 09:01:00`|`Counter-Strike 2`|
+|[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-22 09:00:00`|`Rainbow Six Siege`|
+|[State of vac live](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/785830-vac-live.html)|`2026-12-22 08:59:00`|`Counter-Strike 2`|
 |[Neon Gator – Internal Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788706-neon-gator-internal-mod-menu.html)|`2026-12-22 08:28:00`|`Grand Theft Auto VI`|
 |[Far Far West Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787389-west-internal.html)|`2026-12-22 08:12:00`|`Other FPS Games`|
 |[Light Response &#124; Developed by 0x&#45;&#62;Kh0d3XD, Powered by Y&#46;&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788704-light-response-developed-0x-kh0d3xd-powered.html)|`2026-12-22 08:00:00`|`Other FPS Games`|
