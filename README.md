@@ -33,6 +33,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[FamilyMenu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/631659-familymenu.html)|`2026-12-22 17:37:00`|`Red Dead Redemption 2`|
+|[Chameleon Menu: AUTOPAINT, ESP, AIMBOT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787849-chameleon-menu-autopaint-esp-aimbot.html)|`2026-12-22 17:31:00`|`Other Games`|
+|[Verox RDR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/736415-verox-rdr.html)|`2026-12-22 17:19:00`|`Red Dead Redemption 2`|
 |[Crash Inject Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/788743-crash-inject-internal-menu.html)|`2026-12-22 16:23:00`|`Wardogs`|
 |[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-22 16:19:00`|`HELLDIVERS 2`|
 |[SummitSense &#45; Battlefield 2 v1&#46;50 &#124; TV Missile, Aircraft & Ragebot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-2-a/777975-summitsense-battlefield-2-v1-50-tv-missile-aircraft-ragebot.html)|`2026-12-22 15:56:00`|`Battlefield 2`|
