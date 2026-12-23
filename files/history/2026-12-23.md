@@ -12,6 +12,7 @@
 |35|[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-23 00:38:23`|`rob-run`|
 |25|[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2026-12-23 00:38:23`|`rob-run`|
 |13|[Spoofed Hardware Ban Timers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788061-spoofed-hardware-ban-timers.html)|`2026-12-23 05:38:22`|`rob-run`|
+|43|[eac emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788492-eac-emulator-help.html)|`2026-12-23 17:59:00`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -51,6 +52,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Help with identifiers / 24 hr ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788702-help-identifiers-24-hr-ban.html)|`2026-12-23 17:56:00`|`ROB RUN`|
+|[Rust Cheat That Works UD For Now](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/780644-rust-cheat-ud.html)|`2026-12-23 17:48:00`|`Rust`|
+|[Camera flick &#45; God Eye Mortar](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/789337-camera-flick-god-eye-mortar.html)|`2026-12-23 17:43:00`|`Wardogs`|
+|[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-23 17:40:00`|`Rainbow Six Siege`|
 |[My Findings / Dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-3-a/789334-findings-dump.html)|`2026-12-23 17:17:00`|`Call of Duty: Black Ops 3`|
 |[BlueChiv&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786718-bluechiv-exe.html)|`2026-12-23 16:55:00`|`Other Games`|
 |[Fake level and prime without hooking GC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789330-fake-level-prime-hooking-gc.html)|`2026-12-23 16:51:00`|`Counter-Strike 2`|
