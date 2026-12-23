@@ -52,6 +52,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How can i replace sound of a weapon or footstep?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789357-replace-sound-weapon-footstep.html)|`2026-12-23 21:37:00`|`Counter-Strike 2`|
+|[Brawlhalla unlock all possible?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/485548-brawlhalla-unlock.html)|`2026-12-23 21:36:00`|`Other Games`|
+|[Universal Recoil &#40;like UMT program&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/617894-universal-recoil-umt-program.html)|`2026-12-23 21:27:00`|`Other FPS Games`|
+|[External BF4 обновлен](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/788657-external-bf4.html)|`2026-12-23 21:26:00`|`Battlefield 4`|
 |[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785244-hwid-spoofer.html)|`2026-12-23 20:37:00`|`ROB RUN`|
 |[Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789316-internal-source.html)|`2026-12-23 20:35:00`|`Counter-Strike 2`|
 |[Brownie &#45; Realm of The Mad God Modded Client](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/769179-brownie-realm-mad-god-modded-client.html)|`2026-12-23 20:21:00`|`Other MMORPG and Strategy`|
