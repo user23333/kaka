@@ -41,6 +41,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[External chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/788810-external-chams.html)|`2026-12-23 10:01:00`|`Overwatch`|
+|[Any know who UC founder is?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/496897-uc-founder.html)|`2026-12-23 09:48:00`|`Forum General`|
+|[Pure External Chams – No Hooks / No Shaders &#91;R2P&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788700-pure-external-chams-hooks-shaders-r2p.html)|`2026-12-23 09:46:00`|`Escape from Tarkov`|
 |[Laggy esp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789276-laggy-esp.html)|`2026-12-23 09:35:00`|`ROB RUN`|
 |[Security Violation Kick](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789262-security-violation-kick.html)|`2026-12-23 09:26:00`|`ROB RUN`|
 |[Dead by Daylight Internal Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788220-dead-daylight-internal-tool.html)|`2026-12-23 09:20:00`|`Other FPS Games`|
