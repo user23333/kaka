@@ -51,6 +51,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[My Findings / Dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-3-a/789334-findings-dump.html)|`2026-12-23 17:17:00`|`Call of Duty: Black Ops 3`|
+|[BlueChiv&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786718-bluechiv-exe.html)|`2026-12-23 16:55:00`|`Other Games`|
+|[Fake level and prime without hooking GC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789330-fake-level-prime-hooking-gc.html)|`2026-12-23 16:51:00`|`Counter-Strike 2`|
 |[Team Damage/Kill counter&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787882-team-damage-kill-counter.html)|`2026-12-23 16:37:00`|`Counter-Strike 2`|
 |[OCULUS R6 &#45; HAVE ANY SIGHT ON ANY GUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787522-oculus-r6-sight-gun.html)|`2026-12-23 16:29:00`|`Rainbow Six Siege`|
 |[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-23 16:27:00`|`Overwatch`|
