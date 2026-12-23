@@ -52,6 +52,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Stalzone](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/765194-stalzone.html)|`2026-12-23 19:20:00`|`Other FPS Games`|
+|[Seraph &#45; macOS external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/788028-seraph-macos-external.html)|`2026-12-23 19:09:00`|`Roblox`|
+|[Bullet Force External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/781220-bullet-force-external.html)|`2026-12-23 19:08:00`|`Other Games`|
+|[Are there any resources?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/786441-resources.html)|`2026-12-23 19:04:00`|`Garry's Mod`|
 |[Genshin 7&#46;3 Dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/genshin-impact/788083-genshin-7-3-dump.html)|`2026-12-23 18:24:00`|`Genshin Impact`|
 |[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-23 18:17:00`|`ROB RUN`|
 |[Could any expert provide an external entity traversal algorithm for player objects? M](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788436-expert-provide-external-entity-traversal-algorithm-player-objects.html)|`2026-12-23 18:14:00`|`Apex Legends`|
