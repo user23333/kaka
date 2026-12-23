@@ -41,6 +41,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RP2350A is detected ? & Does the apex anti cheat detect external Hardware](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/787980-rp2350a-detected-apex-anti-cheat-detect-external-hardware.html)|`2026-12-23 11:32:00`|`Apex Legends`|
+|[Smite 2 internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/761921-smite-2-internal.html)|`2026-12-23 11:27:00`|`Other FPS Games`|
+|[Apex Legends &#45; CameraOrigin offset &#43; W2S convention help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/789295-apex-legends-cameraorigin-offset-w2s-convention-help.html)|`2026-12-23 11:16:00`|`Apex Legends`|
+|[RP2040&#95;HOST implements apex macro](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/721478-rp2040_host-implements-apex-macro.html)|`2026-12-23 10:57:00`|`Apex Legends`|
+|[how can I pull my live player model from the game for a perfect ESP preview in my men](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789293-pull-live-player-model-game-perfect-esp-preview.html)|`2026-12-23 10:52:00`|`DayZ SA`|
+|[Verox RDR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/736415-verox-rdr.html)|`2026-12-23 10:49:00`|`Red Dead Redemption 2`|
 |[External chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/788810-external-chams.html)|`2026-12-23 10:01:00`|`Overwatch`|
 |[Any know who UC founder is?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/496897-uc-founder.html)|`2026-12-23 09:48:00`|`Forum General`|
 |[Pure External Chams – No Hooks / No Shaders &#91;R2P&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788700-pure-external-chams-hooks-shaders-r2p.html)|`2026-12-23 09:46:00`|`Escape from Tarkov`|
