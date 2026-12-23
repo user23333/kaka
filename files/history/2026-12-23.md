@@ -41,6 +41,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Laggy esp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789276-laggy-esp.html)|`2026-12-23 09:35:00`|`ROB RUN`|
+|[Security Violation Kick](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789262-security-violation-kick.html)|`2026-12-23 09:26:00`|`ROB RUN`|
+|[Dead by Daylight Internal Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788220-dead-daylight-internal-tool.html)|`2026-12-23 09:20:00`|`Other FPS Games`|
+|[EAC Breakdown &#45;&#62; 12/18/2026 &#60;&#45; LATEST UPDATE&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788206-eac-breakdown-12-18-2026-update.html)|`2026-12-23 09:07:00`|`ROB RUN`|
+|[RuneScape: Dragonwilds Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/runescape/781369-runescape-dragonwilds-internal.html)|`2026-12-23 09:00:00`|`RuneScape`|
 |[External Recoil Script w/ Fine&#45;Tune & Rapid Fire](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788500-external-recoil-script-fine-tune-rapid-fire.html)|`2026-12-23 08:34:00`|`Rainbow Six Siege`|
 |["driverless" driver to write/read virtual memory](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788582-driverless-driver-write-read-virtual-memory.html)|`2026-12-23 08:34:00`|`Anti-Cheat Research`|
 |[mayrrX64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/758742-mayrrx64.html)|`2026-12-23 08:33:00`|`Garry's Mod`|
