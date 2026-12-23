@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Bullet Force Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789008-bullet-force-internal.html)|`2026-12-24 01:16:00`|`Other Games`|
+|[Yo guys, someone know how to sign a driver?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788733-yo-guys-sign-driver.html)|`2026-12-24 01:15:00`|`Anti-Cheat Research`|
+|[EAC emulator ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789275-eac-emulator-robrun.html)|`2026-12-24 01:12:00`|`ROB RUN`|
+|[IronWatchIO &#40;signed x64 driver &#43; comm&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789384-ironwatchio-signed-x64-driver-comm.html)|`2026-12-24 01:07:00`|`Anti-Cheat Research`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-24 01:07:00`|`Overwatch`|
+|[Mycopunk "mycelium" mod menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787080-mycopunk-mycelium-mod-menu.html)|`2026-12-24 01:06:00`|`Other FPS Games`|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-24 01:05:00`|`Other FPS Games`|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-24 01:02:00`|`Tom Clancy's The Division`|
 |[TRACES ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786755-traces-robrun.html)|`2026-12-24 00:38:00`|`ROB RUN`|
 |[Anvil/R6S informations&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788811-anvil-r6s-informations.html)|`2026-12-24 00:30:00`|`Rainbow Six Siege`|
 |[Brawlhalla unlock all possible?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/485548-brawlhalla-unlock.html)|`2026-12-24 00:29:00`|`Other Games`|
