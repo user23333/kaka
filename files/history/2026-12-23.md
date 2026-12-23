@@ -51,6 +51,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Team Damage/Kill counter&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787882-team-damage-kill-counter.html)|`2026-12-23 16:37:00`|`Counter-Strike 2`|
+|[OCULUS R6 &#45; HAVE ANY SIGHT ON ANY GUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787522-oculus-r6-sight-gun.html)|`2026-12-23 16:29:00`|`Rainbow Six Siege`|
+|[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-23 16:27:00`|`Overwatch`|
+|[Spoofed Hardware Ban Timers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788061-spoofed-hardware-ban-timers.html)|`2026-12-23 16:07:00`|`ROB RUN`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-23 16:03:00`|`Escape from Tarkov`|
+|[Account Suspensions](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789318-account-suspensions.html)|`2026-12-23 15:57:00`|`ROB RUN`|
 |[Arena Breakout FULL SDK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789314-arena-breakout-sdk.html)|`2026-12-23 15:19:00`|`Other FPS Games`|
 |[Pixel Strike 3D Internal cheat 2027](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789307-pixel-strike-3d-internal-cheat-2027-a.html)|`2026-12-23 15:19:00`|`Other FPS Games`|
 |[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-23 15:19:00`|`Sea of Thieves`|
