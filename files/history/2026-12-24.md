@@ -35,6 +35,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Cargo Hunters Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786097-cargo-hunters-internal.html)|`2026-12-24 06:36:00`|`Other FPS Games`|
+|[Yuri&#45;Aniimo &#124; Aniimo Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777733-yuri-aniimo-aniimo-cheats.html)|`2026-12-24 06:31:00`|`Other MMORPG and Strategy`|
+|[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-24 06:28:00`|`Apex Legends`|
+|[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2026-12-24 06:27:00`|`Other MMORPG and Strategy`|
+|[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2026-12-24 06:20:00`|`ROB RUN`|
+|[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2026-12-24 06:15:00`|`Combat Master`|
+|[Neon Gator – Internal Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788706-neon-gator-internal-mod-menu.html)|`2026-12-24 06:14:00`|`Grand Theft Auto VI`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-24 05:37:00`|`Other FPS Games`|
 |[how can I pull my live player model from the game for a perfect ESP preview in my men](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789293-pull-live-player-model-game-perfect-esp-preview.html)|`2026-12-24 05:34:00`|`DayZ SA`|
 |[Pure External Chams – No Hooks / No Shaders &#91;R2P&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788700-pure-external-chams-hooks-shaders-r2p.html)|`2026-12-24 05:32:00`|`Escape from Tarkov`|
