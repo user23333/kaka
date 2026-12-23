@@ -41,6 +41,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-23 12:30:00`|`Team Fortress 2`|
+|[Dead By Daylight DMA New](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/767833-dead-daylight-dma.html)|`2026-12-23 12:12:00`|`Other FPS Games`|
+|[Veox Roblox DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/789300-veox-roblox-dma.html)|`2026-12-23 12:12:00`|`Roblox`|
+|[capturing full protocol &#43; heartbeat of robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788716-capturing-protocol-heartbeat-robrun.html)|`2026-12-23 12:09:00`|`ROB RUN`|
 |[RP2350A is detected ? & Does the apex anti cheat detect external Hardware](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/787980-rp2350a-detected-apex-anti-cheat-detect-external-hardware.html)|`2026-12-23 11:32:00`|`Apex Legends`|
 |[Smite 2 internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/761921-smite-2-internal.html)|`2026-12-23 11:27:00`|`Other FPS Games`|
 |[Apex Legends &#45; CameraOrigin offset &#43; W2S convention help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/789295-apex-legends-cameraorigin-offset-w2s-convention-help.html)|`2026-12-23 11:16:00`|`Apex Legends`|
