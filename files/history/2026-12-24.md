@@ -35,6 +35,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Barotrauma Internal &#45; Aimbot, ESP, Godmode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788617-barotrauma-internal-aimbot-esp-godmode.html)|`2026-12-24 07:34:00`|`Other Games`|
+|[GTA VI &#45; EvNr Quick Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/786293-gta-vi-evnr-quick-loader.html)|`2026-12-24 07:32:00`|`Grand Theft Auto VI`|
+|[Anti &#45; Standard Procedures 1&#46;0&#46;4 &#91;PCK mod&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788070-anti-standard-procedures-1-0-4-pck-mod.html)|`2026-12-24 07:32:00`|`Other Games`|
+|[Robrun Anticheat Aimbot detection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789332-robrun-anticheat-aimbot-detection.html)|`2026-12-24 07:30:00`|`ROB RUN`|
+|[Camp Forest Green Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773611-camp-forest-green-internal.html)|`2026-12-24 07:28:00`|`Other Games`|
+|[Camp Forest Green 3&#46;5&#46;3 — Updated Internal &#124; Player ESP, Item ESP & Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/783832-camp-forest-green-3-5-3-updated-internal-player-esp-item-esp-aimbot.html)|`2026-12-24 07:27:00`|`Other Games`|
+|[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-24 07:26:00`|`Rainbow Six Siege`|
 |[WuWa macOS reflection dumper &#40;UE 4&#46;26&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789442-wuwa-macos-reflection-dumper-ue-4-26-a.html)|`2026-12-24 06:56:00`|`Other MMORPG and Strategy`|
 |[Rodblox Rivals &#45; ESP &#43; Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787460-rodblox-rivals-esp-aimbot.html)|`2026-12-24 06:55:00`|`Roblox`|
 |[Xeni : V3 Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/star-wars-battlefront-2-a/788247-xeni-v3-release.html)|`2026-12-24 06:39:00`|`Star Wars Battlefront 2`|
