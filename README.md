@@ -30,9 +30,20 @@
 |12|[IronWatchIO signed driver &#43; comm](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60752)|`2026-12-24 02:38:13`|
 |1|[cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60757)|`2026-12-24 04:38:26`|
 |2|[full sdk pubg](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60756)|`2026-12-24 04:38:26`|
+|6|[Project Dex](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60759)|`2026-12-24 05:38:01`|
+|1|[sp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60758)|`2026-12-24 05:38:01`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-24 05:37:00`|`Other FPS Games`|
+|[how can I pull my live player model from the game for a perfect ESP preview in my men](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789293-pull-live-player-model-game-perfect-esp-preview.html)|`2026-12-24 05:34:00`|`DayZ SA`|
+|[Pure External Chams – No Hooks / No Shaders &#91;R2P&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788700-pure-external-chams-hooks-shaders-r2p.html)|`2026-12-24 05:32:00`|`Escape from Tarkov`|
+|[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-24 05:28:00`|`Sea of Thieves`|
+|[Aim bot & Ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789342-aim-bot-ban.html)|`2026-12-24 05:25:00`|`ROB RUN`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-24 05:25:00`|`Escape from Tarkov`|
+|[Stalzone](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/765194-stalzone.html)|`2026-12-24 05:24:00`|`Other FPS Games`|
+|[B&#33;LLZ MW2 ESP &#40;Steam&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-6-modern-warfare-2-a/787997-llz-mw2-esp-steam.html)|`2026-12-24 05:23:00`|`Call of Duty 6: Modern Warfare 2`|
+|[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-24 05:21:00`|`Other FPS Games`|
 |[NENYOO &#45; GTA VI Mod Menu &#40;ASI&#41; &#124; Spooner, Model Changer, Addon Peds & Fun Guns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787560-nenyoo-gta-vi-mod-menu-asi-spooner-model-changer-addon-peds-fun-guns.html)|`2026-12-24 04:36:00`|`Grand Theft Auto VI`|
 |[RuneScape: Dragonwilds Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/runescape/781369-runescape-dragonwilds-internal.html)|`2026-12-24 04:34:00`|`RuneScape`|
 |[AMD SVM Type&#45;1 Hypervisor for Arbitrary R/W](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/788714-amd-svm-type-1-hypervisor-arbitrary.html)|`2026-12-24 04:34:00`|`General Programming and Reversing`|
