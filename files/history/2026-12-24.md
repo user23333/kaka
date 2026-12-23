@@ -24,9 +24,19 @@
 |2|[sptfix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60743)|`2026-12-24 00:38:26`|
 |11|[Arena Breakout SDK FULL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60741)|`2026-12-24 00:38:26`|
 |17|[PS3D Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60740)|`2026-12-24 00:38:26`|
+|3|[Dead&#95;By&#95;Daylight&#95;EOS&#95;5&#46;7&#46;4&#95;SDK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60755)|`2026-12-24 02:38:13`|
+|1|[SOT SDK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60753)|`2026-12-24 02:38:13`|
+|12|[IronWatchIO signed driver &#43; comm](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60752)|`2026-12-24 02:38:13`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-24 02:33:00`|`Deadlock`|
+|[ArkhanImpact &#45; Genshin Cheetos](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/genshin-impact/783186-arkhanimpact-genshin-cheetos.html)|`2026-12-24 02:33:00`|`Genshin Impact`|
+|[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-24 02:32:00`|`Counter-Strike 2 Releases`|
+|[Project Zomboid Internal &#124; PienZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/767513-project-zomboid-internal-pienz.html)|`2026-12-24 02:30:00`|`Other MMORPG and Strategy`|
+|[ROB RUN External &#45; ESP / Aimbot / Silent Aim / Instant Loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788547-rob-run-external-esp-aimbot-silent-aim-instant-loot.html)|`2026-12-24 02:26:00`|`ROB RUN`|
+|[Hello men](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/788900-hello.html)|`2026-12-24 02:18:00`|`Introductions`|
+|[My introduction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/789289-introduction.html)|`2026-12-24 02:18:00`|`Introductions`|
 |[Bullet Force Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789008-bullet-force-internal.html)|`2026-12-24 01:16:00`|`Other Games`|
 |[Yo guys, someone know how to sign a driver?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788733-yo-guys-sign-driver.html)|`2026-12-24 01:15:00`|`Anti-Cheat Research`|
 |[EAC emulator ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789275-eac-emulator-robrun.html)|`2026-12-24 01:12:00`|`ROB RUN`|
