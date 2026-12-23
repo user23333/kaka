@@ -49,9 +49,16 @@
 |1|[Offsets Updater for External v0&#46;7 sources](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60734)|`2026-12-23 15:38:20`|
 |10|[Offsets Updater for External v0&#46;7](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60733)|`2026-12-23 15:38:20`|
 |1|[PGATOUR2K25&#95;20261222&#95;154037](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60732)|`2026-12-23 15:38:20`|
+|1|[Snake Run BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60746)|`2026-12-23 23:38:06`|
+|4|[rwnd dma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60745)|`2026-12-23 23:38:06`|
+|1|[sptfix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60743)|`2026-12-23 23:38:06`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[TRACES ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/786755-traces-robrun.html)|`2026-12-23 23:35:00`|`ROB RUN`|
+|[RWND R6 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788268-rwnd-r6-dma.html)|`2026-12-23 23:28:00`|`Rainbow Six Siege`|
+|[What are the ways to cheat on faceit?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/783370-cheat-faceit.html)|`2026-12-23 23:26:00`|`Counter-Strike 2`|
+|[Xeni : V3 Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/star-wars-battlefront-2-a/788247-xeni-v3-release.html)|`2026-12-23 23:18:00`|`Star Wars Battlefront 2`|
 |[Battlefield 6 Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-6-a/721036-battlefield-6-offsets.html)|`2026-12-23 22:35:00`|`Battlefield 6`|
 |[Rob run emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789361-rob-run-emulator-help.html)|`2026-12-23 22:29:00`|`ROB RUN`|
 |[DayZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/104269-dayz-reversal-structs-offsets.html)|`2026-12-23 22:24:00`|`DayZ SA`|
