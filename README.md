@@ -38,9 +38,22 @@
 |1|[5&#46;6&#46;0&#45;0&#43;UE5&#45;TheIsle](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60731)|`2026-12-23 07:38:34`|
 |2|[CargoHunters&#95;Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60730)|`2026-12-23 07:38:34`|
 |1|[Standard Procedure Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60729)|`2026-12-23 07:38:34`|
+|1|[Arena Breakout SDK FULL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60741)|`2026-12-23 15:38:20`|
+|3|[PS3D Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60740)|`2026-12-23 15:38:20`|
+|2|[Sea Of Thieves ESP v1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60739)|`2026-12-23 15:38:20`|
+|1|[Veox Roblox](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60738)|`2026-12-23 15:38:20`|
+|1|[r3xlauncher fix aim bot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60737)|`2026-12-23 15:38:20`|
+|1|[Arcane Core](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60736)|`2026-12-23 15:38:20`|
+|2|[bulletforceinternal&#46;dll](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60735)|`2026-12-23 15:38:20`|
+|1|[Offsets Updater for External v0&#46;7 sources](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60734)|`2026-12-23 15:38:20`|
+|10|[Offsets Updater for External v0&#46;7](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60733)|`2026-12-23 15:38:20`|
+|1|[PGATOUR2K25&#95;20261222&#95;154037](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60732)|`2026-12-23 15:38:20`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Arena Breakout FULL SDK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789314-arena-breakout-sdk.html)|`2026-12-23 15:19:00`|`Other FPS Games`|
+|[Pixel Strike 3D Internal cheat 2027](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789307-pixel-strike-3d-internal-cheat-2027-a.html)|`2026-12-23 15:19:00`|`Other FPS Games`|
+|[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-23 15:19:00`|`Sea of Thieves`|
 |[Essentials Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787472-essentials-internal.html)|`2026-12-23 14:28:00`|`Counter-Strike 2`|
 |[Cs2 external subtick strafe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789279-cs2-external-subtick-strafe.html)|`2026-12-23 14:20:00`|`Counter-Strike 2`|
 |[high accuracy leads to low prio sanctions?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/788476-accuracy-leads-low-prio-sanctions.html)|`2026-12-23 14:20:00`|`Deadlock`|
