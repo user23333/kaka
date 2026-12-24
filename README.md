@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-25 02:36:00`|`ROB RUN`|
+|[ROB RUN CLEANER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787800-rob-run-cleaner.html)|`2026-12-25 02:34:00`|`ROB RUN`|
+|[RESCENE OSU LAZER&#33; &#40;MANIA AND CIRCLE&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777261-rescene-osu-lazer-mania-circle.html)|`2026-12-25 02:33:00`|`Other Games`|
+|[EAC &#43; RobRun &#45;&#62; 12/23 Breakdown &#60;&#45; LATEST&#33;&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789515-eac-robrun-12-23-breakdown.html)|`2026-12-25 02:32:00`|`ROB RUN`|
+|[Wardogs AI cheat promt help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/780447-wardogs-ai-cheat-promt-help.html)|`2026-12-25 02:32:00`|`Wardogs`|
+|[NENYOO &#45; GTA VI Mod Menu &#40;ASI&#41; &#124; Spooner, Model Changer, Addon Peds & Fun Guns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787560-nenyoo-gta-vi-mod-menu-asi-spooner-model-changer-addon-peds-fun-guns.html)|`2026-12-25 02:31:00`|`Grand Theft Auto VI`|
+|[&#91;ROB RUN&#93; Updated Dump?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789623-rob-run-updated-dump.html)|`2026-12-25 02:31:00`|`ROB RUN`|
 |[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-25 01:37:00`|`Rust`|
 |[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2026-12-25 01:37:00`|`THE FINALS`|
 |[Kahna TF Windows the finals external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/788670-kahna-tf-windows-finals-external.html)|`2026-12-25 01:34:00`|`THE FINALS`|
