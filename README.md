@@ -12,6 +12,7 @@
 |49|[eac emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788492-eac-emulator-help.html)|`2026-12-24 00:38:26`|`rob-run`|
 |15|[Spoofed Hardware Ban Timers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788061-spoofed-hardware-ban-timers.html)|`2026-12-24 00:38:26`|`rob-run`|
 |34|[Standard Procedure Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788066-standard-procedure-internal.html)|`2026-12-24 04:38:26`|`other-games`|
+|27|[EAC emulator ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789275-eac-emulator-robrun.html)|`2026-12-24 09:38:03`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -33,9 +34,18 @@
 |6|[Project Dex](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60759)|`2026-12-24 05:38:01`|
 |1|[sp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60758)|`2026-12-24 05:38:01`|
 |2|[Kanha Exernal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60760)|`2026-12-24 08:38:03`|
+|4|[IRP Driver by Fatdad61](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60767)|`2026-12-24 09:38:03`|
+|1|[Slate](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60766)|`2026-12-24 09:38:03`|
+|1|[cheatv2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60765)|`2026-12-24 09:38:03`|
+|2|[RV There Yet &#45; Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60764)|`2026-12-24 09:38:03`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Back 4 Blood Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/464219-4-blood-reversal-structs-offsets.html)|`2026-12-24 09:16:00`|`Other FPS Games`|
+|[BloodStrike Internal Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/730066-bloodstrike-internal-steam.html)|`2026-12-24 09:12:00`|`Other FPS Games`|
+|[Aimbot method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787307-aimbot-method.html)|`2026-12-24 09:07:00`|`Call of Duty: Black Ops 7`|
+|[Counter&#45;Strike 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/576077-counter-strike-2-reversal-structs-offsets.html)|`2026-12-24 09:05:00`|`Counter-Strike 2`|
+|[GTA VI Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/782733-gta-vi-reversal-structs-offsets.html)|`2026-12-24 09:00:00`|`Grand Theft Auto VI`|
 |[TBH: Task Bar Hero CT &#91;September v1&#46;2&#46;8&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773996-tbh-task-bar-hero-ct-september-v1-2-8-a.html)|`2026-12-24 08:35:00`|`Other Games`|
 |[Windows 11 26h2 full cheat driver with IRP comms](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/789502-windows-11-26h2-cheat-driver-irp-comms.html)|`2026-12-24 08:34:00`|`Call of Duty: Black Ops 7`|
 |[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-24 08:34:00`|`Overwatch`|
