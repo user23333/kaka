@@ -44,9 +44,19 @@
 |1|[Xeniware v3&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60769)|`2026-12-24 15:38:27`|
 |1|[pixel strike 3d cheat v2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60768)|`2026-12-24 15:38:27`|
 |34|[HVRUndetected](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60763)|`2026-12-24 15:38:27`|
+|1|[OpenVHook v1&#46;0&#46;2&#46;0 SDK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60777)|`2026-12-24 16:38:26`|
+|1|[OpenVHook v1&#46;0&#46;2&#46;0 Runtime](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60776)|`2026-12-24 16:38:26`|
+|2|[VampireToolkit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60775)|`2026-12-24 16:38:26`|
+|2|[PGATour2K25&#95;Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60774)|`2026-12-24 16:38:26`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-24 16:33:00`|`Other FPS Games`|
+|[Nuclear Option Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/763061-nuclear-option-mod-menu.html)|`2026-12-24 16:30:00`|`Other Games`|
+|[Rob RUN TPM VETERAN SERVER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789440-rob-run-tpm-veteran-server.html)|`2026-12-24 16:27:00`|`ROB RUN`|
+|[Andromeda for Paladins &#91;Internal&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/paladins/774035-andromeda-paladins-internal.html)|`2026-12-24 16:23:00`|`Paladins`|
+|[fully rebuilt Source2 weapon&#95;c4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789547-rebuilt-source2-weapon_c4.html)|`2026-12-24 16:15:00`|`Counter-Strike 2`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-24 16:12:00`|`Palworld`|
 |[Rob run spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789511-rob-run-spoofing.html)|`2026-12-24 15:32:00`|`ROB RUN`|
 |[Pivot v1&#46;0 &#45; Combat Master internal Source &#43; Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/789526-pivot-v1-0-combat-master-internal-source-release.html)|`2026-12-24 15:30:00`|`Combat Master`|
 |[EgguWare V2 &#91;Linux Bypass&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/727450-egguware-v2-linux-bypass.html)|`2026-12-24 15:26:00`|`Other FPS Games`|
