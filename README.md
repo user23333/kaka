@@ -49,9 +49,17 @@
 |2|[VampireToolkit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60775)|`2026-12-24 16:38:26`|
 |2|[PGATour2K25&#95;Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60774)|`2026-12-24 16:38:26`|
 |1|[Menyoo GTAVI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60778)|`2026-12-24 19:28:48`|
+|1|[Experimental](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60785)|`2026-12-24 21:38:42`|
+|1|[Deadlock Dumper v0&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60784)|`2026-12-24 21:38:42`|
+|1|[Deadlock Dumper Source v0&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60783)|`2026-12-24 21:38:42`|
+|2|[Bugtopia Launcher v3&#46;6&#46;4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60782)|`2026-12-24 21:38:42`|
+|2|[FO76 Menu &#40;LikeSpam&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60781)|`2026-12-24 21:38:42`|
+|3|[MarvelRivals&#45;SDK&#45;4265000&#45;S11&#46;5&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60780)|`2026-12-24 21:38:42`|
+|1|[Bullet Force Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60779)|`2026-12-24 21:38:42`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Using Notepad as Host Process / EAC Questions](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788497-using-notepad-host-process-eac-questions.html)|`2026-12-24 21:35:00`|`Rust`|
 |[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-24 20:36:00`|`ROB RUN`|
 |[PGA 2K25 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/766592-pga-2k25-internal.html)|`2026-12-24 20:32:00`|`Other Games`|
 |[Executor/dumper for sixm/fastermp for gta 6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788713-executor-dumper-sixm-fastermp-gta-6-a.html)|`2026-12-24 20:17:00`|`Grand Theft Auto VI`|
