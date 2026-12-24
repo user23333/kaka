@@ -41,6 +41,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Undetected injector EAC &#40;22&#46;12&#46;2024&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/678400-undetected-injector-eac-22-12-2024-a.html)|`2026-12-24 13:36:00`|`Anti-Cheat Research`|
+|[Dead By Daylight External Tool &#40;Linux&#43;Flatpak&#41;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/750598-dead-daylight-external-tool-linux-flatpak.html)|`2026-12-24 13:35:00`|`Other FPS Games`|
+|[SummitSense &#45; Battlefield 2 v1&#46;50 &#124; TV Missile, Aircraft & Ragebot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-2-a/777975-summitsense-battlefield-2-v1-50-tv-missile-aircraft-ragebot.html)|`2026-12-24 13:31:00`|`Battlefield 2`|
+|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-24 13:30:00`|`ROB RUN`|
+|[complex weather system](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/787788-complex-weather-system.html)|`2026-12-24 13:29:00`|`Team Fortress 2`|
+|[Rematch SkinHack logic](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788444-rematch-skinhack-logic.html)|`2026-12-24 13:24:00`|`Other Games`|
+|[SNOWBALLZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787192-snowballz-reversal-structs-offsets.html)|`2026-12-24 13:23:00`|`Other Games`|
+|[Packed Stats &#40;Int & Bool&#41; Collection Thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/578963-packed-stats-int-bool-collection-thread.html)|`2026-12-24 13:21:00`|`Grand Theft Auto V`|
 |[vulnerable driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788347-vulnerable-driver.html)|`2026-12-24 12:27:00`|`Anti-Cheat Research`|
 |[AimBot Not Work in Lastet Update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789520-aimbot-lastet-update.html)|`2026-12-24 12:16:00`|`ROB RUN`|
 |[1 day ban always](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789298-1-day-ban.html)|`2026-12-24 12:16:00`|`ROB RUN`|
