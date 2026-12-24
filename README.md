@@ -38,9 +38,22 @@
 |1|[Slate](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60766)|`2026-12-24 09:38:03`|
 |1|[cheatv2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60765)|`2026-12-24 09:38:03`|
 |2|[RV There Yet &#45; Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60764)|`2026-12-24 09:38:03`|
+|1|[Pivot &#45; Combat Master v0&#46;30&#46;2 internal cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60772)|`2026-12-24 15:38:27`|
+|1|[EgguWareV20](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60771)|`2026-12-24 15:38:27`|
+|2|[AstroneerInternal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60770)|`2026-12-24 15:38:27`|
+|1|[Xeniware v3&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60769)|`2026-12-24 15:38:27`|
+|1|[pixel strike 3d cheat v2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60768)|`2026-12-24 15:38:27`|
+|34|[HVRUndetected](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60763)|`2026-12-24 15:38:27`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob run spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789511-rob-run-spoofing.html)|`2026-12-24 15:32:00`|`ROB RUN`|
+|[Pivot v1&#46;0 &#45; Combat Master internal Source &#43; Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/789526-pivot-v1-0-combat-master-internal-source-release.html)|`2026-12-24 15:30:00`|`Combat Master`|
+|[EgguWare V2 &#91;Linux Bypass&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/727450-egguware-v2-linux-bypass.html)|`2026-12-24 15:26:00`|`Other FPS Games`|
+|[Yuri&#45;TaskBarHero &#124; Task Bar Hero Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788227-yuri-taskbarhero-task-bar-hero-cheats.html)|`2026-12-24 15:22:00`|`Other MMORPG and Strategy`|
+|[ASTRONEER Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781344-astroneer-cheat.html)|`2026-12-24 15:19:00`|`Other FPS Games`|
+|[Pixel Strike 3D Internal cheat 2027](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789307-pixel-strike-3d-internal-cheat-2027-a.html)|`2026-12-24 15:18:00`|`Other FPS Games`|
+|[OpenVHook v1&#46;0&#46;7&#46;7](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784586-openvhook-v1-0-7-7-a.html)|`2026-12-24 15:06:00`|`Grand Theft Auto VI`|
 |[Rapid Fire able to Crash Servers L4D2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789383-rapid-fire-able-crash-servers-l4d2.html)|`2026-12-24 14:36:00`|`Other FPS Games`|
 |[Looking for a Simple and Working Anti&#45;Recoil Solution After the Latest Patch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786471-looking-simple-anti-recoil-solution-patch.html)|`2026-12-24 14:34:00`|`Rainbow Six Siege`|
 |[How can i replace sound of a weapon or footstep?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789357-replace-sound-weapon-footstep.html)|`2026-12-24 14:32:00`|`Counter-Strike 2`|
