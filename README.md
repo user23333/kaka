@@ -41,6 +41,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Vulnerable Signed driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788213-vulnerable-signed-driver.html)|`2026-12-24 11:03:00`|`Apex Legends`|
+|[Warthunder SLOP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784024-warthunder-slop.html)|`2026-12-24 10:54:00`|`Other MMORPG and Strategy`|
+|[Rob Run Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781267-rob-run-internal.html)|`2026-12-24 10:53:00`|`ROB RUN`|
+|[cheat / offsets mw3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare-iii/785372-cheat-offsets-mw3.html)|`2026-12-24 10:52:00`|`Call of Duty: Modern Warfare III`|
 |["German" Zombies Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789408-german-zombies-cheat.html)|`2026-12-24 10:34:00`|`Other FPS Games`|
 |[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-24 10:31:00`|`Grand Theft Auto VI`|
 |[Akebi Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788274-akebi-silver-palace.html)|`2026-12-24 10:27:00`|`Other MMORPG and Strategy`|
