@@ -41,6 +41,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|["German" Zombies Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789408-german-zombies-cheat.html)|`2026-12-24 10:34:00`|`Other FPS Games`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-24 10:31:00`|`Grand Theft Auto VI`|
+|[Akebi Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788274-akebi-silver-palace.html)|`2026-12-24 10:27:00`|`Other MMORPG and Strategy`|
+|[EAC &#43; RobRun &#45;&#62; 12/23 Breakdown &#60;&#45; LATEST&#33;&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789515-eac-robrun-12-23-breakdown.html)|`2026-12-24 10:22:00`|`ROB RUN`|
+|[th3fla asstistance&#45; steal admin setinfo &#95;pw](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/782236-th3fla-asstistance-steal-admin-setinfo-_pw.html)|`2026-12-24 10:15:00`|`CounterStrike 1.5, 1.6 and Mods`|
 |[Back 4 Blood Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/464219-4-blood-reversal-structs-offsets.html)|`2026-12-24 09:16:00`|`Other FPS Games`|
 |[BloodStrike Internal Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/730066-bloodstrike-internal-steam.html)|`2026-12-24 09:12:00`|`Other FPS Games`|
 |[Aimbot method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/787307-aimbot-method.html)|`2026-12-24 09:07:00`|`Call of Duty: Black Ops 7`|
