@@ -52,6 +52,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-24 20:36:00`|`ROB RUN`|
+|[PGA 2K25 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/766592-pga-2k25-internal.html)|`2026-12-24 20:32:00`|`Other Games`|
+|[Executor/dumper for sixm/fastermp for gta 6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788713-executor-dumper-sixm-fastermp-gta-6-a.html)|`2026-12-24 20:17:00`|`Grand Theft Auto VI`|
+|[Marvel Rivals Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/788513-marvel-rivals-dumper.html)|`2026-12-24 20:02:00`|`Marvel Rivals`|
 |[Are there any resources?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/786441-resources.html)|`2026-12-24 19:21:00`|`Garry's Mod`|
 |[RWND R6 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788268-rwnd-r6-dma.html)|`2026-12-24 19:18:00`|`Rainbow Six Siege`|
 |[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-24 19:13:00`|`ROB RUN`|
