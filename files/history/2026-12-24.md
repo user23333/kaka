@@ -59,6 +59,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Frontier Companion — Red Dead Online Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/784487-frontier-companion-red-dead-online-internal-menu.html)|`2026-12-24 22:22:00`|`Red Dead Redemption 2`|
+|[encrypted il2cpp decrypter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789594-encrypted-il2cpp-decrypter.html)|`2026-12-24 22:18:00`|`ROB RUN`|
+|[Fivem Spoofer Clues&#46;&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/789391-fivem-spoofer-clues.html)|`2026-12-24 22:18:00`|`Alternative Online Mods`|
 |[Using Notepad as Host Process / EAC Questions](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788497-using-notepad-host-process-eac-questions.html)|`2026-12-24 21:35:00`|`Rust`|
 |[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-24 20:36:00`|`ROB RUN`|
 |[PGA 2K25 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/766592-pga-2k25-internal.html)|`2026-12-24 20:32:00`|`Other Games`|
