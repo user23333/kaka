@@ -56,9 +56,15 @@
 |2|[FO76 Menu &#40;LikeSpam&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60781)|`2026-12-24 21:38:42`|
 |3|[MarvelRivals&#45;SDK&#45;4265000&#45;S11&#46;5&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60780)|`2026-12-24 21:38:42`|
 |1|[Bullet Force Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60779)|`2026-12-24 21:38:42`|
+|8|[akebi&#45;silver&#45;v1&#46;0&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60786)|`2026-12-24 23:38:04`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-24 23:31:00`|`ROB RUN`|
+|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-24 23:29:00`|`ROB RUN`|
+|[Eac Emulator ai prompt](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789581-eac-emulator-ai-prompt.html)|`2026-12-24 23:27:00`|`ROB RUN`|
+|[Is IOCTL Safe?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/786846-ioctl-safe.html)|`2026-12-24 23:27:00`|`Call of Duty: Black Ops 7`|
+|[Silver Palace Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789607-silver-palace-cheat.html)|`2026-12-24 23:22:00`|`Other MMORPG and Strategy`|
 |[Frontier Companion — Red Dead Online Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/784487-frontier-companion-red-dead-online-internal-menu.html)|`2026-12-24 22:22:00`|`Red Dead Redemption 2`|
 |[encrypted il2cpp decrypter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789594-encrypted-il2cpp-decrypter.html)|`2026-12-24 22:18:00`|`ROB RUN`|
 |[Fivem Spoofer Clues&#46;&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/789391-fivem-spoofer-clues.html)|`2026-12-24 22:18:00`|`Alternative Online Mods`|
