@@ -27,6 +27,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-25 05:36:00`|`ROB RUN`|
+|[ASTRONEER Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781344-astroneer-cheat.html)|`2026-12-25 05:24:00`|`Other FPS Games`|
+|[Warthunder SLOP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/784024-warthunder-slop.html)|`2026-12-25 05:16:00`|`Other MMORPG and Strategy`|
+|[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-25 04:53:00`|`Anti-Cheat Research`|
 |[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-25 04:34:00`|`ROB RUN`|
 |[ROB RUN External &#45; ESP / Aimbot / Silent Aim / Instant Loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788547-rob-run-external-esp-aimbot-silent-aim-instant-loot.html)|`2026-12-25 04:31:00`|`ROB RUN`|
 |[The Finals &#45; Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/516372-finals-reversal-structs-offsets.html)|`2026-12-25 04:24:00`|`THE FINALS`|
