@@ -32,9 +32,16 @@
 |2|[full sdk pubg](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60756)|`2026-12-24 04:38:26`|
 |6|[Project Dex](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60759)|`2026-12-24 05:38:01`|
 |1|[sp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60758)|`2026-12-24 05:38:01`|
+|2|[Kanha Exernal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60760)|`2026-12-24 08:38:03`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[TBH: Task Bar Hero CT &#91;September v1&#46;2&#46;8&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/773996-tbh-task-bar-hero-ct-september-v1-2-8-a.html)|`2026-12-24 08:35:00`|`Other Games`|
+|[Windows 11 26h2 full cheat driver with IRP comms](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/789502-windows-11-26h2-cheat-driver-irp-comms.html)|`2026-12-24 08:34:00`|`Call of Duty: Black Ops 7`|
+|[jlov internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/768709-jlov-internal.html)|`2026-12-24 08:34:00`|`Overwatch`|
+|[Windows 11 26h2 full cheat driver with IRP comms](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789498-windows-11-26h2-cheat-driver-irp-comms.html)|`2026-12-24 08:28:00`|`Anti-Cheat Research`|
+|[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-24 08:19:00`|`ROB RUN`|
+|[EAC 24 Hours Security Violation Ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788097-eac-24-hours-security-violation-ban.html)|`2026-12-24 08:17:00`|`ROB RUN`|
 |[Barotrauma Internal &#45; Aimbot, ESP, Godmode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788617-barotrauma-internal-aimbot-esp-godmode.html)|`2026-12-24 07:34:00`|`Other Games`|
 |[GTA VI &#45; EvNr Quick Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/786293-gta-vi-evnr-quick-loader.html)|`2026-12-24 07:32:00`|`Grand Theft Auto VI`|
 |[Anti &#45; Standard Procedures 1&#46;0&#46;4 &#91;PCK mod&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788070-anti-standard-procedures-1-0-4-pck-mod.html)|`2026-12-24 07:32:00`|`Other Games`|
