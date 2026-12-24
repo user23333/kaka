@@ -41,6 +41,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rapid Fire able to Crash Servers L4D2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789383-rapid-fire-able-crash-servers-l4d2.html)|`2026-12-24 14:36:00`|`Other FPS Games`|
+|[Looking for a Simple and Working Anti&#45;Recoil Solution After the Latest Patch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/786471-looking-simple-anti-recoil-solution-patch.html)|`2026-12-24 14:34:00`|`Rainbow Six Siege`|
+|[How can i replace sound of a weapon or footstep?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789357-replace-sound-weapon-footstep.html)|`2026-12-24 14:32:00`|`Counter-Strike 2`|
+|[R6S LUA NO RECOIL WITH DETECT OPERATOR, ALL OPERATORS](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/759683-r6s-lua-recoil-detect-operator-operators.html)|`2026-12-24 14:31:00`|`Rainbow Six Siege`|
+|[Planetside 2 Aimbot and ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/planetside-2-a/788531-planetside-2-aimbot-esp.html)|`2026-12-24 14:27:00`|`PlanetSide 2`|
+|[Left4Dead offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789376-left4dead-offsets.html)|`2026-12-24 14:22:00`|`Other Games`|
+|[V Rising Toolkit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789539-rising-toolkit.html)|`2026-12-24 14:16:00`|`Other MMORPG and Strategy`|
+|[Kahna TF Windows the finals external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/788670-kahna-tf-windows-finals-external.html)|`2026-12-24 14:15:00`|`THE FINALS`|
+|[Deadlock Dumper &#45; Offsets, Schemas, Interfaces, Sigs, VPK &#124; Offline/Zero&#45;Inject](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/785329-deadlock-dumper-offsets-schemas-interfaces-sigs-vpk-offline-zero-inject.html)|`2026-12-24 14:11:00`|`Deadlock`|
 |[Undetected injector EAC &#40;22&#46;12&#46;2024&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/678400-undetected-injector-eac-22-12-2024-a.html)|`2026-12-24 13:36:00`|`Anti-Cheat Research`|
 |[Dead By Daylight External Tool &#40;Linux&#43;Flatpak&#41;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/750598-dead-daylight-external-tool-linux-flatpak.html)|`2026-12-24 13:35:00`|`Other FPS Games`|
 |[SummitSense &#45; Battlefield 2 v1&#46;50 &#124; TV Missile, Aircraft & Ragebot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-2-a/777975-summitsense-battlefield-2-v1-50-tv-missile-aircraft-ragebot.html)|`2026-12-24 13:31:00`|`Battlefield 2`|
