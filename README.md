@@ -27,6 +27,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2026-12-25 02:42:00`|`ROB RUN`|
+|[Rapid Fire able to Crash Servers L4D2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789383-rapid-fire-able-crash-servers-l4d2.html)|`2026-12-25 02:41:00`|`Other FPS Games`|
+|[Fivem Spoofer Clues&#46;&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/789391-fivem-spoofer-clues.html)|`2026-12-25 02:41:00`|`Alternative Online Mods`|
 |[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-25 02:36:00`|`ROB RUN`|
 |[ROB RUN CLEANER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787800-rob-run-cleaner.html)|`2026-12-25 02:34:00`|`ROB RUN`|
 |[RESCENE OSU LAZER&#33; &#40;MANIA AND CIRCLE&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/777261-rescene-osu-lazer-mania-circle.html)|`2026-12-25 02:33:00`|`Other Games`|
