@@ -12,6 +12,7 @@
 |25|[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-26 00:38:12`|`rob-run`|
 |22|[Any update regarding HWID bans?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788522-update-regarding-hwid-bans.html)|`2026-12-26 00:38:12`|`rob-run`|
 |17|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-26 02:38:20`|`rob-run`|
+|17|[PoE 2 &#45; External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788457-poe-2-external-cheat.html)|`2026-12-26 06:38:25`|`other-mmorpg-and-strategy`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -38,6 +39,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Temp Spoofer WIP &#40;Rob Run&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789739-temp-spoofer-wip-rob-run.html)|`2026-12-26 06:24:00`|`ROB RUN`|
+|[Delta Force:Hawk Ops Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/653290-delta-force-hawk-ops-reversal-structs-offsets.html)|`2026-12-26 06:23:00`|`Other FPS Games`|
+|[Insecure Boot: Bypassing every anti&#45;cheat's Secure Boot check](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/769610-insecure-boot-bypassing-anti-cheats-secure-boot-check.html)|`2026-12-26 06:20:00`|`Anti-Cheat Research`|
+|[External chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/788810-external-chams.html)|`2026-12-26 06:14:00`|`Overwatch`|
+|[updated offsets for internal and external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789852-updated-offsets-internal-external.html)|`2026-12-26 06:12:00`|`ROB RUN`|
+|[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-26 06:09:00`|`ROB RUN`|
 |[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2026-12-26 05:31:00`|`Other MMORPG and Strategy`|
 |[new engine](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/789848-engine.html)|`2026-12-26 05:24:00`|`Rust`|
 |[How do you guys deal with paged&#45;out memory when using CR3 reads?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789675-guys-deal-paged-memory-using-cr3-reads.html)|`2026-12-26 05:21:00`|`Anti-Cheat Research`|
