@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rust ESP base &#40;new engine&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/789710-rust-esp-base-engine.html)|`2026-12-25 16:31:00`|`Rust`|
+|["German" Zombies Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789408-german-zombies-cheat.html)|`2026-12-25 16:19:00`|`Other FPS Games`|
+|[wow forever](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/789707-wow-forever.html)|`2026-12-25 16:16:00`|`World of Warcraft`|
+|[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2026-12-25 16:11:00`|`ARC Raiders`|
+|[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-25 16:06:00`|`Other FPS Games`|
 |[The Outlast Trials DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784889-outlast-trials-dma.html)|`2026-12-25 15:30:00`|`Other FPS Games`|
 |[BanG Dream&#33; Our Notes GL offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/774373-bang-dream-notes-gl-offsets.html)|`2026-12-25 15:26:00`|`Other Games`|
 |[Pixel Strike 3D Internal cheat 2027](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789307-pixel-strike-3d-internal-cheat-2027-a.html)|`2026-12-25 15:13:00`|`Other FPS Games`|
