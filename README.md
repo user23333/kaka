@@ -40,6 +40,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob run Offsets 24&#46;12&#46;2026](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789625-rob-run-offsets-24-12-2026-a.html)|`2026-12-25 23:33:00`|`ROB RUN`|
+|[RR extrnl help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789706-rr-extrnl-help.html)|`2026-12-25 23:17:00`|`ROB RUN`|
 |[COD: MWR &#124; FREE GSC Injector &#43; Menu &#40;Steam Version&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare/786937-cod-mwr-free-gsc-injector-menu-steam-version.html)|`2026-12-25 22:09:00`|`Call of Duty: Modern Warfare`|
 |[fully rebuilt Source2 prediction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789751-rebuilt-source2-prediction.html)|`2026-12-25 21:43:00`|`Counter-Strike 2`|
 |[MW4 spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/788576-mw4-spoofer.html)|`2026-12-25 21:27:00`|`Call of Duty: Black Ops 7`|
