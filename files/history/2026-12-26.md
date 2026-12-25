@@ -39,6 +39,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Auris &#45; Visualise Audio Tool For R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787493-auris-visualise-audio-tool-r6.html)|`2026-12-26 07:32:00`|`Rainbow Six Siege`|
+|[24 hours ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789862-24-hours-ban.html)|`2026-12-26 07:31:00`|`ROB RUN`|
+|[k0 and 0x0d and others for eac emu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789860-k0-0x0d-eac-emu.html)|`2026-12-26 07:30:00`|`ROB RUN`|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-26 07:25:00`|`Other FPS Games`|
+|[Recommended Aiming Devices?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/789727-recommended-aiming-devices.html)|`2026-12-26 07:23:00`|`Forum General`|
 |[Temp Spoofer WIP &#40;Rob Run&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789739-temp-spoofer-wip-rob-run.html)|`2026-12-26 06:24:00`|`ROB RUN`|
 |[Delta Force:Hawk Ops Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/653290-delta-force-hawk-ops-reversal-structs-offsets.html)|`2026-12-26 06:23:00`|`Other FPS Games`|
 |[Insecure Boot: Bypassing every anti&#45;cheat's Secure Boot check](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/769610-insecure-boot-bypassing-anti-cheats-secure-boot-check.html)|`2026-12-26 06:20:00`|`Anti-Cheat Research`|
