@@ -28,6 +28,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[i want know about the aimbot methods are working right now please no extra informatio](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789740-aimbot-methods-please-extra-informatio.html)|`2026-12-25 18:24:00`|`ROB RUN`|
+|[Recommended Aiming Devices?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/789727-recommended-aiming-devices.html)|`2026-12-25 17:50:00`|`Forum General`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-25 17:50:00`|`Palworld`|
+|[Chivalry 2 pak loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/776404-chivalry-2-pak-loader.html)|`2026-12-25 17:44:00`|`Other FPS Games`|
 |[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-25 17:31:00`|`Counter-Strike 2`|
 |[temp spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/789723-temp-spoofer.html)|`2026-12-25 17:30:00`|`Apex Legends`|
 |[IronWatchIO &#40;signed x64 driver &#43; comm&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789384-ironwatchio-signed-x64-driver-comm.html)|`2026-12-25 17:26:00`|`Anti-Cheat Research`|
