@@ -25,9 +25,25 @@
 |5|[Bullet Force Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60779)|`2026-12-25 00:38:14`|
 |3|[Menyoo GTAVI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60778)|`2026-12-25 00:38:14`|
 |4|[OpenVHook v1&#46;0&#46;2&#46;0 SDK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60777)|`2026-12-25 00:38:14`|
+|2|[warhax](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60798)|`2026-12-25 19:38:13`|
+|1|[BF4 External ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60796)|`2026-12-25 19:38:13`|
+|9|[global metadata decrypted](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60795)|`2026-12-25 19:38:13`|
+|1|[CPM 2 Racing Trainer 0&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60794)|`2026-12-25 19:38:13`|
+|1|[The Planet Crafter ModMenu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60792)|`2026-12-25 19:38:13`|
+|2|[hexa the finals rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60791)|`2026-12-25 19:38:13`|
+|2|[the finals km denuvo emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60790)|`2026-12-25 19:38:13`|
+|1|[HWIDExplorer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60789)|`2026-12-25 19:38:13`|
+|1|[SilverPalaceMod&#95;Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60788)|`2026-12-25 19:38:13`|
+|1|[Serious Bigness Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60787)|`2026-12-25 19:38:13`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[WarHaX – WarDogs External Cheat &#124; ESP, Memory Aimbot, Silent Aim, Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/781940-warhax-wardogs-external-cheat-esp-memory-aimbot-silent-aim-chams.html)|`2026-12-25 19:36:00`|`Wardogs`|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-25 19:27:00`|`Other Games`|
+|[Battlefield 4 new update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/787034-battlefield-4-update.html)|`2026-12-25 19:27:00`|`Battlefield 4`|
+|[&#91;Steam&#93; CPM 2 Racing Trainer &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788052-steam-cpm-2-racing-trainer-external.html)|`2026-12-25 19:26:00`|`Other Games`|
+|[The Planet Crafter modmenu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/789613-planet-crafter-modmenu.html)|`2026-12-25 19:26:00`|`Unity`|
+|[HWID Explorer &#45; Windows hardware fingerprint and snapshot comparison tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/788730-hwid-explorer-windows-hardware-fingerprint-snapshot-comparison-tool.html)|`2026-12-25 19:25:00`|`General Programming and Reversing`|
 |[i want know about the aimbot methods are working right now please no extra informatio](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789740-aimbot-methods-please-extra-informatio.html)|`2026-12-25 18:24:00`|`ROB RUN`|
 |[Recommended Aiming Devices?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/789727-recommended-aiming-devices.html)|`2026-12-25 17:50:00`|`Forum General`|
 |[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-25 17:50:00`|`Palworld`|
