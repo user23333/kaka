@@ -28,6 +28,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ROB RUN 24/12/2026 &#45; Updated Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789685-rob-run-24-12-2026-updated-offsets.html)|`2026-12-25 09:34:00`|`ROB RUN`|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-25 09:29:00`|`Marvel Rivals`|
+|[Eli Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787823-eli-internal.html)|`2026-12-25 09:25:00`|`Overwatch`|
+|[Vulnerable Signed driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788213-vulnerable-signed-driver.html)|`2026-12-25 09:25:00`|`Apex Legends`|
+|[EAC emu Help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789674-eac-emu-help.html)|`2026-12-25 09:00:00`|`ROB RUN`|
+|[Offsets to change the weather](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/789684-offsets-change-weather.html)|`2026-12-25 08:59:00`|`Wardogs`|
+|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-25 08:57:00`|`ROB RUN`|
 |[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-25 08:35:00`|`Call of Duty: Black Ops 7`|
 |[CM Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/741894-cm-internal.html)|`2026-12-25 08:34:00`|`Combat Master`|
 |[Marvel Rivals Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/652967-marvel-rivals-reversal-structs-offsets.html)|`2026-12-25 08:33:00`|`Marvel Rivals`|
