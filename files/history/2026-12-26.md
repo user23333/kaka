@@ -27,6 +27,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Arc Raiders / Denuvo anti&#45;cheat runtime dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789788-arc-raiders-denuvo-anti-cheat-runtime-dump.html)|`2026-12-26 01:38:00`|`Anti-Cheat Research`|
+|[Rob Run Deobfuscator / Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789778-rob-run-deobfuscator-dumper.html)|`2026-12-26 01:35:00`|`ROB RUN`|
+|[ROB RUN External &#45; ESP / Aimbot / Silent Aim / Instant Loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788547-rob-run-external-esp-aimbot-silent-aim-instant-loot.html)|`2026-12-26 01:29:00`|`ROB RUN`|
+|[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-26 01:21:00`|`ROB RUN`|
+|[SPT &#40;Spt&#45;Aki&#41; Cheat Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/759480-spt-spt-aki-cheat-menu.html)|`2026-12-26 01:20:00`|`Escape from Tarkov`|
+|[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-26 01:16:00`|`Other FPS Games`|
+|[Hello there](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/789786-hello.html)|`2026-12-26 01:09:00`|`Introductions`|
+|[cheat / offsets mw3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare-iii/785372-cheat-offsets-mw3.html)|`2026-12-26 01:08:00`|`Call of Duty: Modern Warfare III`|
+|[help me please i need to new aimbot method for the extranal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789784-help-please-aimbot-method-extranal.html)|`2026-12-26 01:08:00`|`ROB RUN`|
 |[any uc external working?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789777-uc-external.html)|`2026-12-26 00:34:00`|`ROB RUN`|
 |[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2026-12-26 00:29:00`|`ROB RUN`|
 |[NarakaBladepointWip &#45; Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/775126-narakabladepointwip-internal-cheat.html)|`2026-12-26 00:26:00`|`Other Games`|
