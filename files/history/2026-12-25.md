@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[12&#46;24 Dumper &#43; Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789696-12-24-dumper-offsets.html)|`2026-12-25 12:35:00`|`ROB RUN`|
+|[Yo guys, someone know how to sign a driver?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788733-yo-guys-sign-driver.html)|`2026-12-25 12:32:00`|`Anti-Cheat Research`|
+|[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-25 12:32:00`|`Team Fortress 2`|
+|[chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788729-chams.html)|`2026-12-25 11:58:00`|`Rust`|
+|[looking for best troll features cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/788800-looking-troll-features-cheat.html)|`2026-12-25 11:57:00`|`Counter-Strike 2`|
+|[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-25 11:47:00`|`ROB RUN`|
 |[EMU STUCK ON DH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789692-emu-stuck-dh.html)|`2026-12-25 11:35:00`|`ROB RUN`|
 |[New K0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789681-k0.html)|`2026-12-25 11:34:00`|`ROB RUN`|
 |[&#91;Begeerte&#93; ARK Survival Ascended Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786104-begeerte-ark-survival-ascended-internal-cheat.html)|`2026-12-25 11:34:00`|`Other FPS Games`|
