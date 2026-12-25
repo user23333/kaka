@@ -13,6 +13,7 @@
 |16|[Spoofed Hardware Ban Timers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788061-spoofed-hardware-ban-timers.html)|`2026-12-25 00:38:14`|`rob-run`|
 |32|[EAC &#43; RobRun &#45;&#62; 12/23 Breakdown &#60;&#45; LATEST&#33;&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789515-eac-robrun-12-23-breakdown.html)|`2026-12-25 06:38:22`|`rob-run`|
 |23|[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-25 20:38:16`|`rob-run`|
+|22|[Any update regarding HWID bans?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788522-update-regarding-hwid-bans.html)|`2026-12-25 22:38:14`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -39,6 +40,7 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[COD: MWR &#124; FREE GSC Injector &#43; Menu &#40;Steam Version&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare/786937-cod-mwr-free-gsc-injector-menu-steam-version.html)|`2026-12-25 22:09:00`|`Call of Duty: Modern Warfare`|
 |[fully rebuilt Source2 prediction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789751-rebuilt-source2-prediction.html)|`2026-12-25 21:43:00`|`Counter-Strike 2`|
 |[MW4 spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/788576-mw4-spoofer.html)|`2026-12-25 21:27:00`|`Call of Duty: Black Ops 7`|
 |[B&#33;LLZ MW2 ESP &#40;Steam&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-6-modern-warfare-2-a/787997-llz-mw2-esp-steam.html)|`2026-12-25 21:00:00`|`Call of Duty 6: Modern Warfare 2`|
