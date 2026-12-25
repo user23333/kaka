@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[The Outlast Trials DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784889-outlast-trials-dma.html)|`2026-12-25 15:30:00`|`Other FPS Games`|
+|[BanG Dream&#33; Our Notes GL offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/774373-bang-dream-notes-gl-offsets.html)|`2026-12-25 15:26:00`|`Other Games`|
+|[Pixel Strike 3D Internal cheat 2027](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789307-pixel-strike-3d-internal-cheat-2027-a.html)|`2026-12-25 15:13:00`|`Other FPS Games`|
+|[Vein Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/723246-vein-reversal-structs-offsets.html)|`2026-12-25 15:08:00`|`Other FPS Games`|
+|[wow forever speed&#45;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/777858-wow-forever-speed.html)|`2026-12-25 14:56:00`|`World of Warcraft`|
 |[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-25 14:34:00`|`HELLDIVERS 2`|
 |[RWND R6 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788268-rwnd-r6-dma.html)|`2026-12-25 14:17:00`|`Rainbow Six Siege`|
 |[Christmas Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/c-and-c-/789701-christmas-menu.html)|`2026-12-25 14:16:00`|`C and C++`|
