@@ -11,6 +11,7 @@
 |49|[eac emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788492-eac-emulator-help.html)|`2026-12-26 00:38:12`|`rob-run`|
 |25|[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-26 00:38:12`|`rob-run`|
 |22|[Any update regarding HWID bans?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788522-update-regarding-hwid-bans.html)|`2026-12-26 00:38:12`|`rob-run`|
+|17|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-26 02:38:20`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -24,9 +25,18 @@
 |21|[HWIDExplorer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60789)|`2026-12-26 00:38:12`|
 |21|[SilverPalaceMod&#95;Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60788)|`2026-12-26 00:38:12`|
 |3|[Serious Bigness Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60787)|`2026-12-26 00:38:12`|
+|66|[Rob Run SDK 27672270](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60830)|`2026-12-26 02:38:20`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[gmev&#95;decrypt&#46;rs &#45; il2cpp&#95;dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789809-gmev_decrypt-rs-il2cpp_dumper.html)|`2026-12-26 02:36:00`|`ROB RUN`|
+|[Pivot v1&#46;0 &#45; Combat Master internal Source &#43; Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/789526-pivot-v1-0-combat-master-internal-source-release.html)|`2026-12-26 02:35:00`|`Combat Master`|
+|[ROB RUN 24/12/2026 &#45; Updated Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789685-rob-run-24-12-2026-updated-offsets.html)|`2026-12-26 02:28:00`|`ROB RUN`|
+|[th3fla asstistance&#45; steal admin setinfo &#95;pw](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/782236-th3fla-asstistance-steal-admin-setinfo-_pw.html)|`2026-12-26 02:21:00`|`CounterStrike 1.5, 1.6 and Mods`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-26 02:20:00`|`HELLDIVERS 2`|
+|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-26 02:20:00`|`ROB RUN`|
+|[Worms W&#46;M&#46;D Jingle Bells](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789803-worms-jingle-bells.html)|`2026-12-26 02:19:00`|`Other Games`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-26 02:18:00`|`Escape from Tarkov`|
 |[Arc Raiders / Denuvo anti&#45;cheat runtime dump](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789788-arc-raiders-denuvo-anti-cheat-runtime-dump.html)|`2026-12-26 01:38:00`|`Anti-Cheat Research`|
 |[Rob Run Deobfuscator / Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789778-rob-run-deobfuscator-dumper.html)|`2026-12-26 01:35:00`|`ROB RUN`|
 |[ROB RUN External &#45; ESP / Aimbot / Silent Aim / Instant Loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788547-rob-run-external-esp-aimbot-silent-aim-instant-loot.html)|`2026-12-26 01:29:00`|`ROB RUN`|
