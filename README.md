@@ -32,9 +32,20 @@
 |6|[r6 no eac stubs](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60808)|`2026-12-26 03:38:20`|
 |2|[Valorant &#45; F&#45;DUMP 25/12/26](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60826)|`2026-12-26 03:50:18`|
 |3|[DayZDumper&#45;v8&#45;src&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60833)|`2026-12-26 04:38:10`|
+|0|[WINDRVR1670](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60835)|`2026-12-26 05:38:17`|
+|4|[R6 DMA ESP AIMBOT RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60829)|`2026-12-26 05:38:17`|
+|4|[R6 DMA ESP AIMBOT RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60805)|`2026-12-26 05:38:17`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2026-12-26 05:31:00`|`Other MMORPG and Strategy`|
+|[new engine](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/789848-engine.html)|`2026-12-26 05:24:00`|`Rust`|
+|[How do you guys deal with paged&#45;out memory when using CR3 reads?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789675-guys-deal-paged-memory-using-cr3-reads.html)|`2026-12-26 05:21:00`|`Anti-Cheat Research`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-26 05:20:00`|`Overwatch`|
+|[Dead by Daylight Poltergeist &#45; Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789635-dead-daylight-poltergeist-source.html)|`2026-12-26 05:19:00`|`Other FPS Games`|
+|[Xeni : V3 Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/star-wars-battlefront-2-a/788247-xeni-v3-release.html)|`2026-12-26 05:18:00`|`Star Wars Battlefront 2`|
+|[&#91;POE2&#93; Free ZoomHack / FPS Booster /  Map Reveal / Skin Changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789755-poe2-free-zoomhack-fps-booster-map-reveal-skin-changer.html)|`2026-12-26 05:17:00`|`Other MMORPG and Strategy`|
+|[R6 DMA ESP AIMBOT Skeleton RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789670-r6-dma-esp-aimbot-skeleton-radar.html)|`2026-12-26 05:17:00`|`Rainbow Six Siege`|
 |[Screen wetness](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789827-screen-wetness.html)|`2026-12-26 04:26:00`|`Counter-Strike 2`|
 |[Rob Run Eac emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781327-rob-run-eac-emulator.html)|`2026-12-26 04:26:00`|`ROB RUN`|
 |[Pro CS2 DMA &#45; Esp & Aimbot & Web Radar](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/656442-pro-cs2-dma-esp-aimbot-web-radar.html)|`2026-12-26 04:15:00`|`Counter-Strike 2`|
