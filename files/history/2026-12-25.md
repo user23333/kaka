@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[EMU STUCK ON DH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789692-emu-stuck-dh.html)|`2026-12-25 11:35:00`|`ROB RUN`|
+|[New K0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789681-k0.html)|`2026-12-25 11:34:00`|`ROB RUN`|
+|[&#91;Begeerte&#93; ARK Survival Ascended Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/786104-begeerte-ark-survival-ascended-internal-cheat.html)|`2026-12-25 11:34:00`|`Other FPS Games`|
+|[ARK: Survival Ascended Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/608333-ark-survival-ascended-reversal-structs-offsets.html)|`2026-12-25 11:33:00`|`Other FPS Games`|
+|[Sea of Thieves Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/278391-sea-thieves-reversal-structs-offsets.html)|`2026-12-25 10:59:00`|`Sea of Thieves`|
 |[Rocket League Bot that plays for you &#45; Linux only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785116-rocket-league-bot-plays-linux.html)|`2026-12-25 10:32:00`|`Other Games`|
 |[Contractors VR — Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/778468-contractors-vr-internal-trainer.html)|`2026-12-25 10:29:00`|`Other FPS Games`|
 |[Run Rainbow Six Siege without anticheat &#40;R6&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789691-run-rainbow-six-siege-anticheat-r6.html)|`2026-12-25 10:29:00`|`Rainbow Six Siege`|
