@@ -26,9 +26,19 @@
 |21|[SilverPalaceMod&#95;Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60788)|`2026-12-26 00:38:12`|
 |3|[Serious Bigness Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60787)|`2026-12-26 00:38:12`|
 |66|[Rob Run SDK 27672270](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60830)|`2026-12-26 02:38:20`|
+|1|[5&#46;8&#46;0&#45;0&#43;UE5&#45;DungeonCrawler](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60813)|`2026-12-26 03:38:20`|
+|1|[SOT WDK latest release V 2&#46;154&#46;6570&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60810)|`2026-12-26 03:38:20`|
+|1|[galactusv2 Rocket League Bot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60809)|`2026-12-26 03:38:20`|
+|6|[r6 no eac stubs](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60808)|`2026-12-26 03:38:20`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Sea of Thieves Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/278391-sea-thieves-reversal-structs-offsets.html)|`2026-12-26 03:37:00`|`Sea of Thieves`|
+|[Run Rainbow Six Siege without anticheat &#40;R6&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789691-run-rainbow-six-siege-anticheat-r6.html)|`2026-12-26 03:28:00`|`Rainbow Six Siege`|
+|[Dark and Darker Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/562724-dark-darker-reversal-structs-offsets.html)|`2026-12-26 03:28:00`|`Other FPS Games`|
+|[Rocket League Bot that plays for you &#45; Linux only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785116-rocket-league-bot-plays-linux.html)|`2026-12-26 03:24:00`|`Other Games`|
+|[Gunbound International Service &#40;GIS&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/gunbound/781497-gunbound-international-service-gis.html)|`2026-12-26 03:23:00`|`Gunbound`|
+|[some stuff for l4d2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/181424-stuff-l4d2.html)|`2026-12-26 03:21:00`|`Other FPS Games`|
 |[gmev&#95;decrypt&#46;rs &#45; il2cpp&#95;dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789809-gmev_decrypt-rs-il2cpp_dumper.html)|`2026-12-26 02:36:00`|`ROB RUN`|
 |[Pivot v1&#46;0 &#45; Combat Master internal Source &#43; Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/789526-pivot-v1-0-combat-master-internal-source-release.html)|`2026-12-26 02:35:00`|`Combat Master`|
 |[ROB RUN 24/12/2026 &#45; Updated Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789685-rob-run-24-12-2026-updated-offsets.html)|`2026-12-26 02:28:00`|`ROB RUN`|
