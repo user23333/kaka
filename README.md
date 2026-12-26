@@ -40,6 +40,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-26 14:17:00`|`Other FPS Games`|
+|[new update about spoofers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789859-update-spoofers.html)|`2026-12-26 13:53:00`|`ROB RUN`|
 |[ROB RUN 0&#46;7&#46;4 &#40;buildid 27672270&#41; &#45; Obfuscation Breakdown, GMEV AES&#45;CTR Dump/Resolve,](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789891-rob-run-0-7-4-buildid-27672270-obfuscation-breakdown-gmev-aes-ctr-dump-resolve.html)|`2026-12-26 13:49:00`|`ROB RUN`|
 |[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-26 13:40:00`|`Grand Theft Auto VI`|
 |[Dead By Daylight Skeleton misaligned/bug](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789889-dead-daylight-skeleton-misaligned-bug.html)|`2026-12-26 13:31:00`|`Other FPS Games`|
