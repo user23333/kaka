@@ -28,6 +28,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[RP2040&#95;HOST implements apex macro](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/721478-rp2040_host-implements-apex-macro.html)|`2026-12-27 02:33:00`|`Apex Legends`|
+|[Silver Palace Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789607-silver-palace-cheat.html)|`2026-12-27 02:31:00`|`Other MMORPG and Strategy`|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-27 02:28:00`|`Escape from Tarkov`|
+|[Rodblox Rivals &#45; ESP &#43; Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787460-rodblox-rivals-esp-aimbot.html)|`2026-12-27 02:20:00`|`Roblox`|
+|[Eli Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787823-eli-internal.html)|`2026-12-27 02:19:00`|`Overwatch`|
+|[How do you guys deal with paged&#45;out memory when using CR3 reads?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789675-guys-deal-paged-memory-using-cr3-reads.html)|`2026-12-27 02:18:00`|`Anti-Cheat Research`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-27 02:16:00`|`Rust`|
 |[I need chams materials and skybox models how can I find](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789917-chams-materials-skybox-models.html)|`2026-12-27 01:59:00`|`Counter-Strike 2`|
 |[Bodycam Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/640993-bodycam-reversal-structs-offsets.html)|`2026-12-27 01:58:00`|`Other FPS Games`|
 |[External "Subtick" Bhop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789774-external-subtick-bhop.html)|`2026-12-27 01:57:00`|`Counter-Strike 2`|
