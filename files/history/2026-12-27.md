@@ -28,6 +28,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-27 04:35:00`|`Apex Legends`|
+|[Warframe internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789688-warframe-internal.html)|`2026-12-27 04:33:00`|`Other FPS Games`|
+|[spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790006-spoofing.html)|`2026-12-27 04:33:00`|`ROB RUN`|
+|[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2026-12-27 04:32:00`|`Other MMORPG and Strategy`|
+|[Making cheats with Opus 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788405-cheats-opus-5-a.html)|`2026-12-27 04:30:00`|`ROB RUN`|
+|[SmmMem &#45; Driverless Windows Memory Access Through SMM](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html)|`2026-12-27 04:27:00`|`Anti-Cheat Research`|
+|[Call of Duty: Black Ops 7 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/718538-call-duty-black-ops-7-reversal-structs-offsets.html)|`2026-12-27 04:25:00`|`Call of Duty: Black Ops 7`|
+|[ARSS External Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789741-arss-external-read.html)|`2026-12-27 04:24:00`|`Counter-Strike 2`|
 |[Releasing my external Linux For Honor tool, because they took away linux support&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/774399-releasing-external-linux-honor-tool-linux-support.html)|`2026-12-27 03:34:00`|`Other MMORPG and Strategy`|
 |[Rust NO EAC Server](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/785605-rust-eac-server.html)|`2026-12-27 03:27:00`|`Rust`|
 |[PokéBonk Bot with Auto Play, Auto League, Custom Profiles & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787759-pok-bonk-bot-auto-play-auto-league-custom-profiles.html)|`2026-12-27 03:27:00`|`Other MMORPG and Strategy`|
