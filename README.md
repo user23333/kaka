@@ -40,6 +40,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Dead By Daylight Skeleton misaligned/bug](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789889-dead-daylight-skeleton-misaligned-bug.html)|`2026-12-26 13:31:00`|`Other FPS Games`|
+|[Call of Duty: Black Ops 7 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/718538-call-duty-black-ops-7-reversal-structs-offsets.html)|`2026-12-26 13:14:00`|`Call of Duty: Black Ops 7`|
+|[24H Ban Still Not Fixed?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789888-24h-ban-fixed.html)|`2026-12-26 13:13:00`|`ROB RUN`|
+|[Apex external DMA under Javelin — reading bones behind the rotating shadow CR3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788417-apex-external-dma-javelin-reading-bones-rotating-shadow-cr3.html)|`2026-12-26 13:10:00`|`Apex Legends`|
+|[BLVCK PARRY: For Honor Auto Parry &#43; Counter GB](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/773492-blvck-parry-honor-auto-parry-counter-gb.html)|`2026-12-26 13:03:00`|`Other MMORPG and Strategy`|
+|[MW4 spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/788576-mw4-spoofer.html)|`2026-12-26 12:51:00`|`Call of Duty: Black Ops 7`|
 |[Age of Empires II Definitive Edition &#40;Desync&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789885-age-empires-ii-definitive-edition-desync.html)|`2026-12-26 12:37:00`|`Other Games`|
 |[Does anyone know how to set up a game server in DMZ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/789884-set-game-server-dmz.html)|`2026-12-26 12:37:00`|`Call of Duty: Black Ops 7`|
 |[PokéBonk Bot with Auto Play, Auto League, Custom Profiles & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787759-pok-bonk-bot-auto-play-auto-league-custom-profiles.html)|`2026-12-26 12:35:00`|`Other MMORPG and Strategy`|
