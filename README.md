@@ -25,9 +25,16 @@
 |32|[PoE 2 &#45; External Cheat 2&#46;0&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60840)|`2026-12-27 00:37:29`|
 |61|[GTA VI &#40;PC Recomp &#45; Xbox&#41; V1&#46;0&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60839)|`2026-12-27 00:37:29`|
 |17|[DayZExternal&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60836)|`2026-12-27 00:37:29`|
+|2|[5&#46;7&#46;4&#45;0&#43;&#43;&#43;beautiful&#45;light&#43;dev&#45;ETL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60859)|`2026-12-27 07:37:27`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Can RWX memory regions cause false positives in EAC?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790017-rwx-memory-regions-cause-false-positives-eac.html)|`2026-12-27 07:35:00`|`ROB RUN`|
+|[24h ban always](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790021-24h-ban.html)|`2026-12-27 07:31:00`|`ROB RUN`|
+|[EAC emulator?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790025-eac-emulator.html)|`2026-12-27 07:29:00`|`ROB RUN`|
+|[Dark and Darker Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/562724-dark-darker-reversal-structs-offsets.html)|`2026-12-27 07:27:00`|`Other FPS Games`|
+|[Beautiful Light Actual Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790026-beautiful-light-actual-reversal-structs-offsets.html)|`2026-12-27 07:25:00`|`Other FPS Games`|
+|[i got a private dma cheat runnign on 1 pc no hardware](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789269-private-dma-cheat-runnign-1-pc-hardware.html)|`2026-12-27 07:16:00`|`Rainbow Six Siege`|
 |[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-27 06:31:00`|`Deadlock`|
 |[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2026-12-27 06:28:00`|`Other MMORPG and Strategy`|
 |[DayZ External — ESP, Aimbot, Minimap, Waypoints, Loot Filter & Trap Detector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789849-dayz-external-esp-aimbot-minimap-waypoints-loot-filter-trap-detector.html)|`2026-12-27 06:25:00`|`DayZ SA`|
