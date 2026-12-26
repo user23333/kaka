@@ -40,6 +40,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Zero Ops some of the main offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789880-zero-ops-main-offsets.html)|`2026-12-26 11:36:00`|`Other FPS Games`|
+|[CSS Mikuware Internal Multihack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/766417-css-mikuware-internal-multihack.html)|`2026-12-26 11:22:00`|`CounterStrike Source`|
+|[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-26 11:19:00`|`Apex Legends`|
+|[Anyone got current 0x0d plaintext layout](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789879-current-0x0d-plaintext-layout.html)|`2026-12-26 11:09:00`|`ROB RUN`|
+|[Warframe internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789688-warframe-internal.html)|`2026-12-26 10:41:00`|`Other FPS Games`|
 |[night club loop for 1&#46;73?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/782861-night-club-loop-1-73-a.html)|`2026-12-26 10:30:00`|`Grand Theft Auto V`|
 |[Overlay for rust 2027](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/789876-overlay-rust-2027-a.html)|`2026-12-26 10:26:00`|`Rust`|
 |[&#91;FREE&#93; FIVEM SPOOFER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/755613-free-fivem-spoofer.html)|`2026-12-26 10:19:00`|`Alternative Online Mods`|
