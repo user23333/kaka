@@ -27,6 +27,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-27 01:32:00`|`Other FPS Games`|
+|[EAC&#45;EOS Emulator / Proxy](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/774464-eac-eos-emulator-proxy.html)|`2026-12-27 01:26:00`|`Anti-Cheat Research`|
+|[Solo Leveling: ARISE 1&#46;5&#46;35 Updated mod menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789982-solo-leveling-arise-1-5-35-updated-mod-menu.html)|`2026-12-27 01:19:00`|`Other MMORPG and Strategy`|
+|[how can I pull my live player model from the game for a perfect ESP preview in my men](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789293-pull-live-player-model-game-perfect-esp-preview.html)|`2026-12-27 01:18:00`|`DayZ SA`|
+|[24H Ban Still Not Fixed?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789888-24h-ban-fixed.html)|`2026-12-27 01:18:00`|`ROB RUN`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-27 01:16:00`|`Escape from Tarkov`|
+|[DayZ Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/757594-dayz-dumper.html)|`2026-12-27 01:15:00`|`DayZ SA`|
+|[GTA VI Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/782733-gta-vi-reversal-structs-offsets.html)|`2026-12-27 01:11:00`|`Grand Theft Auto VI`|
+|[WarHaX – WarDogs External Cheat &#124; ESP, Memory Aimbot, Silent Aim, Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/781940-warhax-wardogs-external-cheat-esp-memory-aimbot-silent-aim-chams.html)|`2026-12-27 01:06:00`|`Wardogs`|
 |[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2026-12-27 00:36:00`|`ROB RUN`|
 |[DMA ESP, but it's very delayed&#46; Why? Please help&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789759-dma-esp-delayed-please-help.html)|`2026-12-27 00:30:00`|`Anti-Cheat Research`|
 |[Rob RUN TPM VETERAN SERVER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789440-rob-run-tpm-veteran-server.html)|`2026-12-27 00:28:00`|`ROB RUN`|
