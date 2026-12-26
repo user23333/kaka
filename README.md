@@ -54,6 +54,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[NexoraScan full static deobfuscation](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/789942-nexorascan-static-deobfuscation.html)|`2026-12-26 21:35:00`|`Alternative Online Mods`|
+|[mayrrX64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/758742-mayrrx64.html)|`2026-12-26 21:29:00`|`Garry's Mod`|
+|[DEADLOCK AUTOUPDATING INTERNAL &#40; VEN &#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/776229-deadlock-autoupdating-internal-ven.html)|`2026-12-26 21:19:00`|`Deadlock`|
 |[Yuri&#45;TaskBarHero &#124; Task Bar Hero Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788227-yuri-taskbarhero-task-bar-hero-cheats.html)|`2026-12-26 20:59:00`|`Other MMORPG and Strategy`|
 |[Natural Selection 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780729-natural-selection-2-a.html)|`2026-12-26 20:58:00`|`Other Games`|
 |[playdeception &#45; GMODHook](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/782381-playdeception-gmodhook.html)|`2026-12-26 20:56:00`|`Garry's Mod`|
