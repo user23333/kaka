@@ -41,6 +41,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-26 19:30:00`|`Anti-Cheat Research`|
+|[Psyko&#46;cs &#45; External CS2 &#124; ESP, Triggerbot, Radar, Glow, Auto&#45;Update Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/786890-psyko-cs-external-cs2-esp-triggerbot-radar-glow-auto-update-offsets.html)|`2026-12-26 19:28:00`|`Counter-Strike 2 Releases`|
+|[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2026-12-26 19:11:00`|`THE FINALS`|
 |[FiveM Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/340232-fivem-reversal-structs-offsets.html)|`2026-12-26 18:24:00`|`Alternative Online Mods`|
 |[Any tutorials for making cheat in rust programming language?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/785658-tutorials-cheat-rust-programming-language.html)|`2026-12-26 18:20:00`|`Forum General`|
 |[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-26 18:05:00`|`Rainbow Six Siege`|
