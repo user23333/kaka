@@ -55,6 +55,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-26 23:33:00`|`Escape from Tarkov`|
+|[rob run anti cheat emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/pc-hardware/789268-rob-run-anti-cheat-emulator.html)|`2026-12-26 23:19:00`|`PC Hardware`|
 |[Project Zomboid Internal &#124; PienZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/767513-project-zomboid-internal-pienz.html)|`2026-12-26 22:16:00`|`Other MMORPG and Strategy`|
 |[bypass / avoid ban in robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789907-bypass-avoid-ban-robrun.html)|`2026-12-26 22:15:00`|`ROB RUN`|
 |[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2026-12-26 22:15:00`|`Other MMORPG and Strategy`|
