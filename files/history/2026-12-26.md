@@ -40,6 +40,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[BTD6 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/775368-btd6-internal.html)|`2026-12-26 09:23:00`|`Unity`|
+|[vulnerable driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788347-vulnerable-driver.html)|`2026-12-26 09:19:00`|`Anti-Cheat Research`|
+|[Rust ESP base &#40;new engine&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/789710-rust-esp-base-engine.html)|`2026-12-26 09:10:00`|`Rust`|
+|[If you're looking for simple hacks, just use Amalgam&#46; Only come here for quality hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/784883-youre-looking-simple-hacks-amalgam-quality-hack.html)|`2026-12-26 08:44:00`|`Team Fortress 2`|
+|[X64 Injectors](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/642255-x64-injectors.html)|`2026-12-26 08:41:00`|`Team Fortress 2`|
 |[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-26 08:08:00`|`Other FPS Games`|
 |[Weapon shot modifiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/789867-weapon-shot-modifiers.html)|`2026-12-26 08:01:00`|`Battlefield 4`|
 |[Emu, kick when i enter loot bay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789866-emu-kick-enter-loot-bay.html)|`2026-12-26 07:52:00`|`ROB RUN`|
