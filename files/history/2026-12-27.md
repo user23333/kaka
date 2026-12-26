@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Releasing my external Linux For Honor tool, because they took away linux support&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/774399-releasing-external-linux-honor-tool-linux-support.html)|`2026-12-27 03:34:00`|`Other MMORPG and Strategy`|
+|[Rust NO EAC Server](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/785605-rust-eac-server.html)|`2026-12-27 03:27:00`|`Rust`|
+|[PokéBonk Bot with Auto Play, Auto League, Custom Profiles & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787759-pok-bonk-bot-auto-play-auto-league-custom-profiles.html)|`2026-12-27 03:27:00`|`Other MMORPG and Strategy`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2026-12-27 03:20:00`|`Palworld`|
+|[How do Big cheat providers Stay Undeteced ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/780041-cheat-providers-stay-undeteced.html)|`2026-12-27 03:18:00`|`Tom Clancy's The Division`|
 |[RP2040&#95;HOST implements apex macro](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/721478-rp2040_host-implements-apex-macro.html)|`2026-12-27 02:33:00`|`Apex Legends`|
 |[Silver Palace Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789607-silver-palace-cheat.html)|`2026-12-27 02:31:00`|`Other MMORPG and Strategy`|
 |[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-27 02:28:00`|`Escape from Tarkov`|
