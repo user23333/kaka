@@ -40,6 +40,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-26 08:08:00`|`Other FPS Games`|
+|[Weapon shot modifiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/789867-weapon-shot-modifiers.html)|`2026-12-26 08:01:00`|`Battlefield 4`|
 |[Emu, kick when i enter loot bay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789866-emu-kick-enter-loot-bay.html)|`2026-12-26 07:52:00`|`ROB RUN`|
 |[i am trying to make ability esp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/789865-am-trying-ability-esp.html)|`2026-12-26 07:52:00`|`Overwatch`|
 |[Yuri&#45;Aniimo &#124; Aniimo Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777733-yuri-aniimo-aniimo-cheats.html)|`2026-12-26 07:50:00`|`Other MMORPG and Strategy`|
