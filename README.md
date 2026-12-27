@@ -29,6 +29,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[need guidance; Mouse input freezes for 1–2 seconds after releasing aimbot keybind](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790212-guidance-mouse-input-freezes-1-2-releasing-aimbot-keybind.html)|`2026-12-28 05:22:00`|`ROB RUN`|
+|[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2026-12-28 05:20:00`|`Combat Master`|
+|[I need help with making my skinchanger work in trusted servers&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/781568-help-skinchanger-trusted-servers.html)|`2026-12-28 05:19:00`|`Counter-Strike 2`|
+|[Deep Rock Galactic Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/782130-deep-rock-galactic-internal.html)|`2026-12-28 05:17:00`|`Other FPS Games`|
+|[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-28 05:13:00`|`Call of Duty: Black Ops 7`|
+|[smoke removal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790222-smoke-removal.html)|`2026-12-28 05:11:00`|`Counter-Strike 2`|
 |[Standard Procedure Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788066-standard-procedure-internal.html)|`2026-12-28 04:30:00`|`Other Games`|
 |[PoE 2 &#45; External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788457-poe-2-external-cheat.html)|`2026-12-28 04:30:00`|`Other MMORPG and Strategy`|
 |[ROB RUN External &#45; ESP / Aimbot / Silent Aim / Instant Loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788547-rob-run-external-esp-aimbot-silent-aim-instant-loot.html)|`2026-12-28 04:15:00`|`ROB RUN`|
