@@ -29,6 +29,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2026-12-27 08:32:00`|`Combat Master`|
+|[Beautiful Light Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790026-beautiful-light-reversal-structs-offsets.html)|`2026-12-27 08:31:00`|`Other FPS Games`|
+|[Operator &#45; Mod 1&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789346-operator-mod-1-3-a.html)|`2026-12-27 08:16:00`|`Other FPS Games`|
+|[some offsets fixed](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790041-offsets-fixed.html)|`2026-12-27 08:15:00`|`ROB RUN`|
+|[I feel like I can't do Game Hacking&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/782278-feel-cant-game-hacking.html)|`2026-12-27 08:08:00`|`General Programming and Reversing`|
+|[Warhammer Darktide Lua Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/725212-warhammer-darktide-lua-aimbot.html)|`2026-12-27 07:58:00`|`Other FPS Games`|
+|[Apex Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/716406-apex-reversal-structs-offsets.html)|`2026-12-27 07:57:00`|`Apex Legends`|
 |[Can RWX memory regions cause false positives in EAC?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790017-rwx-memory-regions-cause-false-positives-eac.html)|`2026-12-27 07:35:00`|`ROB RUN`|
 |[24h ban always](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790021-24h-ban.html)|`2026-12-27 07:31:00`|`ROB RUN`|
 |[EAC emulator?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790025-eac-emulator.html)|`2026-12-27 07:29:00`|`ROB RUN`|
