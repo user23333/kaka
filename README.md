@@ -42,6 +42,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[What serials need to change?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790160-serials-change.html)|`2026-12-27 20:27:00`|`Rust`|
+|[GUPS obfuscator &#40;meme obfuscator&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790168-gups-obfuscator-meme-obfuscator.html)|`2026-12-27 20:25:00`|`ROB RUN`|
+|[Akebi Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788274-akebi-silver-palace.html)|`2026-12-27 20:24:00`|`Other MMORPG and Strategy`|
+|[Silver Palace &#40;Nemesis Mods&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788664-silver-palace-nemesis-mods.html)|`2026-12-27 20:16:00`|`Other MMORPG and Strategy`|
+|[THEMIDA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788496-themida.html)|`2026-12-27 20:15:00`|`Anti-Cheat Research`|
 |[Division1 simple esp/Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/779179-division1-simple-esp-aimbot.html)|`2026-12-27 19:35:00`|`Tom Clancy's The Division`|
 |[Need Captcha help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790020-captcha-help.html)|`2026-12-27 19:33:00`|`Other MMORPG and Strategy`|
 |[eac emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788492-eac-emulator-help.html)|`2026-12-27 19:22:00`|`ROB RUN`|
