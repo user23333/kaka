@@ -42,6 +42,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-27 17:37:00`|`Other Games`|
+|[&#40;ROB RUN&#41; Spoofer And Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784118-rob-run-spoofer-cleaner.html)|`2026-12-27 17:37:00`|`ROB RUN`|
+|[Essentials Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787472-essentials-internal.html)|`2026-12-27 17:25:00`|`Counter-Strike 2`|
+|[Rust banned first time](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/787405-rust-banned-time.html)|`2026-12-27 17:25:00`|`Rust`|
+|[Overlay for rust 2027](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/789876-overlay-rust-2027-a.html)|`2026-12-27 17:23:00`|`Rust`|
 |[Temp Spoofers on UnkownCheats?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/790153-temp-spoofers-unkowncheats.html)|`2026-12-27 16:35:00`|`Forum General`|
 |[Offset Finding &#45; Name & Weapon](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790018-offset-finding-name-weapon.html)|`2026-12-27 16:13:00`|`Counter-Strike 2`|
 |[fully rebuilt Source2 prediction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789751-rebuilt-source2-prediction.html)|`2026-12-27 15:51:00`|`Counter-Strike 2`|
