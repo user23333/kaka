@@ -12,6 +12,7 @@
 |20|[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-27 00:37:29`|`rob-run`|
 |25|[Any update regarding HWID bans?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788522-update-regarding-hwid-bans.html)|`2026-12-27 00:37:29`|`rob-run`|
 |34|[Ninja Cheats External &#45; ESP, Aimbot & Tactical Radar](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789883-ninja-cheats-external-esp-aimbot-tactical-radar.html)|`2026-12-27 02:05:09`|`rob-run`|
+|22|[PoE 2 &#45; External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788457-poe-2-external-cheat.html)|`2026-12-27 15:37:47`|`other-mmorpg-and-strategy`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -29,9 +30,23 @@
 |1|[1&#46;4&#46;0&#46;49581&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60850)|`2026-12-27 14:37:31`|
 |1|[vanta](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60849)|`2026-12-27 14:37:31`|
 |1|[Crusader&#95;Bodycam&#95;v4&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60847)|`2026-12-27 14:37:31`|
+|3|[Release v1&#46;5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60865)|`2026-12-27 15:37:47`|
+|27|[AMKSPOOFER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60863)|`2026-12-27 15:37:47`|
+|1|[CPM 2 Racing Trainer 0&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60862)|`2026-12-27 15:37:47`|
+|2|[RedRiverTrainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60861)|`2026-12-27 15:37:47`|
+|27|[Rob Run Dumper v2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60860)|`2026-12-27 15:37:47`|
+|2|[isle&#45;release&#45;UC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60858)|`2026-12-27 15:37:47`|
+|2|[&#91;Combat Master&#93; Oxcy External Cheat &#124; ESP, V4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60857)|`2026-12-27 15:37:47`|
+|3|[SilverPalaceMod&#95;Releasev2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60856)|`2026-12-27 15:37:47`|
+|5|[displayer helper 1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60855)|`2026-12-27 15:37:47`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[the isle &#45; internal esp src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780543-isle-internal-esp-src.html)|`2026-12-27 15:31:00`|`Other FPS Games`|
+|[Anti &#45; Standard Procedures 1&#46;0&#46;4 &#91;PCK mod&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788070-anti-standard-procedures-1-0-4-pck-mod.html)|`2026-12-27 15:21:00`|`Other Games`|
+|[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-27 15:10:00`|`ROB RUN`|
+|[I want to boost my post count, so I'll introduce myself&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/790079-boost-post-count-ill-introduce.html)|`2026-12-27 15:09:00`|`Introductions`|
+|[The Texas Chain Saw Massacre — Grandpa Feeder &#40;standalone DLL&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790147-texas-chain-massacre-grandpa-feeder-standalone-dll.html)|`2026-12-27 15:07:00`|`Other FPS Games`|
 |[EAC &#45; RIP Hardware Identifier](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790139-eac-rip-hardware-identifier.html)|`2026-12-27 14:29:00`|`ROB RUN`|
 |[Bodycam AFK bot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790040-bodycam-afk-bot.html)|`2026-12-27 14:16:00`|`Other FPS Games`|
 |[How To Fix This DEVELOPER robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789763-fix-developer-robrun.html)|`2026-12-27 14:12:00`|`ROB RUN`|
