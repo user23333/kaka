@@ -42,6 +42,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Temp Spoofers on UnkownCheats?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/790153-temp-spoofers-unkowncheats.html)|`2026-12-27 16:35:00`|`Forum General`|
+|[Offset Finding &#45; Name & Weapon](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790018-offset-finding-name-weapon.html)|`2026-12-27 16:13:00`|`Counter-Strike 2`|
+|[fully rebuilt Source2 prediction](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789751-rebuilt-source2-prediction.html)|`2026-12-27 15:51:00`|`Counter-Strike 2`|
 |[the isle &#45; internal esp src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/780543-isle-internal-esp-src.html)|`2026-12-27 15:31:00`|`Other FPS Games`|
 |[Anti &#45; Standard Procedures 1&#46;0&#46;4 &#91;PCK mod&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788070-anti-standard-procedures-1-0-4-pck-mod.html)|`2026-12-27 15:21:00`|`Other Games`|
 |[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-27 15:10:00`|`ROB RUN`|
