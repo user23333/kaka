@@ -29,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[about EAC calls](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790133-eac-calls.html)|`2026-12-27 12:37:00`|`Anti-Cheat Research`|
+|[instant loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790078-instant-loot.html)|`2026-12-27 12:14:00`|`ROB RUN`|
+|[Terraria External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/756815-terraria-external.html)|`2026-12-27 11:56:00`|`Other MMORPG and Strategy`|
+|[Anticheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/786405-anticheat.html)|`2026-12-27 11:48:00`|`DayZ SA`|
+|[DayZ External Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/759243-dayz-external-cheat.html)|`2026-12-27 11:46:00`|`DayZ SA`|
 |[Modded/Override Class DayZ Executor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789994-modded-override-class-dayz-executor.html)|`2026-12-27 11:35:00`|`DayZ SA`|
 |[Im coming to save the day](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790080-im-coming-save-day.html)|`2026-12-27 11:32:00`|`ROB RUN`|
 |[ROB RUN EXTARNL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788172-rob-run-extarnl.html)|`2026-12-27 11:32:00`|`ROB RUN`|
