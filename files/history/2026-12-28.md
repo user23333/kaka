@@ -28,6 +28,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-28 02:34:00`|`Sea of Thieves`|
+|[Farlight External Updated&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/749122-farlight-external-updated.html)|`2026-12-28 02:31:00`|`Farlight 84`|
+|[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-28 02:31:00`|`Call of Duty: Black Ops Cold War`|
+|[Bloodstrike Internal: Aimbot, ESP, Chams, Skins, Night Mode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789940-bloodstrike-internal-aimbot-esp-chams-skins-night-mode.html)|`2026-12-28 02:26:00`|`Other FPS Games`|
+|[Brawlhalla unlock all possible?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/485548-brawlhalla-unlock.html)|`2026-12-28 02:22:00`|`Other Games`|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-28 02:18:00`|`Tom Clancy's The Division`|
+|[What serials need to change?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790160-serials-change.html)|`2026-12-28 02:14:00`|`Rust`|
+|[Bodycam AFK bot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790040-bodycam-afk-bot.html)|`2026-12-28 02:05:00`|`Other FPS Games`|
+|[Nexora Anticheat deobfuscated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/790203-nexora-anticheat-deobfuscated.html)|`2026-12-28 02:04:00`|`Alternative Online Mods`|
 |[how do i find all the current gmod offsets?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/789618-current-gmod-offsets.html)|`2026-12-28 01:37:00`|`Garry's Mod`|
 |[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2026-12-28 01:36:00`|`Other MMORPG and Strategy`|
 |[Rob Run Deobfuscator / Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789778-rob-run-deobfuscator-dumper.html)|`2026-12-28 01:35:00`|`ROB RUN`|
