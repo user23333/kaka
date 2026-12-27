@@ -29,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Modded/Override Class DayZ Executor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789994-modded-override-class-dayz-executor.html)|`2026-12-27 11:35:00`|`DayZ SA`|
+|[Im coming to save the day](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790080-im-coming-save-day.html)|`2026-12-27 11:32:00`|`ROB RUN`|
+|[ROB RUN EXTARNL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788172-rob-run-extarnl.html)|`2026-12-27 11:32:00`|`ROB RUN`|
+|[BloodStrike Internal Steam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/730066-bloodstrike-internal-steam.html)|`2026-12-27 11:27:00`|`Other FPS Games`|
+|[New bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/788027-bypass.html)|`2026-12-27 11:22:00`|`HELLDIVERS 2`|
 |[CLAUDE : can we actually pass? Breaking down the UNSPOOFABLE vectors from the Dec&#45;23](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790073-claude-actually-pass-breaking-unspoofable-vectors-dec-23-a.html)|`2026-12-27 10:33:00`|`ROB RUN`|
 |[Rob Run Deobfuscator / Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789778-rob-run-deobfuscator-dumper.html)|`2026-12-27 10:25:00`|`ROB RUN`|
 |[What serials does EAC ban?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/778933-serials-eac-ban.html)|`2026-12-27 10:14:00`|`Anti-Cheat Research`|
