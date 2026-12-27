@@ -30,6 +30,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[silent aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790232-silent-aim.html)|`2026-12-28 07:32:00`|`ROB RUN`|
+|[updated offsets for internal and external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789852-updated-offsets-internal-external.html)|`2026-12-28 07:21:00`|`ROB RUN`|
+|[INCURSION RED RIVER Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784712-incursion-red-river-internal.html)|`2026-12-28 07:12:00`|`Other FPS Games`|
+|[&#91;VOTE&#93; January 2027 Member of the Month](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/member-of-the-month/790239-vote-january-2027-month.html)|`2026-12-28 07:03:00`|`Member of the Month`|
+|[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2026-12-28 07:00:00`|`Other MMORPG and Strategy`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-28 06:57:00`|`Overwatch`|
+|[Riot Vanguard Devirtualized Binaries & C &#40;vgk 1&#46;19&#46;4&#46;11/1&#46;19&#46;3&#46;24, vgc, vgm, vgrl&#41;&#46;&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788218-riot-vanguard-devirtualized-binaries-vgk-1-19-4-11-1-19-3-24-vgc-vgm-vgrl.html)|`2026-12-28 06:45:00`|`Anti-Cheat Research`|
 |[EAC & Serverside](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790235-eac-serverside.html)|`2026-12-28 06:37:00`|`Rust`|
 |[Blazing Sails](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/776732-blazing-sails.html)|`2026-12-28 06:35:00`|`Other FPS Games`|
 |[NENYOO &#45; GTA VI Mod Menu &#40;ASI&#41; &#124; Spooner, Model Changer, Addon Peds & Fun Guns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787560-nenyoo-gta-vi-mod-menu-asi-spooner-model-changer-addon-peds-fun-guns.html)|`2026-12-28 06:35:00`|`Grand Theft Auto VI`|
