@@ -13,6 +13,7 @@
 |25|[Any update regarding HWID bans?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788522-update-regarding-hwid-bans.html)|`2026-12-28 00:10:51`|`rob-run`|
 |32|[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-28 01:37:36`|`rob-run`|
 |17|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-28 04:37:38`|`rob-run`|
+|33|[AMKSPOOFER &#45; Temporary HWID Spoofer & Trace Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790135-amkspoofer-temporary-hwid-spoofer-trace-cleaner.html)|`2026-12-28 06:37:47`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -29,6 +30,15 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[EAC & Serverside](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790235-eac-serverside.html)|`2026-12-28 06:37:00`|`Rust`|
+|[Blazing Sails](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/776732-blazing-sails.html)|`2026-12-28 06:35:00`|`Other FPS Games`|
+|[NENYOO &#45; GTA VI Mod Menu &#40;ASI&#41; &#124; Spooner, Model Changer, Addon Peds & Fun Guns](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/787560-nenyoo-gta-vi-mod-menu-asi-spooner-model-changer-addon-peds-fun-guns.html)|`2026-12-28 06:35:00`|`Grand Theft Auto VI`|
+|[Menu showcase thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/605536-menu-showcase-thread.html)|`2026-12-28 06:29:00`|`Counter-Strike 2`|
+|[Looking for Alternative DLL Loading / Injection Methods for an Internal Project](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789875-looking-alternative-dll-loading-injection-methods-internal-project.html)|`2026-12-28 06:28:00`|`ROB RUN`|
+|[External BF4 обновлен](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/788657-external-bf4.html)|`2026-12-28 06:25:00`|`Battlefield 4`|
+|[Detailed Ow Warden Analysis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/789970-detailed-ow-warden-analysis.html)|`2026-12-28 06:20:00`|`Overwatch`|
+|[kernel injection method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790231-kernel-injection-method.html)|`2026-12-28 06:17:00`|`Anti-Cheat Research`|
+|[Essentials Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787472-essentials-internal.html)|`2026-12-28 06:17:00`|`Counter-Strike 2`|
 |[need guidance; Mouse input freezes for 1–2 seconds after releasing aimbot keybind](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790212-guidance-mouse-input-freezes-1-2-releasing-aimbot-keybind.html)|`2026-12-28 05:22:00`|`ROB RUN`|
 |[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2026-12-28 05:20:00`|`Combat Master`|
 |[I need help with making my skinchanger work in trusted servers&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/781568-help-skinchanger-trusted-servers.html)|`2026-12-28 05:19:00`|`Counter-Strike 2`|
