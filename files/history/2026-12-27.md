@@ -42,6 +42,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ULTIMATE ROB RUN SPOOFING GUIDE &#40;27 Dec&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790158-ultimate-rob-run-spoofing-guide-27-dec.html)|`2026-12-27 18:37:00`|`ROB RUN`|
+|[battl3yentV2, launcher without batteye](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/731215-battl3yentv2-launcher-batteye.html)|`2026-12-27 18:32:00`|`Escape from Tarkov`|
+|[how is K&#95;gcm derived from DH shared secret S?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789886-k_gcm-derived-dh-shared-secret.html)|`2026-12-27 18:13:00`|`ROB RUN`|
+|[about no spread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790155-spread.html)|`2026-12-27 18:05:00`|`ROB RUN`|
 |[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-27 17:37:00`|`Other Games`|
 |[&#40;ROB RUN&#41; Spoofer And Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/784118-rob-run-spoofer-cleaner.html)|`2026-12-27 17:37:00`|`ROB RUN`|
 |[Essentials Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787472-essentials-internal.html)|`2026-12-27 17:25:00`|`Counter-Strike 2`|
