@@ -29,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-27 13:32:00`|`Call of Duty: Black Ops Cold War`|
+|[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-27 13:26:00`|`Sea of Thieves`|
+|[&#91;Steam&#93; CPM 2 Racing Trainer &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788052-steam-cpm-2-racing-trainer-external.html)|`2026-12-27 13:10:00`|`Other Games`|
+|[gmev&#95;decrypt&#46;rs &#45; il2cpp&#95;dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789809-gmev_decrypt-rs-il2cpp_dumper.html)|`2026-12-27 13:08:00`|`ROB RUN`|
+|[AMKSPOOFER &#45; Temporary HWID Spoofer & Trace Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790135-amkspoofer-temporary-hwid-spoofer-trace-cleaner.html)|`2026-12-27 13:03:00`|`ROB RUN`|
 |[about EAC calls](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790133-eac-calls.html)|`2026-12-27 12:37:00`|`Anti-Cheat Research`|
 |[instant loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790078-instant-loot.html)|`2026-12-27 12:14:00`|`ROB RUN`|
 |[Terraria External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/756815-terraria-external.html)|`2026-12-27 11:56:00`|`Other MMORPG and Strategy`|
