@@ -26,9 +26,15 @@
 |61|[GTA VI &#40;PC Recomp &#45; Xbox&#41; V1&#46;0&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60839)|`2026-12-27 00:37:29`|
 |17|[DayZExternal&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60836)|`2026-12-27 00:37:29`|
 |2|[5&#46;7&#46;4&#45;0&#43;&#43;&#43;beautiful&#45;light&#43;dev&#45;ETL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60859)|`2026-12-27 07:37:27`|
+|1|[1&#46;4&#46;0&#46;49581&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60850)|`2026-12-27 14:37:31`|
+|1|[vanta](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60849)|`2026-12-27 14:37:31`|
+|1|[Crusader&#95;Bodycam&#95;v4&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60847)|`2026-12-27 14:37:31`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[EAC &#45; RIP Hardware Identifier](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790139-eac-rip-hardware-identifier.html)|`2026-12-27 14:29:00`|`ROB RUN`|
+|[Bodycam AFK bot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790040-bodycam-afk-bot.html)|`2026-12-27 14:16:00`|`Other FPS Games`|
+|[How To Fix This DEVELOPER robrun](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789763-fix-developer-robrun.html)|`2026-12-27 14:12:00`|`ROB RUN`|
 |[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-27 13:32:00`|`Call of Duty: Black Ops Cold War`|
 |[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-27 13:26:00`|`Sea of Thieves`|
 |[&#91;Steam&#93; CPM 2 Racing Trainer &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788052-steam-cpm-2-racing-trainer-external.html)|`2026-12-27 13:10:00`|`Other Games`|
