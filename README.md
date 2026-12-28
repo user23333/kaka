@@ -35,6 +35,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-29 07:36:00`|`Call of Duty: Black Ops 7`|
+|[Showcase your ESP / Visuals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/763625-showcase-esp-visuals.html)|`2026-12-29 07:34:00`|`Rust`|
+|[ROB RUN Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790279-rob-run-emulator.html)|`2026-12-29 07:30:00`|`ROB RUN`|
+|[PvE Loader &#43; Cheat Table](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/741980-pve-loader-cheat-table.html)|`2026-12-29 07:30:00`|`Escape from Tarkov`|
+|[War of rights hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790480-war-rights-hack.html)|`2026-12-29 07:16:00`|`Other FPS Games`|
+|[Frontier Companion — Red Dead Online Internal Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/784487-frontier-companion-red-dead-online-internal-menu.html)|`2026-12-29 07:12:00`|`Red Dead Redemption 2`|
+|[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2026-12-29 07:12:00`|`Other FPS Games`|
 |[NiceTrainer Ultimate &#91;BETA&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/772424-nicetrainer-ultimate-beta.html)|`2026-12-29 06:36:00`|`Payday 2`|
 |[KRAIT CS1&#46;6 External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/790210-krait-cs1-6-external.html)|`2026-12-29 06:34:00`|`CounterStrike 1.5, 1.6 and Mods`|
 |[Alt to createrthread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790473-alt-createrthread.html)|`2026-12-29 06:32:00`|`ROB RUN`|
