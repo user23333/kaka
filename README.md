@@ -35,6 +35,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Hwid ban Mw4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790443-hwid-ban-mw4.html)|`2026-12-29 04:33:00`|`Call of Duty: Black Ops 7`|
+|[Dungeon Slasher Trainer and Unlocker](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/763222-dungeon-slasher-trainer-unlocker.html)|`2026-12-29 04:32:00`|`Unity`|
+|[VeoxDMA Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/780960-veoxdma-rob-run.html)|`2026-12-29 04:30:00`|`ROB RUN`|
+|[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2026-12-29 04:24:00`|`Counter-Strike 2`|
+|[hyperhook fixed but needs a ss cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/790303-hyperhook-fixed-ss-cleaner.html)|`2026-12-29 04:22:00`|`Battlefield 4`|
+|[Eli Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787823-eli-internal.html)|`2026-12-29 04:19:00`|`Overwatch`|
 |[kernel injection method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790231-kernel-injection-method.html)|`2026-12-29 03:35:00`|`Anti-Cheat Research`|
 |[afk scripts?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790445-afk-scripts.html)|`2026-12-29 03:33:00`|`Call of Duty: Black Ops 7`|
 |[smoke removal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790222-smoke-removal.html)|`2026-12-29 03:33:00`|`Counter-Strike 2`|
