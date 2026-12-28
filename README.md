@@ -32,6 +32,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[EAC emulator ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789275-eac-emulator-robrun.html)|`2026-12-28 17:36:00`|`ROB RUN`|
+|[ROB RUN CLEANER &#40;UPDATED&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790200-rob-run-cleaner-updated.html)|`2026-12-28 17:25:00`|`ROB RUN`|
+|[Delta force black hawk down](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790297-delta-force-black-hawk.html)|`2026-12-28 16:47:00`|`Other FPS Games`|
 |[Any know who UC founder is?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/496897-uc-founder.html)|`2026-12-28 16:11:00`|`Forum General`|
 |[eac emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790294-eac-emulator-help.html)|`2026-12-28 16:05:00`|`ROB RUN`|
 |[Anti &#45; Standard Procedures 1&#46;0&#46;4 &#91;PCK mod&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788070-anti-standard-procedures-1-0-4-pck-mod.html)|`2026-12-28 15:59:00`|`Other Games`|
