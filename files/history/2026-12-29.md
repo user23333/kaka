@@ -24,9 +24,20 @@
 |1|[0 Lerp](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60889)|`2026-12-29 00:37:41`|
 |2|[StateOfDecay2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60888)|`2026-12-29 00:37:41`|
 |1|[SummitSense for PEAK 2&#46;5&#46;0 &#45; free BepInEx mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60886)|`2026-12-29 00:37:41`|
+|2|[ROB RUN LOOT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60901)|`2026-12-29 01:37:43`|
+|9|[ROB RUN SDK for Rust Language](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60900)|`2026-12-29 01:37:43`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-29 01:35:00`|`Escape from Tarkov`|
+|[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-29 01:35:00`|`Team Fortress 2`|
+|[Nexora Anticheat deobfuscated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/790203-nexora-anticheat-deobfuscated.html)|`2026-12-29 01:31:00`|`Alternative Online Mods`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-29 01:31:00`|`Other FPS Games`|
+|[ROB RUN FULL OFFSETS 28&#46;12&#46;2026 &#40;AI DUMP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790333-rob-run-offsets-28-12-2026-ai-dump.html)|`2026-12-29 01:30:00`|`ROB RUN`|
+|[eac emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790374-eac-emulator.html)|`2026-12-29 01:24:00`|`ROB RUN`|
+|[Elite Ascendant](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/elite-dangerous/771846-elite-ascendant.html)|`2026-12-29 01:21:00`|`Elite: Dangerous`|
+|[G3D Trainer v1&#46;9&#46;0 &#45; Full Auto Bot, Smart Kiting, Farm Spots, Remote Sell & ESP &#40;Ghot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790373-g3d-trainer-v1-9-0-auto-bot-smart-kiting-farm-spots-remote-sell-esp-ghot.html)|`2026-12-29 01:19:00`|`Other Games`|
+|[cargo esp filters](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790277-cargo-esp-filters.html)|`2026-12-29 01:18:00`|`ROB RUN`|
 |[fully rebuilt Source2 weapon fire timing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790342-rebuilt-source2-weapon-fire-timing.html)|`2026-12-29 00:35:00`|`Counter-Strike 2`|
 |[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-29 00:32:00`|`Apex Legends`|
 |[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-29 00:28:00`|`Other FPS Games`|
