@@ -32,6 +32,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[eac emulator help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790294-eac-emulator-help.html)|`2026-12-28 16:05:00`|`ROB RUN`|
+|[Anti &#45; Standard Procedures 1&#46;0&#46;4 &#91;PCK mod&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788070-anti-standard-procedures-1-0-4-pck-mod.html)|`2026-12-28 15:59:00`|`Other Games`|
+|[how do people load an internal on ROB RUN without getting banned?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790251-people-load-internal-rob-run-getting-banned.html)|`2026-12-28 15:58:00`|`ROB RUN`|
+|[Favorite aim assist/legitbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790292-favorite-aim-assist-legitbot.html)|`2026-12-28 15:55:00`|`Counter-Strike 2`|
+|[Injection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790219-injection.html)|`2026-12-28 15:49:00`|`Counter-Strike 2`|
 |[dropping an esp for yall tomorrow](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790291-dropping-esp-yall-tomorrow.html)|`2026-12-28 15:35:00`|`ROB RUN`|
 |[Division 2 – Aimbot, ESP, RPM, Recoil](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/742104-division-2-aimbot-esp-rpm-recoil.html)|`2026-12-28 14:53:00`|`Tom Clancy's The Division`|
 |[RF Online Next](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/757871-rf-online.html)|`2026-12-28 14:51:00`|`Other MMORPG and Strategy`|
