@@ -32,6 +32,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[LOOT REVEAL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790302-loot-reveal.html)|`2026-12-28 18:37:00`|`ROB RUN`|
+|[Source code](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/790305-source-code.html)|`2026-12-28 18:33:00`|`Grand Theft Auto V`|
+|[IL2CPP Dumper &#45; Runtime DLL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/778828-il2cpp-dumper-runtime-dll.html)|`2026-12-28 18:32:00`|`General Programming and Reversing`|
+|[Disk serials and Mac spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790304-disk-serials-mac-spoofing.html)|`2026-12-28 18:31:00`|`Anti-Cheat Research`|
+|[EFT MetadataDecrypt Gui](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/781759-eft-metadatadecrypt-gui.html)|`2026-12-28 18:29:00`|`Escape from Tarkov`|
+|[hyperhook fixed but needs a ss cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/790303-hyperhook-fixed-ss-cleaner.html)|`2026-12-28 18:27:00`|`Battlefield 4`|
 |[EAC emulator ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789275-eac-emulator-robrun.html)|`2026-12-28 17:36:00`|`ROB RUN`|
 |[ROB RUN CLEANER &#40;UPDATED&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790200-rob-run-cleaner-updated.html)|`2026-12-28 17:25:00`|`ROB RUN`|
 |[Delta force black hawk down](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790297-delta-force-black-hawk.html)|`2026-12-28 16:47:00`|`Other FPS Games`|
