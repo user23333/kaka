@@ -26,9 +26,18 @@
 |1|[SummitSense for PEAK 2&#46;5&#46;0 &#45; free BepInEx mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60886)|`2026-12-29 00:37:41`|
 |2|[ROB RUN LOOT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60901)|`2026-12-29 01:37:43`|
 |9|[ROB RUN SDK for Rust Language](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60900)|`2026-12-29 01:37:43`|
+|25|[ROB RUN FULL ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60899)|`2026-12-29 02:37:47`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[LOOT REVEAL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790302-loot-reveal.html)|`2026-12-29 02:36:00`|`ROB RUN`|
+|[Menu showcase thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/605536-menu-showcase-thread.html)|`2026-12-29 02:34:00`|`Counter-Strike 2`|
+|[Yuri&#45;Loftia &#124; Loftia Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/778135-yuri-loftia-loftia-cheats.html)|`2026-12-29 02:33:00`|`Other MMORPG and Strategy`|
+|[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-29 02:16:00`|`Call of Duty: Black Ops Cold War`|
+|[External BYOVD &#43; HWID spoofer on EAC — detected or not?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790329-external-byovd-hwid-spoofer-eac-detected.html)|`2026-12-29 02:00:00`|`ROB RUN`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2026-12-29 01:53:00`|`Escape from Tarkov`|
+|[How to run cheats?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790194-run-cheats.html)|`2026-12-29 01:53:00`|`ROB RUN`|
+|[Delta force black hawk down](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790297-delta-force-black-hawk.html)|`2026-12-29 01:51:00`|`Other FPS Games`|
 |[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-29 01:35:00`|`Escape from Tarkov`|
 |[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-29 01:35:00`|`Team Fortress 2`|
 |[Nexora Anticheat deobfuscated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/790203-nexora-anticheat-deobfuscated.html)|`2026-12-29 01:31:00`|`Alternative Online Mods`|
