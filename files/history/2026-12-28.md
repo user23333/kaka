@@ -32,9 +32,19 @@
 |2|[NENYOO &#45; GTA VI Mod Menu v2612&#46;27&#46;0229](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60868)|`2026-12-28 21:37:45`|
 |2|[PokeBonk Bot v1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60867)|`2026-12-28 21:37:45`|
 |1|[tscm&#95;grandpa&#95;v3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60866)|`2026-12-28 21:37:45`|
+|6|[kawaiikey&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60880)|`2026-12-28 22:37:23`|
+|8|[&#91;Combat Master&#93; Oxcy External Cheat &#124; ESP, V5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60878)|`2026-12-28 22:37:23`|
+|10|[Nexora Anticheat full deobfuscate](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60877)|`2026-12-28 22:37:23`|
+|19|[change MAC permanently](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60875)|`2026-12-28 22:37:23`|
+|9|[AntiInstaller&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60874)|`2026-12-28 22:37:23`|
+|4|[abyssrivals11&#46;5&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60873)|`2026-12-28 22:37:23`|
+|2|[MHW Trainer v1&#46;00](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60872)|`2026-12-28 22:37:23`|
+|6|[Nebula External CS2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60870)|`2026-12-28 22:37:23`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Aim Method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790315-aim-method.html)|`2026-12-28 22:34:00`|`ROB RUN`|
+|[Is there a way to reset my career progress so I can claim the rewards again?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/788642-reset-career-progress-claim-rewards.html)|`2026-12-28 22:15:00`|`Grand Theft Auto V`|
 |[PokéBonk Bot with Auto Play, Auto League, Custom Profiles & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787759-pok-bonk-bot-auto-play-auto-league-custom-profiles.html)|`2026-12-28 21:31:00`|`Other MMORPG and Strategy`|
 |[The Texas Chain Saw Massacre — Grandpa Feeder &#40;standalone DLL&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790147-texas-chain-massacre-grandpa-feeder-standalone-dll.html)|`2026-12-28 21:30:00`|`Other FPS Games`|
 |[Insane Spike Assistant – Region Preference Tool for Sea of Thieves](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/716496-insane-spike-assistant-region-preference-tool-sea-thieves.html)|`2026-12-28 21:29:00`|`Sea of Thieves`|
