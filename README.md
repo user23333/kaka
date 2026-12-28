@@ -30,6 +30,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Warthunder SLOP UPDATE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790254-warthunder-slop-update.html)|`2026-12-28 09:37:00`|`Other MMORPG and Strategy`|
+|[rob run inventory price and Fast reveal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790183-rob-run-inventory-price-fast-reveal.html)|`2026-12-28 09:37:00`|`ROB RUN`|
+|[Recoil Script update&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789829-recoil-script-update.html)|`2026-12-28 09:32:00`|`Rainbow Six Siege`|
+|[DeviceID Disks](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790253-deviceid-disks.html)|`2026-12-28 09:31:00`|`Anti-Cheat Research`|
+|[Showcase your ESP / Visuals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/763625-showcase-esp-visuals.html)|`2026-12-28 09:25:00`|`Rust`|
+|[WarHaX – WarDogs External Cheat &#124; ESP, Memory Aimbot, Silent Aim, Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/781940-warhax-wardogs-external-cheat-esp-memory-aimbot-silent-aim-chams.html)|`2026-12-28 09:19:00`|`Wardogs`|
 |[State of Decay 2 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790250-decay-2-internal.html)|`2026-12-28 08:59:00`|`Other Games`|
 |[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-28 08:56:00`|`Counter-Strike 2`|
 |[SummitSense for PEAK 2&#46;5&#46;0 &#45; Rage, Anti&#45;Cheat, Weather, Animation, and much more](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790249-summitsense-peak-2-5-0-rage-anti-cheat-weather-animation.html)|`2026-12-28 08:43:00`|`Other Games`|
