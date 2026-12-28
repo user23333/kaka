@@ -14,6 +14,7 @@
 |32|[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-28 01:37:36`|`rob-run`|
 |17|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-28 04:37:38`|`rob-run`|
 |33|[AMKSPOOFER &#45; Temporary HWID Spoofer & Trace Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790135-amkspoofer-temporary-hwid-spoofer-trace-cleaner.html)|`2026-12-28 06:37:47`|`rob-run`|
+|25|[EMU STUCK ON DH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789692-emu-stuck-dh.html)|`2026-12-28 10:37:38`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -30,6 +31,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[spoofing](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790006-spoofing.html)|`2026-12-28 10:34:00`|`ROB RUN`|
+|[ROB RUN 0x38DE&#46; emulator stuck at 0x0D](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790259-rob-run-0x38de-emulator-stuck-0x0d.html)|`2026-12-28 10:28:00`|`ROB RUN`|
+|[APB:GFAC Reverse Engineering — External Overlay Scoring &#40;450/200&#41;, HWID Virtualizatio](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/790258-apb-gfac-reverse-engineering-external-overlay-scoring-450-200-hwid-virtualizatio.html)|`2026-12-28 10:27:00`|`All Points Bulletin`|
+|[Run Rainbow Six Siege without anticheat &#40;R6&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789691-run-rainbow-six-siege-anticheat-r6.html)|`2026-12-28 10:16:00`|`Rainbow Six Siege`|
+|[APB GFAC anti cheat information &#43; HWID ban info](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/all-points-bulletin/788240-apb-gfac-anti-cheat-information-hwid-ban-info.html)|`2026-12-28 10:15:00`|`All Points Bulletin`|
+|[Aimbot Works on My PC but Not on Another Computer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790257-aimbot-pc-computer.html)|`2026-12-28 10:14:00`|`ROB RUN`|
+|[Hunt Showdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/350352-hunt-showdown.html)|`2026-12-28 10:07:00`|`Other FPS Games`|
 |[Warthunder SLOP UPDATE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790254-warthunder-slop-update.html)|`2026-12-28 09:37:00`|`Other MMORPG and Strategy`|
 |[rob run inventory price and Fast reveal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790183-rob-run-inventory-price-fast-reveal.html)|`2026-12-28 09:37:00`|`ROB RUN`|
 |[Recoil Script update&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789829-recoil-script-update.html)|`2026-12-28 09:32:00`|`Rainbow Six Siege`|
