@@ -32,6 +32,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[cargo esp filters](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790277-cargo-esp-filters.html)|`2026-12-28 13:31:00`|`ROB RUN`|
+|[&#91;Steam&#93; CPM 2 Racing Trainer &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788052-steam-cpm-2-racing-trainer-external.html)|`2026-12-28 13:31:00`|`Other Games`|
+|[Chivalry 2 external &#43; source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787878-chivalry-2-external-source.html)|`2026-12-28 13:21:00`|`Other Games`|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-28 13:13:00`|`Other Games`|
+|[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-28 13:07:00`|`Other FPS Games`|
+|[Rob Run Eac emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/781327-rob-run-eac-emulator.html)|`2026-12-28 12:59:00`|`ROB RUN`|
+|[R6 DMA ESP AIMBOT Skeleton RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789670-r6-dma-esp-aimbot-skeleton-radar.html)|`2026-12-28 12:58:00`|`Rainbow Six Siege`|
 |[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2026-12-28 12:32:00`|`THE FINALS`|
 |[Strange Kill/Point incrementor Server Plugin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/790271-strange-kill-incrementor-server-plugin.html)|`2026-12-28 12:27:00`|`Team Fortress 2`|
 |[rob run delayed ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790270-rob-run-delayed-ban.html)|`2026-12-28 12:21:00`|`ROB RUN`|
