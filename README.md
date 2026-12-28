@@ -35,6 +35,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Need Captcha help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790020-captcha-help.html)|`2026-12-29 05:37:00`|`Other MMORPG and Strategy`|
+|[INT OR EXT FOR RUST¿?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790464-int-ext-rust.html)|`2026-12-29 05:32:00`|`Rust`|
+|[Aim Method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790315-aim-method.html)|`2026-12-29 05:20:00`|`ROB RUN`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-29 05:20:00`|`Rust`|
+|[game mobile online to offline](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789690-game-mobile-online-offline.html)|`2026-12-29 05:17:00`|`Other FPS Games`|
+|[R6 DMA ESP AIMBOT Skeleton RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789670-r6-dma-esp-aimbot-skeleton-radar.html)|`2026-12-29 05:08:00`|`Rainbow Six Siege`|
+|[What does Warframe server&#45;side AC ban for?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790001-warframe-server-ac-ban.html)|`2026-12-29 04:59:00`|`Other FPS Games`|
 |[Hwid ban Mw4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790443-hwid-ban-mw4.html)|`2026-12-29 04:33:00`|`Call of Duty: Black Ops 7`|
 |[Dungeon Slasher Trainer and Unlocker](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/763222-dungeon-slasher-trainer-unlocker.html)|`2026-12-29 04:32:00`|`Unity`|
 |[VeoxDMA Rob Run](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/780960-veoxdma-rob-run.html)|`2026-12-29 04:30:00`|`ROB RUN`|
