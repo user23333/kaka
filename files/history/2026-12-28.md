@@ -30,6 +30,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[DayZ Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/104269-dayz-reversal-structs-offsets.html)|`2026-12-28 08:32:00`|`DayZ SA`|
+|[TD2 Xuro, Read and Write External&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/784311-td2-xuro-read-write-external.html)|`2026-12-28 08:31:00`|`Tom Clancy's The Division`|
+|[Fo 76 menu Src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/746449-fo-76-menu-src.html)|`2026-12-28 08:28:00`|`Other FPS Games`|
+|[Rob Run Dumper &#91;SOURCE&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790248-rob-run-dumper-source.html)|`2026-12-28 08:26:00`|`ROB RUN`|
+|[Hello&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/790161-hello.html)|`2026-12-28 08:19:00`|`Introductions`|
+|[custom model](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790247-custom-model.html)|`2026-12-28 08:18:00`|`ROB RUN`|
+|[Rob Run Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787577-rob-run-internal-source.html)|`2026-12-28 08:17:00`|`ROB RUN`|
+|[Age of Empires II Definitive Edition &#40;Desync&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789885-age-empires-ii-definitive-edition-desync.html)|`2026-12-28 08:15:00`|`Other Games`|
 |[silent aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790232-silent-aim.html)|`2026-12-28 07:32:00`|`ROB RUN`|
 |[updated offsets for internal and external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789852-updated-offsets-internal-external.html)|`2026-12-28 07:21:00`|`ROB RUN`|
 |[INCURSION RED RIVER Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784712-incursion-red-river-internal.html)|`2026-12-28 07:12:00`|`Other FPS Games`|
