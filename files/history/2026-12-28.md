@@ -32,6 +32,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2026-12-28 12:32:00`|`THE FINALS`|
+|[Strange Kill/Point incrementor Server Plugin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/790271-strange-kill-incrementor-server-plugin.html)|`2026-12-28 12:27:00`|`Team Fortress 2`|
+|[rob run delayed ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790270-rob-run-delayed-ban.html)|`2026-12-28 12:21:00`|`ROB RUN`|
+|[Day of Dragons ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/forum-general/788627-day-dragons-esp.html)|`2026-12-28 12:17:00`|`Forum General`|
+|[how can I pull my live player model from the game for a perfect ESP preview in my men](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789293-pull-live-player-model-game-perfect-esp-preview.html)|`2026-12-28 12:15:00`|`DayZ SA`|
+|[PGA 2K25 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/766592-pga-2k25-internal.html)|`2026-12-28 12:13:00`|`Other Games`|
+|[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-28 12:10:00`|`ROB RUN`|
 |[Beautiful Light Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790026-beautiful-light-reversal-structs-offsets.html)|`2026-12-28 11:36:00`|`Other FPS Games`|
 |[AION 2 — External ESP & Gathering](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777963-aion-2-external-esp-gathering.html)|`2026-12-28 11:25:00`|`Other MMORPG and Strategy`|
 |[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-28 11:11:00`|`ROB RUN`|
