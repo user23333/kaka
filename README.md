@@ -27,9 +27,24 @@
 |2|[ROB RUN LOOT](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60901)|`2026-12-29 01:37:43`|
 |9|[ROB RUN SDK for Rust Language](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60900)|`2026-12-29 01:37:43`|
 |25|[ROB RUN FULL ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60899)|`2026-12-29 02:37:47`|
+|3|[Simple Launcher for EgonsExternalBase](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60907)|`2026-12-29 03:37:29`|
+|1|[G3D&#95;Trainer&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60904)|`2026-12-29 03:37:29`|
+|7|[Mod menu release v&#46;6 5](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60903)|`2026-12-29 03:37:29`|
+|1|[Dungeon Slasher Mod updated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60902)|`2026-12-29 03:37:29`|
+|1|[Bugtopia Launcher v3&#46;6&#46;8](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60898)|`2026-12-29 03:37:29`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[kernel injection method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790231-kernel-injection-method.html)|`2026-12-29 03:35:00`|`Anti-Cheat Research`|
+|[afk scripts?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790445-afk-scripts.html)|`2026-12-29 03:33:00`|`Call of Duty: Black Ops 7`|
+|[smoke removal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790222-smoke-removal.html)|`2026-12-29 03:33:00`|`Counter-Strike 2`|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-29 03:33:00`|`Other Games`|
+|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-29 03:30:00`|`ROB RUN`|
+|[glitter&shine &#45; yet another metadata dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/763560-glitter-shine-metadata-dumper.html)|`2026-12-29 03:29:00`|`Escape from Tarkov`|
+|[What serials need to change?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790160-serials-change.html)|`2026-12-29 03:29:00`|`Rust`|
+|[Rapid Fire able to Crash Servers L4D2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789383-rapid-fire-able-crash-servers-l4d2.html)|`2026-12-29 03:29:00`|`Other FPS Games`|
+|[DayZ External — ESP, Aimbot, Minimap, Waypoints, Loot Filter & Trap Detector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789849-dayz-external-esp-aimbot-minimap-waypoints-loot-filter-trap-detector.html)|`2026-12-29 03:26:00`|`DayZ SA`|
+|[State of Decay 2 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790250-decay-2-internal.html)|`2026-12-29 03:25:00`|`Other Games`|
 |[WarHaX – WarDogs External Cheat &#124; ESP, Memory Aimbot, Silent Aim, Chams](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/781940-warhax-wardogs-external-cheat-esp-memory-aimbot-silent-aim-chams.html)|`2026-12-29 02:56:00`|`Wardogs`|
 |[Need help with auto blockhit feature in minecraft ver&#46; 1&#46;8](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/minecraft/790439-help-auto-blockhit-feature-minecraft-ver-1-8-a.html)|`2026-12-29 02:54:00`|`Minecraft`|
 |[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-29 02:53:00`|`Counter-Strike 2 Releases`|
