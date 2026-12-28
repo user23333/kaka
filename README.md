@@ -32,6 +32,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Modded/Override Class DayZ Executor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789994-modded-override-class-dayz-executor.html)|`2026-12-28 14:27:00`|`DayZ SA`|
+|[update on the 24 hour ban?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790252-update-24-hour-ban.html)|`2026-12-28 14:20:00`|`ROB RUN`|
+|[CRYPTECT dump CB&#46;cbm PointBlank](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790281-cryptect-dump-cb-cbm-pointblank.html)|`2026-12-28 14:14:00`|`Anti-Cheat Research`|
+|[Rob Run Decrpytion Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790280-rob-run-decrpytion-dumper.html)|`2026-12-28 14:10:00`|`ROB RUN`|
+|[ROB RUN Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790279-rob-run-emulator.html)|`2026-12-28 14:07:00`|`ROB RUN`|
+|[Discord Phoenix Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787225-discord-phoenix-overlay.html)|`2026-12-28 14:05:00`|`Anti-Cheat Research`|
 |[cargo esp filters](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790277-cargo-esp-filters.html)|`2026-12-28 13:31:00`|`ROB RUN`|
 |[&#91;Steam&#93; CPM 2 Racing Trainer &#91;External&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788052-steam-cpm-2-racing-trainer-external.html)|`2026-12-28 13:31:00`|`Other Games`|
 |[Chivalry 2 external &#43; source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787878-chivalry-2-external-source.html)|`2026-12-28 13:21:00`|`Other Games`|
