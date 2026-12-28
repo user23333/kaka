@@ -29,9 +29,17 @@
 |53|[&#91;Combat Master&#93; Oxcy External Cheat &#124; ESP, V4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60857)|`2026-12-28 00:10:51`|
 |19|[SilverPalaceMod&#95;Releasev2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60856)|`2026-12-28 00:10:51`|
 |18|[displayer helper 1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60855)|`2026-12-28 00:10:51`|
+|2|[NENYOO &#45; GTA VI Mod Menu v2612&#46;27&#46;0229](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60868)|`2026-12-28 21:37:45`|
+|2|[PokeBonk Bot v1&#46;2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60867)|`2026-12-28 21:37:45`|
+|1|[tscm&#95;grandpa&#95;v3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60866)|`2026-12-28 21:37:45`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[PokéBonk Bot with Auto Play, Auto League, Custom Profiles & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787759-pok-bonk-bot-auto-play-auto-league-custom-profiles.html)|`2026-12-28 21:31:00`|`Other MMORPG and Strategy`|
+|[The Texas Chain Saw Massacre — Grandpa Feeder &#40;standalone DLL&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790147-texas-chain-massacre-grandpa-feeder-standalone-dll.html)|`2026-12-28 21:30:00`|`Other FPS Games`|
+|[Insane Spike Assistant – Region Preference Tool for Sea of Thieves](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/716496-insane-spike-assistant-region-preference-tool-sea-thieves.html)|`2026-12-28 21:29:00`|`Sea of Thieves`|
+|[Put benny's wheels in personal vehicle](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/376369-bennys-wheels-personal-vehicle.html)|`2026-12-28 21:27:00`|`Grand Theft Auto V`|
+|[rwnd identifiers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790310-rwnd-identifiers.html)|`2026-12-28 21:10:00`|`Rainbow Six Siege`|
 |[Natural Selection 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/780729-natural-selection-2-a.html)|`2026-12-28 20:32:00`|`Other Games`|
 |[fungun history](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/783612-fungun-history.html)|`2026-12-28 20:18:00`|`CounterStrike 1.5, 1.6 and Mods`|
 |[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2026-12-28 19:37:00`|`ROB RUN`|
