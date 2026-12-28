@@ -43,6 +43,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Warframe internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789688-warframe-internal.html)|`2026-12-28 23:34:00`|`Other FPS Games`|
+|[NDIS&#45;Miniport&#45;Block](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790324-ndis-miniport-block.html)|`2026-12-28 23:25:00`|`ROB RUN`|
+|[fully rebuilt Source2 enemy rules](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790301-rebuilt-source2-enemy-rules.html)|`2026-12-28 23:14:00`|`Counter-Strike 2`|
 |[Aim Method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790315-aim-method.html)|`2026-12-28 22:34:00`|`ROB RUN`|
 |[Is there a way to reset my career progress so I can claim the rewards again?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/788642-reset-career-progress-claim-rewards.html)|`2026-12-28 22:15:00`|`Grand Theft Auto V`|
 |[PokéBonk Bot with Auto Play, Auto League, Custom Profiles & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/787759-pok-bonk-bot-auto-play-auto-league-custom-profiles.html)|`2026-12-28 21:31:00`|`Other MMORPG and Strategy`|
