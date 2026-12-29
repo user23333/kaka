@@ -35,6 +35,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Apex external DMA under Javelin — reading bones behind the rotating shadow CR3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788417-apex-external-dma-javelin-reading-bones-rotating-shadow-cr3.html)|`2026-12-29 09:16:00`|`Apex Legends`|
+|[ULTIMATE ROB RUN SPOOFING GUIDE &#40;27 Dec&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790158-ultimate-rob-run-spoofing-guide-27-dec.html)|`2026-12-29 09:14:00`|`ROB RUN`|
+|[Delta Force:Hawk Ops Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/653290-delta-force-hawk-ops-reversal-structs-offsets.html)|`2026-12-29 09:14:00`|`Other FPS Games`|
+|[Silver Palace Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789607-silver-palace-cheat.html)|`2026-12-29 09:12:00`|`Other MMORPG and Strategy`|
+|[EAC emulator ROBRUN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789275-eac-emulator-robrun.html)|`2026-12-29 09:06:00`|`ROB RUN`|
 |[TPM attestation bypass EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790491-tpm-attestation-bypass-eac.html)|`2026-12-29 08:26:00`|`Anti-Cheat Research`|
 |[pulzar&#45;hypervisor&#45;next &#124; a featureful type&#45;1 hypervisor for AMD](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/784645-pulzar-hypervisor-featureful-type-1-hypervisor-amd.html)|`2026-12-29 08:25:00`|`Anti-Cheat Research`|
 |[&#91;Release&#93; Soul's Remnant QoL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790490-release-souls-remnant-qol.html)|`2026-12-29 08:19:00`|`Other MMORPG and Strategy`|
