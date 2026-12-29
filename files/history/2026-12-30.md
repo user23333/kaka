@@ -11,6 +11,7 @@
 |20|[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-30 00:37:40`|`rob-run`|
 |39|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-30 00:37:40`|`rob-run`|
 |39|[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-30 00:37:40`|`rob-run`|
+|86|[TarkovAddons Evolved &#40;continuation of TarkovAddonsReloaded&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790529-tarkovaddons-evolved-continuation-tarkovaddonsreloaded.html)|`2026-12-30 07:37:28`|`escape-from-tarkov`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[AI for vibecodding](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/780509-ai-vibecodding.html)|`2026-12-30 07:35:00`|`Deadlock`|
+|[L4D2 Rijin compiled](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784579-l4d2-rijin-compiled.html)|`2026-12-30 07:33:00`|`Other FPS Games`|
+|[Rijin CSS Standalone DLL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/790663-rijin-css-standalone-dll.html)|`2026-12-30 07:31:00`|`CounterStrike Source`|
+|[Own tickets own heartbeats clients still zero](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/784210-own-tickets-own-heartbeats-clients-zero.html)|`2026-12-30 07:31:00`|`Alternative Online Mods`|
+|[Enki Injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/programming-for-beginners/772982-enki-injector.html)|`2026-12-30 07:25:00`|`Programming for Beginners`|
 |[Rexion Trainer v1&#46;0 &#45; Modular PAYDAY 2 trainer &#40;SuperBLT&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/790468-rexion-trainer-v1-0-modular-payday-2-trainer-superblt.html)|`2026-12-30 06:36:00`|`Payday 2`|
 |[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-30 06:30:00`|`Deadlock`|
 |[Albion Online — Complete writeup: Entity system, Radar/ESP, cooldown tracking & more](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/766474-albion-online-complete-writeup-entity-system-radar-esp-cooldown-tracking.html)|`2026-12-30 06:27:00`|`Other Games`|
