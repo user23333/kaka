@@ -38,6 +38,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[IL2CPP Dumper &#45; Runtime DLL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/778828-il2cpp-dumper-runtime-dll.html)|`2026-12-29 16:37:00`|`General Programming and Reversing`|
+|[TarkovAddons Evolved &#40;continuation of TarkovAddonsReloaded&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790529-tarkovaddons-evolved-continuation-tarkovaddonsreloaded.html)|`2026-12-29 16:31:00`|`Escape from Tarkov`|
+|[fully rebuilt Source2 bullet trace clip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790531-rebuilt-source2-bullet-trace-clip.html)|`2026-12-29 16:31:00`|`Counter-Strike 2`|
+|[Combat Master Unlock All](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/772266-combat-master-unlock.html)|`2026-12-29 16:18:00`|`Combat Master`|
+|[Chivalry 2 external &#43; source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/787878-chivalry-2-external-source.html)|`2026-12-29 16:09:00`|`Other Games`|
 |[ARC Raiders Maps, Models, Audio & Textures Exporter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/779042-arc-raiders-maps-models-audio-textures-exporter.html)|`2026-12-29 15:29:00`|`ARC Raiders`|
 |[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2026-12-29 15:18:00`|`ROB RUN`|
 |[External GC Classic Hack &#45; AUTO KILL/One Hit/HP,MP/Monster VAC/STATUS SS/Item Hack/&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788543-external-gc-classic-hack-auto-kill-hit-hp-mp-monster-vac-status-ss-item-hack.html)|`2026-12-29 15:08:00`|`Other MMORPG and Strategy`|
