@@ -38,6 +38,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[TD2 Xuro, Read and Write External&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/784311-td2-xuro-read-write-external.html)|`2026-12-29 18:37:00`|`Tom Clancy's The Division`|
+|[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2026-12-29 18:33:00`|`THE FINALS`|
+|[unlocking cursor reliably](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790543-unlocking-cursor-reliably.html)|`2026-12-29 18:30:00`|`Counter-Strike 2`|
+|[&#91;WIP&#93; Multi&#45;COD GSC Injector &#40;Steam&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-advanced-warfare/787224-wip-multi-cod-gsc-injector-steam.html)|`2026-12-29 18:29:00`|`Call of Duty: Advanced Warfare`|
+|[Rust &#45; EAC &#45; BYOVD Vulnerable Drivers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/780625-rust-eac-byovd-vulnerable-drivers.html)|`2026-12-29 18:26:00`|`Rust`|
+|[Put benny's wheels in personal vehicle](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/376369-bennys-wheels-personal-vehicle.html)|`2026-12-29 18:24:00`|`Grand Theft Auto V`|
 |[Discord Phoenix Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787225-discord-phoenix-overlay.html)|`2026-12-29 17:33:00`|`Anti-Cheat Research`|
 |[Cheats Maked By Claude AI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/780175-cheats-maked-claude-ai.html)|`2026-12-29 17:32:00`|`Off Topic`|
 |[vulnerable driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788347-vulnerable-driver.html)|`2026-12-29 17:32:00`|`Anti-Cheat Research`|
