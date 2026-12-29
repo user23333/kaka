@@ -48,6 +48,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[HWID SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790551-hwid-spoof.html)|`2026-12-29 19:37:00`|`ROB RUN`|
+|[fully rebuilt Source2 weapon data](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790550-rebuilt-source2-weapon-data.html)|`2026-12-29 19:27:00`|`Counter-Strike 2`|
+|[Reliable skeleton/bone ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790311-reliable-skeleton-bone-esp.html)|`2026-12-29 19:25:00`|`Apex Legends`|
+|[If you're looking for simple hacks, just use Amalgam&#46; Only come here for quality hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/784883-youre-looking-simple-hacks-amalgam-quality-hack.html)|`2026-12-29 19:21:00`|`Team Fortress 2`|
+|[X64 Injectors](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/642255-x64-injectors.html)|`2026-12-29 19:20:00`|`Team Fortress 2`|
 |[obfuscation](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/789611-obfuscation.html)|`2026-12-29 18:56:00`|`General Programming and Reversing`|
 |[Hogwarts Legacy Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/729701-hogwarts-legacy-internal.html)|`2026-12-29 18:51:00`|`Other Single Player Games`|
 |[Battle Teams 2 Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788791-battle-teams-2-internal-cheat.html)|`2026-12-29 18:50:00`|`Other FPS Games`|
