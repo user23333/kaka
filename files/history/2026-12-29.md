@@ -35,6 +35,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[DMA ESP, but it's very delayed&#46; Why? Please help&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789759-dma-esp-delayed-please-help.html)|`2026-12-29 13:36:00`|`Anti-Cheat Research`|
+|[Kuboom internal Esp , AimBot & Silent Aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/790514-kuboom-internal-esp-aimbot-silent-aim.html)|`2026-12-29 13:31:00`|`Off Topic`|
+|[General Reversal Of RWND AC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787616-reversal-rwnd-ac.html)|`2026-12-29 13:29:00`|`Rainbow Six Siege`|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2026-12-29 13:26:00`|`Marvel Rivals`|
+|[&#91;VOTE&#93; January 2027 Member of the Month](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/member-of-the-month/790239-vote-january-2027-month.html)|`2026-12-29 13:24:00`|`Member of the Month`|
 |[Instant ban when killing at exit/bridge &#40;exit camping&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790506-instant-ban-killing-exit-bridge-exit-camping.html)|`2026-12-29 12:36:00`|`ROB RUN`|
 |[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-29 12:35:00`|`ROB RUN`|
 |[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-29 12:23:00`|`Rainbow Six Siege`|
