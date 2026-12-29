@@ -35,6 +35,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Escape the Backrooms Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/779768-escape-backrooms-internal.html)|`2026-12-29 14:30:00`|`Other FPS Games`|
+|[Wardogs &#45; Weather System Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/790517-wardogs-weather-system-offsets.html)|`2026-12-29 14:20:00`|`Wardogs`|
+|[Yuri&#45;TaskBarHero &#124; Task Bar Hero Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788227-yuri-taskbarhero-task-bar-hero-cheats.html)|`2026-12-29 14:18:00`|`Other MMORPG and Strategy`|
+|[ai cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/789864-ai-cheat.html)|`2026-12-29 14:04:00`|`Introductions`|
+|[Yo guys, someone know how to sign a driver?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788733-yo-guys-sign-driver.html)|`2026-12-29 13:54:00`|`Anti-Cheat Research`|
 |[DMA ESP, but it's very delayed&#46; Why? Please help&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789759-dma-esp-delayed-please-help.html)|`2026-12-29 13:36:00`|`Anti-Cheat Research`|
 |[Kuboom internal Esp , AimBot & Silent Aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/790514-kuboom-internal-esp-aimbot-silent-aim.html)|`2026-12-29 13:31:00`|`Off Topic`|
 |[General Reversal Of RWND AC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/787616-reversal-rwnd-ac.html)|`2026-12-29 13:29:00`|`Rainbow Six Siege`|
