@@ -35,6 +35,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Instant ban when killing at exit/bridge &#40;exit camping&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790506-instant-ban-killing-exit-bridge-exit-camping.html)|`2026-12-29 12:36:00`|`ROB RUN`|
+|[ROB RUN Spoofer &#40;Vesper &#45; REWORK of nyxoria&#41; — HWID rotation &#43; deep trace cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788155-rob-run-spoofer-vesper-rework-nyxoria-hwid-rotation-deep-trace-cleaner.html)|`2026-12-29 12:35:00`|`ROB RUN`|
+|[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-29 12:23:00`|`Rainbow Six Siege`|
+|[please if u can help me](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/789728-please-help.html)|`2026-12-29 12:03:00`|`Introductions`|
+|[roblox external cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790505-roblox-external-cheat.html)|`2026-12-29 12:01:00`|`Roblox`|
+|[Pixel gun 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790504-pixel-gun-2-a.html)|`2026-12-29 11:59:00`|`Other FPS Games`|
 |[Beautiful Light Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790026-beautiful-light-reversal-structs-offsets.html)|`2026-12-29 11:14:00`|`Other FPS Games`|
 |[Bullet Force External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/781220-bullet-force-external.html)|`2026-12-29 11:13:00`|`Other Games`|
 |[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-29 11:12:00`|`ROB RUN`|
