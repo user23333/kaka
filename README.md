@@ -52,6 +52,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Veox Roblox DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/789300-veox-roblox-dma.html)|`2026-12-29 23:35:00`|`Roblox`|
+|[Rexion Trainer v1&#46;0 &#45; Modular PAYDAY 2 trainer &#40;SuperBLT&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/790468-rexion-trainer-v1-0-modular-payday-2-trainer-superblt.html)|`2026-12-29 23:26:00`|`Payday 2`|
+|[Battle Teams 2 Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788791-battle-teams-2-internal-cheat.html)|`2026-12-29 23:20:00`|`Other FPS Games`|
 |[Clean way to capture K&#95;gcm from a live EOS EAC &#40;EasyAntiCheat&#95;EOS&#46;sys&#41; session?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788006-clean-capture-k_gcm-live-eos-eac-easyanticheat_eos-sys-session.html)|`2026-12-29 22:20:00`|`ROB RUN`|
 |[Rob Run Dumper &#91;SOURCE&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790248-rob-run-dumper-source.html)|`2026-12-29 21:34:00`|`ROB RUN`|
 |[devmp &#45; VMProtect devirtualizer, gives you native x64 code back](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790540-devmp-vmprotect-devirtualizer-native-x64-code.html)|`2026-12-29 21:34:00`|`Anti-Cheat Research`|
