@@ -35,6 +35,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-29 10:20:00`|`Overwatch`|
+|[How can I quickly obtain the correct shadow root? The full memory scan takes a very l](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790501-quickly-obtain-correct-shadow-root-memory-scan-takes.html)|`2026-12-29 10:18:00`|`Apex Legends`|
+|[Any recoil scripts?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790499-recoil-scripts.html)|`2026-12-29 10:06:00`|`Rainbow Six Siege`|
+|[DDL Sigs MW4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790498-ddl-sigs-mw4.html)|`2026-12-29 10:04:00`|`Call of Duty: Black Ops 7`|
+|[silent aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790232-silent-aim.html)|`2026-12-29 10:01:00`|`ROB RUN`|
 |[Apex external DMA under Javelin — reading bones behind the rotating shadow CR3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/788417-apex-external-dma-javelin-reading-bones-rotating-shadow-cr3.html)|`2026-12-29 09:16:00`|`Apex Legends`|
 |[ULTIMATE ROB RUN SPOOFING GUIDE &#40;27 Dec&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790158-ultimate-rob-run-spoofing-guide-27-dec.html)|`2026-12-29 09:14:00`|`ROB RUN`|
 |[Delta Force:Hawk Ops Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/653290-delta-force-hawk-ops-reversal-structs-offsets.html)|`2026-12-29 09:14:00`|`Other FPS Games`|
