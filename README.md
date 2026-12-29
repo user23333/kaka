@@ -45,9 +45,18 @@
 |1|[HogwartsLegacySteam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60920)|`2026-12-29 18:57:49`|
 |1|[Mod menu release v&#46;6&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60919)|`2026-12-29 18:57:49`|
 |3|[roblox external source code](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60918)|`2026-12-29 18:57:49`|
+|1|[ArcaneCore&#45;1&#46;20&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60931)|`2026-12-29 20:37:50`|
+|1|[BambiOverlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60930)|`2026-12-29 20:37:50`|
+|7|[devmp &#45; VMProtect devirtualizer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60929)|`2026-12-29 20:37:50`|
+|1|[HwidSpoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60928)|`2026-12-29 20:37:50`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Fo 76 menu Src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/746449-fo-76-menu-src.html)|`2026-12-29 20:36:00`|`Other FPS Games`|
+|[Deadlock External Source &#40;updated&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/776484-deadlock-external-source-updated.html)|`2026-12-29 20:36:00`|`Deadlock`|
+|[Favorite aim assist/legitbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790292-favorite-aim-assist-legitbot.html)|`2026-12-29 20:33:00`|`Counter-Strike 2`|
+|["Did We Get HWID Banned After Showcasing Our Cheat in a Public Video?"](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790560-hwid-banned-showcasing-cheat-public-video.html)|`2026-12-29 20:31:00`|`ROB RUN`|
+|[RobRun 12/29 Verified Offsets, Pointers & Sigs &#45; Build 27754565&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790559-robrun-12-29-verified-offsets-pointers-sigs-build-27754565-a.html)|`2026-12-29 20:17:00`|`ROB RUN`|
 |[HWID SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790551-hwid-spoof.html)|`2026-12-29 19:37:00`|`ROB RUN`|
 |[fully rebuilt Source2 weapon data](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790550-rebuilt-source2-weapon-data.html)|`2026-12-29 19:27:00`|`Counter-Strike 2`|
 |[Reliable skeleton/bone ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790311-reliable-skeleton-bone-esp.html)|`2026-12-29 19:25:00`|`Apex Legends`|
