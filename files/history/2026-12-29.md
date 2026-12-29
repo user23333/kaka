@@ -52,6 +52,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run Dumper &#91;SOURCE&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790248-rob-run-dumper-source.html)|`2026-12-29 21:34:00`|`ROB RUN`|
+|[devmp &#45; VMProtect devirtualizer, gives you native x64 code back](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790540-devmp-vmprotect-devirtualizer-native-x64-code.html)|`2026-12-29 21:34:00`|`Anti-Cheat Research`|
+|[Aimbot Works on My PC but Not on Another Computer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790257-aimbot-pc-computer.html)|`2026-12-29 21:32:00`|`ROB RUN`|
+|[ImGui DX11 Overlay Lagging Fix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790528-imgui-dx11-overlay-lagging-fix.html)|`2026-12-29 21:31:00`|`Counter-Strike 2`|
+|[INCURSION RED RIVER Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784712-incursion-red-river-internal.html)|`2026-12-29 21:29:00`|`Other FPS Games`|
+|[Dead by Daylight Internal Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788220-dead-daylight-internal-tool.html)|`2026-12-29 21:24:00`|`Other FPS Games`|
+|[signatures?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/790565-signatures.html)|`2026-12-29 21:24:00`|`DayZ SA`|
 |[Fo 76 menu Src](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/746449-fo-76-menu-src.html)|`2026-12-29 20:36:00`|`Other FPS Games`|
 |[Deadlock External Source &#40;updated&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/776484-deadlock-external-source-updated.html)|`2026-12-29 20:36:00`|`Deadlock`|
 |[Favorite aim assist/legitbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790292-favorite-aim-assist-legitbot.html)|`2026-12-29 20:33:00`|`Counter-Strike 2`|
