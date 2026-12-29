@@ -35,6 +35,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Beautiful Light Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790026-beautiful-light-reversal-structs-offsets.html)|`2026-12-29 11:14:00`|`Other FPS Games`|
+|[Bullet Force External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/781220-bullet-force-external.html)|`2026-12-29 11:13:00`|`Other Games`|
+|[SW3YX ROBRUN SOURCE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789459-sw3yx-robrun-source.html)|`2026-12-29 11:12:00`|`ROB RUN`|
+|[CRYPTECT dump CB&#46;cbm PointBlank](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790281-cryptect-dump-cb-cbm-pointblank.html)|`2026-12-29 11:11:00`|`Anti-Cheat Research`|
+|[24H Ban Still Not Fixed?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789888-24h-ban-fixed.html)|`2026-12-29 10:54:00`|`ROB RUN`|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-29 10:51:00`|`Other FPS Games`|
 |[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-29 10:20:00`|`Overwatch`|
 |[How can I quickly obtain the correct shadow root? The full memory scan takes a very l](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790501-quickly-obtain-correct-shadow-root-memory-scan-takes.html)|`2026-12-29 10:18:00`|`Apex Legends`|
 |[Any recoil scripts?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790499-recoil-scripts.html)|`2026-12-29 10:06:00`|`Rainbow Six Siege`|
