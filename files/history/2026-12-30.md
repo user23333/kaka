@@ -27,6 +27,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[updated offsets for internal and external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790623-updated-offsets-internal-external.html)|`2026-12-30 02:36:00`|`ROB RUN`|
+|[RestedEXP Forever Free 1&#45;60](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/781352-restedexp-forever-free-1-60-a.html)|`2026-12-30 02:36:00`|`World of Warcraft`|
+|[Essentials Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/787472-essentials-internal.html)|`2026-12-30 02:36:00`|`Counter-Strike 2`|
+|[Modded/Override Class DayZ Executor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789994-modded-override-class-dayz-executor.html)|`2026-12-30 02:35:00`|`DayZ SA`|
+|[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2026-12-30 02:32:00`|`THE FINALS`|
+|[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2026-12-30 02:30:00`|`Counter-Strike 2`|
 |[Hwid ban Mw4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790443-hwid-ban-mw4.html)|`2026-12-30 01:35:00`|`Call of Duty: Black Ops 7`|
 |[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-30 01:20:00`|`Rust`|
 |[Revolution Idle Anti Cheat Bypass/Freeshop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/711124-revolution-idle-anti-cheat-bypass-freeshop.html)|`2026-12-30 01:16:00`|`Other Games`|
