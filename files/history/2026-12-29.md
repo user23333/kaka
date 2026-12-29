@@ -35,9 +35,23 @@
 |2|[GLauncher&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60910)|`2026-12-29 15:37:46`|
 |7|[ROB RUN SDK for Rust Language &#40;Updated&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60909)|`2026-12-29 15:37:46`|
 |1|[Super Ultra GC Hack V1&#46;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60908)|`2026-12-29 15:37:46`|
+|4|[1&#46;4&#46;0&#46;49629&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60927)|`2026-12-29 18:57:49`|
+|18|[TarkovAddonsEvolved&#95;v1&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60926)|`2026-12-29 18:57:49`|
+|1|[Delta Glow Range Damage](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60925)|`2026-12-29 18:57:49`|
+|1|[HogwartsLegacyEpicGames](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60924)|`2026-12-29 18:57:49`|
+|1|[Battle Teams 2 Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60923)|`2026-12-29 18:57:49`|
+|1|[Kuboom ESP , Aimbot & Silent Aim ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60922)|`2026-12-29 18:57:49`|
+|1|[StateOfDecay2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60921)|`2026-12-29 18:57:49`|
+|1|[HogwartsLegacySteam](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60920)|`2026-12-29 18:57:49`|
+|1|[Mod menu release v&#46;6&#46;6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60919)|`2026-12-29 18:57:49`|
+|3|[roblox external source code](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60918)|`2026-12-29 18:57:49`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[obfuscation](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/789611-obfuscation.html)|`2026-12-29 18:56:00`|`General Programming and Reversing`|
+|[Hogwarts Legacy Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/729701-hogwarts-legacy-internal.html)|`2026-12-29 18:51:00`|`Other Single Player Games`|
+|[Battle Teams 2 Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/788791-battle-teams-2-internal-cheat.html)|`2026-12-29 18:50:00`|`Other FPS Games`|
+|[THEMIDA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788496-themida.html)|`2026-12-29 18:49:00`|`Anti-Cheat Research`|
 |[TD2 Xuro, Read and Write External&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/784311-td2-xuro-read-write-external.html)|`2026-12-29 18:37:00`|`Tom Clancy's The Division`|
 |[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2026-12-29 18:33:00`|`THE FINALS`|
 |[unlocking cursor reliably](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790543-unlocking-cursor-reliably.html)|`2026-12-29 18:30:00`|`Counter-Strike 2`|
