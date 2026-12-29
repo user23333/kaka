@@ -38,6 +38,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Discord Phoenix Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/787225-discord-phoenix-overlay.html)|`2026-12-29 17:33:00`|`Anti-Cheat Research`|
+|[Cheats Maked By Claude AI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/780175-cheats-maked-claude-ai.html)|`2026-12-29 17:32:00`|`Off Topic`|
+|[vulnerable driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788347-vulnerable-driver.html)|`2026-12-29 17:32:00`|`Anti-Cheat Research`|
+|[EFT AC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788256-eft-ac.html)|`2026-12-29 17:31:00`|`Escape from Tarkov`|
+|[How To Create Growtopia Internal Cheat?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790177-create-growtopia-internal-cheat.html)|`2026-12-29 17:10:00`|`Other Games`|
 |[IL2CPP Dumper &#45; Runtime DLL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/778828-il2cpp-dumper-runtime-dll.html)|`2026-12-29 16:37:00`|`General Programming and Reversing`|
 |[TarkovAddons Evolved &#40;continuation of TarkovAddonsReloaded&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790529-tarkovaddons-evolved-continuation-tarkovaddonsreloaded.html)|`2026-12-29 16:31:00`|`Escape from Tarkov`|
 |[fully rebuilt Source2 bullet trace clip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790531-rebuilt-source2-bullet-trace-clip.html)|`2026-12-29 16:31:00`|`Counter-Strike 2`|
