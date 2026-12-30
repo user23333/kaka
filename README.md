@@ -27,6 +27,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-31 04:32:00`|`Rainbow Six Siege`|
+|[TPM attestation bypass EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790491-tpm-attestation-bypass-eac.html)|`2026-12-31 04:23:00`|`Anti-Cheat Research`|
+|[how to stop aimbot and esp from showing/targeting party members](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790794-stop-aimbot-esp-targeting-party.html)|`2026-12-31 04:15:00`|`ROB RUN`|
+|[ArcheAge Chronicles Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790688-archeage-chronicles-menu.html)|`2026-12-31 04:09:00`|`Other MMORPG and Strategy`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-31 04:08:00`|`Overwatch`|
 |[KRAIT CS1&#46;6 External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/790210-krait-cs1-6-external.html)|`2026-12-31 03:21:00`|`CounterStrike 1.5, 1.6 and Mods`|
 |[Kuboom internal Esp , AimBot & Silent Aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/790514-kuboom-internal-esp-aimbot-silent-aim.html)|`2026-12-31 03:13:00`|`Off Topic`|
 |[ROS ORIGIN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rules-of-survival/786344-ros-origin.html)|`2026-12-31 03:12:00`|`Rules of Survival`|
