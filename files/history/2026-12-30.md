@@ -28,6 +28,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[CoD MW4 Latest Steam Builld Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790556-cod-mw4-steam-builld-offsets.html)|`2026-12-30 22:36:00`|`Call of Duty: Black Ops 7`|
+|[Rust &#45; EAC &#45; BYOVD Vulnerable Drivers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/780625-rust-eac-byovd-vulnerable-drivers.html)|`2026-12-30 22:28:00`|`Rust`|
+|[Insta Loot visual only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790734-insta-loot-visual.html)|`2026-12-30 22:14:00`|`ROB RUN`|
+|[24 Hour & 1800 Day Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790610-24-hour-1800-day-bypass.html)|`2026-12-30 22:11:00`|`ROB RUN`|
 |[Silent Aim In External Help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790733-silent-aim-external-help.html)|`2026-12-30 21:24:00`|`Escape from Tarkov`|
 |[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2026-12-30 20:54:00`|`Other FPS Games`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2026-12-30 20:51:00`|`Tom Clancy's The Division`|
