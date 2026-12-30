@@ -28,6 +28,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2026-12-30 12:34:00`|`Combat Master`|
+|[hot and fresh dayz scripts](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/790497-hot-fresh-dayz-scripts.html)|`2026-12-30 12:29:00`|`DayZ SA`|
+|[Xeni : V3 Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/star-wars-battlefront-2-a/788247-xeni-v3-release.html)|`2026-12-30 12:24:00`|`Star Wars Battlefront 2`|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2026-12-30 12:18:00`|`Overwatch`|
+|[I need Offset of 29 December Update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790567-offset-29-december-update.html)|`2026-12-30 12:13:00`|`ROB RUN`|
+|[War Thunder](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/85949-war-thunder.html)|`2026-12-30 12:09:00`|`Other MMORPG and Strategy`|
+|[Vein Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/723246-vein-reversal-structs-offsets.html)|`2026-12-30 11:54:00`|`Other FPS Games`|
 |[ArcheAge Chronicles Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790688-archeage-chronicles-menu.html)|`2026-12-30 11:36:00`|`Other MMORPG and Strategy`|
 |[BlueChiv&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786718-bluechiv-exe.html)|`2026-12-30 11:32:00`|`Other Games`|
 |[Bloodstrike Internal: Aimbot, ESP, Chams, Skins, Night Mode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789940-bloodstrike-internal-aimbot-esp-chams-skins-night-mode.html)|`2026-12-30 11:16:00`|`Other FPS Games`|
