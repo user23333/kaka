@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[turn raw mouse input off for cs2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790724-raw-mouse-input-cs2.html)|`2026-12-30 19:35:00`|`Counter-Strike 2`|
+|[Bugtopia &#45; Heartopia Helper Successor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/761205-bugtopia-heartopia-helper-successor.html)|`2026-12-30 19:33:00`|`Other Games`|
+|[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-30 19:26:00`|`ROB RUN`|
+|[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2026-12-30 19:24:00`|`Counter-Strike 2`|
+|[&#91;R6S DMA&#93; Seeking updated AES key tables for build ts=0x2E717D7E &#40;Y10S3/S4&#41; — game&#95;ma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790725-r6s-dma-seeking-updated-aes-key-tables-build-ts-0x2e717d7e-y10s3-s4-game_ma.html)|`2026-12-30 19:22:00`|`Rainbow Six Siege`|
+|[Aniimo Arkhan Reloaded](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/780135-aniimo-arkhan-reloaded.html)|`2026-12-30 19:19:00`|`Other MMORPG and Strategy`|
 |[I'm looking for a Roblox stream sniping cheat&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790046-im-looking-roblox-stream-sniping-cheat.html)|`2026-12-30 18:34:00`|`Roblox`|
 |[Silver Palace &#40;Nemesis Mods&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788664-silver-palace-nemesis-mods.html)|`2026-12-30 18:26:00`|`Other MMORPG and Strategy`|
 |[Yuri&#45;TaskBarHero &#124; Task Bar Hero Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788227-yuri-taskbarhero-task-bar-hero-cheats.html)|`2026-12-30 18:21:00`|`Other MMORPG and Strategy`|
