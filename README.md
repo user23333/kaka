@@ -27,6 +27,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Fluff Ctrl &#45; BOCW Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-cold-war/787818-fluff-ctrl-bocw-internal.html)|`2026-12-31 06:05:00`|`Call of Duty: Black Ops Cold War`|
+|[Abuse ACE&#45;ADVT driver for read memory](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/780261-abuse-ace-advt-driver-read-memory.html)|`2026-12-31 05:57:00`|`Anti-Cheat Research`|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2026-12-31 05:56:00`|`Deadlock`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-31 05:56:00`|`Other FPS Games`|
+|[NeoBlox — external Roblox cheat &#40;Aimbot / ESP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790380-neoblox-external-roblox-cheat-aimbot-esp.html)|`2026-12-31 05:55:00`|`Roblox`|
+|[Detection on ALEA / Retrac, unknown cause&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790202-detection-alea-retrac-unknown-cause.html)|`2026-12-31 05:47:00`|`Anti-Cheat Research`|
 |[i got a private dma cheat runnign on 1 pc no hardware](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789269-private-dma-cheat-runnign-1-pc-hardware.html)|`2026-12-31 05:37:00`|`Rainbow Six Siege`|
 |[What does Warframe server&#45;side AC ban for?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790001-warframe-server-ac-ban.html)|`2026-12-31 05:37:00`|`Other FPS Games`|
 |[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2026-12-31 05:35:00`|`Other MMORPG and Strategy`|
