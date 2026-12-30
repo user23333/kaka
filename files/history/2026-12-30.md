@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Instant Loot Preview](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790666-instant-loot-preview.html)|`2026-12-30 10:34:00`|`ROB RUN`|
+|[The Isle Evrima Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/620239-isle-evrima-reversal-structs-offsets.html)|`2026-12-30 10:31:00`|`Other FPS Games`|
+|[I keep getting banned after 2min](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790645-getting-banned-2min.html)|`2026-12-30 10:30:00`|`ROB RUN`|
+|[2pc AI Aimbot Aim Latency Issue](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/pc-hardware/773674-2pc-ai-aimbot-aim-latency-issue.html)|`2026-12-30 10:26:00`|`PC Hardware`|
+|[Reliable skeleton/bone ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790311-reliable-skeleton-bone-esp.html)|`2026-12-30 10:24:00`|`Apex Legends`|
+|[&#91;KVM &#45; vmread&#93; Apex ESP and Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/406426-kvm-vmread-apex-esp-aimbot.html)|`2026-12-30 10:24:00`|`Apex Legends`|
 |[someone have a robrun base to work on?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790664-robrun-base.html)|`2026-12-30 09:19:00`|`ROB RUN`|
 |[Int aim method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790652-int-aim-method.html)|`2026-12-30 09:15:00`|`ROB RUN`|
 |[ArcheAge Chronicles Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/780269-archeage-chronicles-reversal-structs-offsets.html)|`2026-12-30 09:12:00`|`Other MMORPG and Strategy`|
