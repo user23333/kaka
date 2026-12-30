@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ArcheAge Chronicles Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790688-archeage-chronicles-menu.html)|`2026-12-30 11:36:00`|`Other MMORPG and Strategy`|
+|[BlueChiv&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/786718-bluechiv-exe.html)|`2026-12-30 11:32:00`|`Other Games`|
+|[Bloodstrike Internal: Aimbot, ESP, Chams, Skins, Night Mode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789940-bloodstrike-internal-aimbot-esp-chams-skins-night-mode.html)|`2026-12-30 11:16:00`|`Other FPS Games`|
+|[Veox Roblox DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/789300-veox-roblox-dma.html)|`2026-12-30 11:15:00`|`Roblox`|
+|[Spoofer new release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790684-spoofer-release.html)|`2026-12-30 11:14:00`|`ROB RUN`|
+|[necromancer x64](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/782350-necromancer-x64.html)|`2026-12-30 11:11:00`|`Team Fortress 2`|
 |[Instant Loot Preview](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790666-instant-loot-preview.html)|`2026-12-30 10:34:00`|`ROB RUN`|
 |[The Isle Evrima Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/620239-isle-evrima-reversal-structs-offsets.html)|`2026-12-30 10:31:00`|`Other FPS Games`|
 |[I keep getting banned after 2min](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790645-getting-banned-2min.html)|`2026-12-30 10:30:00`|`ROB RUN`|
