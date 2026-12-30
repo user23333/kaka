@@ -28,6 +28,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[someone have a robrun base to work on?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790664-robrun-base.html)|`2026-12-30 09:19:00`|`ROB RUN`|
+|[Int aim method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790652-int-aim-method.html)|`2026-12-30 09:15:00`|`ROB RUN`|
+|[ArcheAge Chronicles Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/780269-archeage-chronicles-reversal-structs-offsets.html)|`2026-12-30 09:12:00`|`Other MMORPG and Strategy`|
+|[Rocket League Bot that plays for you &#45; Linux only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/785116-rocket-league-bot-plays-linux.html)|`2026-12-30 09:06:00`|`Other Games`|
+|[Liar's Bar 2026](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/766330-liars-bar-2026-a.html)|`2026-12-30 09:06:00`|`Other Games`|
+|[External GC Classic Hack &#45; AUTO KILL/One Hit/HP,MP/Monster VAC/STATUS SS/Item Hack/&#46;&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788543-external-gc-classic-hack-auto-kill-hit-hp-mp-monster-vac-status-ss-item-hack.html)|`2026-12-30 09:02:00`|`Other MMORPG and Strategy`|
 |[Wow Forever](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/777340-wow-forever.html)|`2026-12-30 08:37:00`|`World of Warcraft`|
 |[question about some offsets and stuff like that](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/790673-question-offsets-stuff.html)|`2026-12-30 08:30:00`|`Grand Theft Auto V`|
 |[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785244-hwid-spoofer.html)|`2026-12-30 08:25:00`|`ROB RUN`|
