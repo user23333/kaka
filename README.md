@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[external silent aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790665-external-silent-aim.html)|`2026-12-30 15:18:00`|`ROB RUN`|
+|[Rust external ESP from scratch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790536-rust-external-esp-scratch.html)|`2026-12-30 15:14:00`|`Rust`|
+|[&#91;Release/Source&#93; Marvel Rivals 5&#46;3&#46;2&#45;4265000 &#40;S11&#46;5&#41; offsets &#43; Dumper&#45;7 → Spider&#45;Man](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/790515-release-source-marvel-rivals-5-3-2-4265000-s11-5-offsets-dumper-7-spider.html)|`2026-12-30 15:07:00`|`Marvel Rivals`|
+|[How do i map signed driver to external cheat?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/790470-map-signed-driver-external-cheat.html)|`2026-12-30 15:06:00`|`General Programming and Reversing`|
+|[fully rebuilt Source2 bullet trace clip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790531-rebuilt-source2-bullet-trace-clip.html)|`2026-12-30 15:05:00`|`Counter-Strike 2`|
 |[Pure External Chams – No Hooks / No Shaders &#91;R2P&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788700-pure-external-chams-hooks-shaders-r2p.html)|`2026-12-30 14:33:00`|`Escape from Tarkov`|
 |[TPM attestation bypass EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790491-tpm-attestation-bypass-eac.html)|`2026-12-30 14:03:00`|`Anti-Cheat Research`|
 |[ULTIMATE ROB RUN SPOOFING GUIDE &#40;27 Dec&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790158-ultimate-rob-run-spoofing-guide-27-dec.html)|`2026-12-30 13:46:00`|`ROB RUN`|
