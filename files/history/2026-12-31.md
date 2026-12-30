@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[i got a private dma cheat runnign on 1 pc no hardware](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789269-private-dma-cheat-runnign-1-pc-hardware.html)|`2026-12-31 05:37:00`|`Rainbow Six Siege`|
+|[What does Warframe server&#45;side AC ban for?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790001-warframe-server-ac-ban.html)|`2026-12-31 05:37:00`|`Other FPS Games`|
+|[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2026-12-31 05:35:00`|`Other MMORPG and Strategy`|
+|[Rob Run Dumper &#91;SOURCE&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790248-rob-run-dumper-source.html)|`2026-12-31 05:26:00`|`ROB RUN`|
+|[War of rights hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790480-war-rights-hack.html)|`2026-12-31 05:20:00`|`Other FPS Games`|
+|[NullShade&#46;cc &#45; Rage](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790749-nullshade-cc-rage.html)|`2026-12-31 05:14:00`|`Counter-Strike 2`|
+|[Menu showcase thread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/605536-menu-showcase-thread.html)|`2026-12-31 05:13:00`|`Counter-Strike 2`|
 |[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-31 04:32:00`|`Rainbow Six Siege`|
 |[TPM attestation bypass EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790491-tpm-attestation-bypass-eac.html)|`2026-12-31 04:23:00`|`Anti-Cheat Research`|
 |[how to stop aimbot and esp from showing/targeting party members](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790794-stop-aimbot-esp-targeting-party.html)|`2026-12-31 04:15:00`|`ROB RUN`|
