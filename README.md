@@ -27,6 +27,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[&#91;Release&#93; Marvel Rivals – NEProtect Reverse Engineering &#43; Universal External Base](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/790811-release-marvel-rivals-neprotect-reverse-engineering-universal-external-base.html)|`2026-12-31 07:23:00`|`Marvel Rivals`|
+|[Rexion Trainer v1&#46;0 &#45; Modular PAYDAY 2 trainer &#40;SuperBLT&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/790468-rexion-trainer-v1-0-modular-payday-2-trainer-superblt.html)|`2026-12-31 07:21:00`|`Payday 2`|
+|[How do i inject dlls into tf2?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/783299-inject-dlls-tf2.html)|`2026-12-31 07:17:00`|`Team Fortress 2`|
+|[State of Decay 2 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790250-decay-2-internal.html)|`2026-12-31 06:59:00`|`Other Games`|
 |[Rijin CSS Standalone DLL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/790663-rijin-css-standalone-dll.html)|`2026-12-31 06:33:00`|`CounterStrike Source`|
 |[Apex Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/716406-apex-reversal-structs-offsets.html)|`2026-12-31 06:23:00`|`Apex Legends`|
 |[DayZ internal cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/651088-dayz-internal-cheat.html)|`2026-12-31 06:19:00`|`DayZ SA`|
