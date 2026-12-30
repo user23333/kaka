@@ -28,6 +28,7 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Wow Forever](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/777340-wow-forever.html)|`2026-12-30 08:37:00`|`World of Warcraft`|
 |[question about some offsets and stuff like that](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/790673-question-offsets-stuff.html)|`2026-12-30 08:30:00`|`Grand Theft Auto V`|
 |[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785244-hwid-spoofer.html)|`2026-12-30 08:25:00`|`ROB RUN`|
 |[LewMenu v1&#46;1 &#124; Internal IW4x Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-6-modern-warfare-2-a/769876-lewmenu-v1-1-internal-iw4x-menu.html)|`2026-12-30 08:21:00`|`Call of Duty 6: Modern Warfare 2`|
