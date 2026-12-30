@@ -28,6 +28,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Pure External Chams – No Hooks / No Shaders &#91;R2P&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788700-pure-external-chams-hooks-shaders-r2p.html)|`2026-12-30 14:33:00`|`Escape from Tarkov`|
+|[TPM attestation bypass EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790491-tpm-attestation-bypass-eac.html)|`2026-12-30 14:03:00`|`Anti-Cheat Research`|
+|[ULTIMATE ROB RUN SPOOFING GUIDE &#40;27 Dec&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790158-ultimate-rob-run-spoofing-guide-27-dec.html)|`2026-12-30 13:46:00`|`ROB RUN`|
 |[Rapid Fire able to Crash Servers L4D2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789383-rapid-fire-able-crash-servers-l4d2.html)|`2026-12-30 12:55:00`|`Other FPS Games`|
 |[Akebi Silver Palace](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788274-akebi-silver-palace.html)|`2026-12-30 12:50:00`|`Other MMORPG and Strategy`|
 |[Detection on ALEA / Retrac, unknown cause&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790202-detection-alea-retrac-unknown-cause.html)|`2026-12-30 12:41:00`|`Anti-Cheat Research`|
