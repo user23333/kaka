@@ -28,6 +28,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[I'm looking for a Roblox stream sniping cheat&#46;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790046-im-looking-roblox-stream-sniping-cheat.html)|`2026-12-30 18:34:00`|`Roblox`|
+|[Silver Palace &#40;Nemesis Mods&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788664-silver-palace-nemesis-mods.html)|`2026-12-30 18:26:00`|`Other MMORPG and Strategy`|
+|[Yuri&#45;TaskBarHero &#124; Task Bar Hero Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/788227-yuri-taskbarhero-task-bar-hero-cheats.html)|`2026-12-30 18:21:00`|`Other MMORPG and Strategy`|
 |[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2026-12-30 17:31:00`|`Other FPS Games`|
 |[EFT AC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/788256-eft-ac.html)|`2026-12-30 17:27:00`|`Escape from Tarkov`|
 |[The Finals &#45; Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/516372-finals-reversal-structs-offsets.html)|`2026-12-30 17:07:00`|`THE FINALS`|
