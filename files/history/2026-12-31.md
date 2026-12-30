@@ -27,6 +27,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[KRAIT CS1&#46;6 External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-1-5-1-6-and-mods/790210-krait-cs1-6-external.html)|`2026-12-31 03:21:00`|`CounterStrike 1.5, 1.6 and Mods`|
+|[Kuboom internal Esp , AimBot & Silent Aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/790514-kuboom-internal-esp-aimbot-silent-aim.html)|`2026-12-31 03:13:00`|`Off Topic`|
+|[ROS ORIGIN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rules-of-survival/786344-ros-origin.html)|`2026-12-31 03:12:00`|`Rules of Survival`|
+|[Wow Forever](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/world-of-warcraft/777340-wow-forever.html)|`2026-12-31 03:04:00`|`World of Warcraft`|
 |[Magic bullet in Deadlock &#45; how it's actually done](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/787829-magic-bullet-deadlock-actually.html)|`2026-12-31 02:35:00`|`Deadlock`|
 |[Sea of Thieves ESP &#45; Steam & Xbox &#40;DX11&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/788389-sea-thieves-esp-steam-xbox-dx11.html)|`2026-12-31 02:32:00`|`Sea of Thieves`|
 |[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2026-12-31 02:31:00`|`Combat Master`|
