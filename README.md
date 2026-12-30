@@ -28,6 +28,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[question about some offsets and stuff like that](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/790673-question-offsets-stuff.html)|`2026-12-30 08:30:00`|`Grand Theft Auto V`|
+|[HWID Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/785244-hwid-spoofer.html)|`2026-12-30 08:25:00`|`ROB RUN`|
+|[LewMenu v1&#46;1 &#124; Internal IW4x Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-6-modern-warfare-2-a/769876-lewmenu-v1-1-internal-iw4x-menu.html)|`2026-12-30 08:21:00`|`Call of Duty 6: Modern Warfare 2`|
+|[Ark Survival Ascended](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789364-ark-survival-ascended.html)|`2026-12-30 08:18:00`|`Other Games`|
+|[silent aim](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790232-silent-aim.html)|`2026-12-30 08:11:00`|`ROB RUN`|
+|[HWID SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790551-hwid-spoof.html)|`2026-12-30 08:10:00`|`ROB RUN`|
+|[Rainbow Six Siege Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/255148-rainbow-six-siege-reversal-structs-offsets.html)|`2026-12-30 08:07:00`|`Rainbow Six Siege`|
 |[AI for vibecodding](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/780509-ai-vibecodding.html)|`2026-12-30 07:35:00`|`Deadlock`|
 |[L4D2 Rijin compiled](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/784579-l4d2-rijin-compiled.html)|`2026-12-30 07:33:00`|`Other FPS Games`|
 |[Rijin CSS Standalone DLL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/790663-rijin-css-standalone-dll.html)|`2026-12-30 07:31:00`|`CounterStrike Source`|
