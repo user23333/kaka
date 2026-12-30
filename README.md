@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Rob Run Internal Base?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790742-rob-run-internal-base.html)|`2026-12-31 00:37:00`|`ROB RUN`|
+|[Eli Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787823-eli-internal.html)|`2026-12-31 00:35:00`|`Overwatch`|
+|[Run Rainbow Six Siege without anticheat &#40;R6&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789691-run-rainbow-six-siege-anticheat-r6.html)|`2026-12-31 00:29:00`|`Rainbow Six Siege`|
+|[External Recoil Script w/ Fine&#45;Tune & Rapid Fire](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788500-external-recoil-script-fine-tune-rapid-fire.html)|`2026-12-31 00:28:00`|`Rainbow Six Siege`|
+|[eac&#45;eos on rob run — launch chain, ipc and what the kernel driver actually does](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790740-eac-eos-rob-run-launch-chain-ipc-kernel-driver-actually.html)|`2026-12-31 00:27:00`|`ROB RUN`|
+|[shadow forest &#45; sons of the forest internal esp &#43; ballistic aimbot &#40;es/en/ru&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790752-shadow-forest-sons-forest-internal-esp-ballistic-aimbot-es-en-ru.html)|`2026-12-31 00:20:00`|`Other FPS Games`|
+|[Int aim method](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790652-int-aim-method.html)|`2026-12-31 00:18:00`|`ROB RUN`|
+|[DayZ External — ESP, Aimbot, Minimap, Waypoints, Loot Filter & Trap Detector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789849-dayz-external-esp-aimbot-minimap-waypoints-loot-filter-trap-detector.html)|`2026-12-31 00:11:00`|`DayZ SA`|
 |[Escape from Tarkov Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/226519-escape-tarkov-reversal-structs-offsets.html)|`2026-12-31 00:05:00`|`Escape from Tarkov`|
 |[ARK: Survival Ascended Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/608333-ark-survival-ascended-reversal-structs-offsets.html)|`2026-12-30 23:57:00`|`Other FPS Games`|
 |[TarkovAddons Evolved &#40;continuation of TarkovAddonsReloaded&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790529-tarkovaddons-evolved-continuation-tarkovaddonsreloaded.html)|`2026-12-30 23:56:00`|`Escape from Tarkov`|
