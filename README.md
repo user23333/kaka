@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[I keep getting banned after 2min](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790645-getting-banned-2min.html)|`2026-12-31 01:34:00`|`ROB RUN`|
+|[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2026-12-31 01:32:00`|`Counter-Strike 2`|
+|[External "Subtick" Bhop](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/789774-external-subtick-bhop.html)|`2026-12-31 01:32:00`|`Counter-Strike 2`|
+|[War Thunder](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/85949-war-thunder.html)|`2026-12-31 01:29:00`|`Other MMORPG and Strategy`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2026-12-31 01:25:00`|`Grand Theft Auto VI`|
+|[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2026-12-31 01:22:00`|`Apex Legends`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2026-12-31 01:22:00`|`Rust`|
 |[Rob Run Internal Base?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790742-rob-run-internal-base.html)|`2026-12-31 00:37:00`|`ROB RUN`|
 |[Eli Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/787823-eli-internal.html)|`2026-12-31 00:35:00`|`Overwatch`|
 |[Run Rainbow Six Siege without anticheat &#40;R6&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789691-run-rainbow-six-siege-anticheat-r6.html)|`2026-12-31 00:29:00`|`Rainbow Six Siege`|
