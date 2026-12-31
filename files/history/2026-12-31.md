@@ -31,6 +31,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[&#91;R6S DMA&#93; Seeking updated AES key tables for build ts=0x2E717D7E &#40;Y10S3/S4&#41; — game&#95;ma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790725-r6s-dma-seeking-updated-aes-key-tables-build-ts-0x2e717d7e-y10s3-s4-game_ma.html)|`2026-12-31 15:14:00`|`Rainbow Six Siege`|
+|[&#91;OW2&#93; Unleashed DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/780397-ow2-unleashed-dma.html)|`2026-12-31 15:00:00`|`Overwatch`|
+|[Farlight 84 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/580566-farlight-84-reversal-structs-offsets.html)|`2026-12-31 14:52:00`|`Farlight 84`|
 |[ULTIMATE ROB RUN SPOOFING GUIDE &#40;27 Dec&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790158-ultimate-rob-run-spoofing-guide-27-dec.html)|`2026-12-31 14:23:00`|`ROB RUN`|
 |[Sea of Thieves Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/sea-of-thieves/278391-sea-thieves-reversal-structs-offsets.html)|`2026-12-31 13:49:00`|`Sea of Thieves`|
 |[fully rebuilt Source2 get interpamount, surfacedata and absvelocity](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790718-rebuilt-source2-interpamount-surfacedata-absvelocity.html)|`2026-12-31 13:12:00`|`Counter-Strike 2`|
