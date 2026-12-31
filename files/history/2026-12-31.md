@@ -11,6 +11,8 @@
 |41|[Game Ban After 24H with &#91;Full Spoof&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789461-game-ban-24h-spoof.html)|`2026-12-31 00:05:56`|`rob-run`|
 |41|[ROB RUN SPOOF](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789505-rob-run-spoof.html)|`2026-12-31 00:05:56`|`rob-run`|
 |20|[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-31 00:05:56`|`rob-run`|
+|15|[ROB RUN Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790279-rob-run-emulator.html)|`2026-12-31 08:37:55`|`rob-run`|
+|25|[Rob Run Dumper &#91;SOURCE&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790248-rob-run-dumper-source.html)|`2026-12-31 08:37:55`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -27,6 +29,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-31 08:32:00`|`Call of Duty: Black Ops 7`|
+|[Logitech NoRecoil, Rapid Fire, Quickscope, Burst Script &#45; BF6 Edition](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-6-a/773857-logitech-norecoil-rapid-fire-quickscope-burst-script-bf6-edition.html)|`2026-12-31 08:29:00`|`Battlefield 6`|
+|[Rust &#45; EAC &#45; BYOVD Vulnerable Drivers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/780625-rust-eac-byovd-vulnerable-drivers.html)|`2026-12-31 08:14:00`|`Rust`|
+|[Working triggers for STRP EU](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/790816-triggers-strp-eu.html)|`2026-12-31 08:12:00`|`Alternative Online Mods`|
+|[Xeni : V3 Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/star-wars-battlefront-2-a/788247-xeni-v3-release.html)|`2026-12-31 08:03:00`|`Star Wars Battlefront 2`|
 |[&#91;Release&#93; Marvel Rivals – NEProtect Reverse Engineering &#43; Universal External Base](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/790811-release-marvel-rivals-neprotect-reverse-engineering-universal-external-base.html)|`2026-12-31 07:23:00`|`Marvel Rivals`|
 |[Rexion Trainer v1&#46;0 &#45; Modular PAYDAY 2 trainer &#40;SuperBLT&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/790468-rexion-trainer-v1-0-modular-payday-2-trainer-superblt.html)|`2026-12-31 07:21:00`|`Payday 2`|
 |[How do i inject dlls into tf2?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/783299-inject-dlls-tf2.html)|`2026-12-31 07:17:00`|`Team Fortress 2`|
