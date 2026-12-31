@@ -15,6 +15,7 @@
 |25|[Rob Run Dumper &#91;SOURCE&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790248-rob-run-dumper-source.html)|`2026-12-31 08:37:55`|`rob-run`|
 |25|[EMU STUCK ON DH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789692-emu-stuck-dh.html)|`2026-12-31 09:37:38`|`rob-run`|
 |39|[R6 DMA ESP AIMBOT Skeleton RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789670-r6-dma-esp-aimbot-skeleton-radar.html)|`2026-12-31 10:37:38`|`rainbow-six-siege`|
+|32|[devmp &#45; VMProtect devirtualizer, gives you native x64 code back](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790540-devmp-vmprotect-devirtualizer-native-x64-code.html)|`2026-12-31 20:37:49`|`anti-cheat-research`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
