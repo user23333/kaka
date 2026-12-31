@@ -32,6 +32,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[WARDOGS INTERNAL SOURCE CODE](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/790870-wardogs-internal-source-code.html)|`2026-12-31 23:37:00`|`Wardogs`|
+|[Title: Why does my external silent aim feel so inconsistent?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790868-title-external-silent-aim-feel-inconsistent.html)|`2026-12-31 23:33:00`|`ROB RUN`|
+|[TrollWare internal &#43; injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/773524-trollware-internal-injector.html)|`2026-12-31 23:30:00`|`Counter-Strike 2 Releases`|
+|[battl3yentV2, launcher without batteye](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/731215-battl3yentv2-launcher-batteye.html)|`2026-12-31 23:29:00`|`Escape from Tarkov`|
+|[Help instant loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790697-help-instant-loot.html)|`2026-12-31 23:28:00`|`ROB RUN`|
 |[DMA ESP, but it's very delayed&#46; Why? Please help&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789759-dma-esp-delayed-please-help.html)|`2026-12-31 22:14:00`|`Anti-Cheat Research`|
 |[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2026-12-31 21:38:00`|`Other MMORPG and Strategy`|
 |[Got player positions, but team/health live in memory I can't read&#46; Any idea](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-6-a/788536-player-positions-team-health-live-memory-cant-read-idea.html)|`2026-12-31 21:30:00`|`Battlefield 6`|
