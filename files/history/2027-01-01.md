@@ -27,6 +27,14 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ImGui DX11 Overlay Lagging Fix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790528-imgui-dx11-overlay-lagging-fix.html)|`2027-01-01 01:35:00`|`Counter-Strike 2`|
+|[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2027-01-01 01:34:00`|`Rust`|
+|[Rob Run Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790877-rob-run-emulator.html)|`2027-01-01 01:34:00`|`ROB RUN`|
+|[Rexion Trainer v1&#46;0 &#45; Modular PAYDAY 2 trainer &#40;SuperBLT&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-2-a/790468-rexion-trainer-v1-0-modular-payday-2-trainer-superblt.html)|`2027-01-01 01:33:00`|`Payday 2`|
+|[State of Decay 2 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790250-decay-2-internal.html)|`2027-01-01 01:20:00`|`Other Games`|
+|[Bloodstrike Internal: Aimbot, ESP, Chams, Skins, Night Mode](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789940-bloodstrike-internal-aimbot-esp-chams-skins-night-mode.html)|`2027-01-01 01:13:00`|`Other FPS Games`|
+|[Yuri&#45;Loftia &#124; Loftia Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/778135-yuri-loftia-loftia-cheats.html)|`2027-01-01 01:02:00`|`Other MMORPG and Strategy`|
+|[EAC & Serverside](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790235-eac-serverside.html)|`2027-01-01 01:00:00`|`Rust`|
 |[Battlefield 4 new update](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/787034-battlefield-4-update.html)|`2027-01-01 00:37:00`|`Battlefield 4`|
 |[TarkovAddons Evolved &#40;continuation of TarkovAddonsReloaded&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790529-tarkovaddons-evolved-continuation-tarkovaddonsreloaded.html)|`2027-01-01 00:31:00`|`Escape from Tarkov`|
 |[here is the reason why you keep getting 1h bans even with spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790872-reason-getting-1h-bans-spoofer.html)|`2027-01-01 00:29:00`|`ROB RUN`|
