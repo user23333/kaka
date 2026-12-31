@@ -27,6 +27,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Help instant loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790697-help-instant-loot.html)|`2027-01-01 02:34:00`|`ROB RUN`|
+|[Yuri&#45;Aniimo &#124; Aniimo Cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/777733-yuri-aniimo-aniimo-cheats.html)|`2027-01-01 02:22:00`|`Other MMORPG and Strategy`|
+|[Anti &#45; Standard Procedures 1&#46;0&#46;4 &#91;PCK mod&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788070-anti-standard-procedures-1-0-4-pck-mod.html)|`2027-01-01 02:09:00`|`Other Games`|
+|[TPM attestation bypass EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790491-tpm-attestation-bypass-eac.html)|`2027-01-01 02:06:00`|`Anti-Cheat Research`|
+|[Battle Teams 2 Internal Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/788791-battle-teams-2-internal-cheat.html)|`2027-01-01 02:05:00`|`Other FPS Games`|
+|[fully rebuilt Source2 get interpamount, surfacedata and absvelocity](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790718-rebuilt-source2-interpamount-surfacedata-absvelocity.html)|`2027-01-01 02:03:00`|`Counter-Strike 2`|
+|[ARK: Survival Ascended Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/608333-ark-survival-ascended-reversal-structs-offsets.html)|`2027-01-01 02:03:00`|`Other FPS Games`|
 |[ImGui DX11 Overlay Lagging Fix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790528-imgui-dx11-overlay-lagging-fix.html)|`2027-01-01 01:35:00`|`Counter-Strike 2`|
 |[Rust Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/164256-rust-reversal-structs-offsets.html)|`2027-01-01 01:34:00`|`Rust`|
 |[Rob Run Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790877-rob-run-emulator.html)|`2027-01-01 01:34:00`|`ROB RUN`|
