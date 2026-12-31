@@ -31,6 +31,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Strange Kill/Point incrementor Server Plugin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/790271-strange-kill-incrementor-server-plugin.html)|`2026-12-31 11:31:00`|`Team Fortress 2`|
+|[The Finals &#45; Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/516372-finals-reversal-structs-offsets.html)|`2026-12-31 11:21:00`|`THE FINALS`|
 |[Using Notepad as Host Process / EAC Questions](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/788497-using-notepad-host-process-eac-questions.html)|`2026-12-31 10:37:00`|`Rust`|
 |[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2026-12-31 10:30:00`|`Other FPS Games`|
 |[Infinite Warfare zombies MENU v1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-1-a/790826-infinite-warfare-zombies-menu-v1.html)|`2026-12-31 10:29:00`|`Call Of Duty 1`|
