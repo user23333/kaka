@@ -31,6 +31,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Modded/Override Class DayZ Executor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789994-modded-override-class-dayz-executor.html)|`2026-12-31 18:34:00`|`DayZ SA`|
+|[Humanitz Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787919-humanitz-internal.html)|`2026-12-31 18:34:00`|`Other FPS Games`|
+|[ARC Raiders Maps, Models, Audio & Textures Exporter](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/779042-arc-raiders-maps-models-audio-textures-exporter.html)|`2026-12-31 18:04:00`|`ARC Raiders`|
+|[ROB RUN &#124; NO&#45;RECOIL &#124; LOGITECH G HUB MACRO &#124; PERFECT RECOIL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/783222-rob-run-recoil-logitech-hub-macro-perfect-recoil.html)|`2026-12-31 18:02:00`|`ROB RUN`|
 |[Kahna TF Windows the finals external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/788670-kahna-tf-windows-finals-external.html)|`2026-12-31 17:25:00`|`THE FINALS`|
 |[Street league football](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790846-street-league-football.html)|`2026-12-31 17:23:00`|`Other Games`|
 |[Any spoofer still working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789570-spoofer.html)|`2026-12-31 17:17:00`|`ROB RUN`|
