@@ -32,6 +32,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[DMA ESP, but it's very delayed&#46; Why? Please help&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/789759-dma-esp-delayed-please-help.html)|`2026-12-31 22:14:00`|`Anti-Cheat Research`|
+|[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2026-12-31 21:38:00`|`Other MMORPG and Strategy`|
 |[Got player positions, but team/health live in memory I can't read&#46; Any idea](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-6-a/788536-player-positions-team-health-live-memory-cant-read-idea.html)|`2026-12-31 21:30:00`|`Battlefield 6`|
 |[Dma Roblox Ai cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790860-dma-roblox-ai-cheats.html)|`2026-12-31 21:25:00`|`Roblox`|
 |[Silent Aim In External Help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790733-silent-aim-external-help.html)|`2026-12-31 19:36:00`|`Escape from Tarkov`|
