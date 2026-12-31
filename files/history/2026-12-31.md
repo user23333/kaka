@@ -31,6 +31,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Silent Aim In External Help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790733-silent-aim-external-help.html)|`2026-12-31 19:36:00`|`Escape from Tarkov`|
+|[&#91;Release/Source&#93; Marvel Rivals 5&#46;3&#46;2&#45;4265000 &#40;S11&#46;5&#41; offsets &#43; Dumper&#45;7 → Spider&#45;Man](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/790515-release-source-marvel-rivals-5-3-2-4265000-s11-5-offsets-dumper-7-spider.html)|`2026-12-31 19:34:00`|`Marvel Rivals`|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-31 19:33:00`|`Other FPS Games`|
+|[i want to know something about kernel driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790857-kernel-driver.html)|`2026-12-31 19:09:00`|`ROB RUN`|
+|[Deadlock Internal Error, codex refuses to fix](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/786978-deadlock-internal-error-codex-refuses-fix.html)|`2026-12-31 19:04:00`|`Deadlock`|
+|[24 Hour & 1800 Day Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790610-24-hour-1800-day-bypass.html)|`2026-12-31 18:56:00`|`ROB RUN`|
 |[Sleepy's Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/738886-sleepys-internal.html)|`2026-12-31 18:46:00`|`Overwatch`|
 |[Dead By Daylight Trainer Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781425-dead-daylight-trainer-cheat.html)|`2026-12-31 18:45:00`|`Other FPS Games`|
 |[Modded/Override Class DayZ Executor](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/789994-modded-override-class-dayz-executor.html)|`2026-12-31 18:34:00`|`DayZ SA`|
