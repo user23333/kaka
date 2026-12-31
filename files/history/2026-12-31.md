@@ -31,6 +31,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Kahna TF Windows the finals external](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/788670-kahna-tf-windows-finals-external.html)|`2026-12-31 17:25:00`|`THE FINALS`|
+|[Street league football](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790846-street-league-football.html)|`2026-12-31 17:23:00`|`Other Games`|
+|[Any spoofer still working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789570-spoofer.html)|`2026-12-31 17:17:00`|`ROB RUN`|
+|[who has a working cheat rn](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790844-cheat-rn.html)|`2026-12-31 16:40:00`|`Rainbow Six Siege`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2026-12-31 16:38:00`|`HELLDIVERS 2`|
 |[Night Camp &#40;browser MMORPG&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790842-night-camp-browser-mmorpg.html)|`2026-12-31 16:28:00`|`Other MMORPG and Strategy`|
 |[eFootball Void Match](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/759084-efootball-void-match.html)|`2026-12-31 16:05:00`|`Other Games`|
 |[Rage Aimbot 100 Shots in 1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790642-rage-aimbot-100-shots-1-a.html)|`2026-12-31 16:00:00`|`ROB RUN`|
