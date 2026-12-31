@@ -32,6 +32,8 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Got player positions, but team/health live in memory I can't read&#46; Any idea](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-6-a/788536-player-positions-team-health-live-memory-cant-read-idea.html)|`2026-12-31 21:30:00`|`Battlefield 6`|
+|[Dma Roblox Ai cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790860-dma-roblox-ai-cheats.html)|`2026-12-31 21:25:00`|`Roblox`|
 |[Silent Aim In External Help](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790733-silent-aim-external-help.html)|`2026-12-31 19:36:00`|`Escape from Tarkov`|
 |[&#91;Release/Source&#93; Marvel Rivals 5&#46;3&#46;2&#45;4265000 &#40;S11&#46;5&#41; offsets &#43; Dumper&#45;7 → Spider&#45;Man](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/790515-release-source-marvel-rivals-5-3-2-4265000-s11-5-offsets-dumper-7-spider.html)|`2026-12-31 19:34:00`|`Marvel Rivals`|
 |[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2026-12-31 19:33:00`|`Other FPS Games`|
