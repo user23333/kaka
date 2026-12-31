@@ -13,6 +13,7 @@
 |20|[1 DAY BAN FIXED](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789573-1-day-ban-fixed.html)|`2026-12-31 00:05:56`|`rob-run`|
 |15|[ROB RUN Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790279-rob-run-emulator.html)|`2026-12-31 08:37:55`|`rob-run`|
 |25|[Rob Run Dumper &#91;SOURCE&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790248-rob-run-dumper-source.html)|`2026-12-31 08:37:55`|`rob-run`|
+|25|[EMU STUCK ON DH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789692-emu-stuck-dh.html)|`2026-12-31 09:37:38`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -29,6 +30,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Marvel Rivals Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/652967-marvel-rivals-reversal-structs-offsets.html)|`2026-12-31 09:28:00`|`Marvel Rivals`|
+|[hot and fresh dayz scripts](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/dayz-sa/790497-hot-fresh-dayz-scripts.html)|`2026-12-31 09:23:00`|`DayZ SA`|
+|[Help me please](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790817-help-please.html)|`2026-12-31 09:22:00`|`ROB RUN`|
+|[DMA visibility check &#43; external chams, read&#45;only&#46; Looking for better methods](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790496-dma-visibility-check-external-chams-read-looking-methods.html)|`2026-12-31 09:19:00`|`Escape from Tarkov`|
+|[Lonely Cheat &#45; L4D2, Legit Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781872-lonely-cheat-l4d2-legit-cheat.html)|`2026-12-31 09:18:00`|`Other FPS Games`|
+|[RWND R6 AC Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790479-rwnd-r6-ac-bypass.html)|`2026-12-31 09:18:00`|`Rainbow Six Siege`|
 |[Call of Duty: Modern Warfare 4 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/767939-call-duty-modern-warfare-4-reversal-structs-offsets.html)|`2026-12-31 08:32:00`|`Call of Duty: Black Ops 7`|
 |[Logitech NoRecoil, Rapid Fire, Quickscope, Burst Script &#45; BF6 Edition](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-6-a/773857-logitech-norecoil-rapid-fire-quickscope-burst-script-bf6-edition.html)|`2026-12-31 08:29:00`|`Battlefield 6`|
 |[Rust &#45; EAC &#45; BYOVD Vulnerable Drivers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/780625-rust-eac-byovd-vulnerable-drivers.html)|`2026-12-31 08:14:00`|`Rust`|
