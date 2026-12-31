@@ -31,6 +31,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[fully rebuilt Source2 get interpamount, surfacedata and absvelocity](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790718-rebuilt-source2-interpamount-surfacedata-absvelocity.html)|`2026-12-31 13:12:00`|`Counter-Strike 2`|
+|[The Isle Evrima Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/620239-isle-evrima-reversal-structs-offsets.html)|`2026-12-31 12:53:00`|`Other FPS Games`|
+|[R6 IPC External Esp AimBot Radar full feature](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790624-r6-ipc-external-esp-aimbot-radar-feature.html)|`2026-12-31 12:49:00`|`Rainbow Six Siege`|
 |[question about spoofing and traces](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790471-question-spoofing-traces.html)|`2026-12-31 12:23:00`|`Apex Legends`|
 |[Vein Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/723246-vein-reversal-structs-offsets.html)|`2026-12-31 12:13:00`|`Other FPS Games`|
 |[Strange Kill/Point incrementor Server Plugin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/team-fortress-2-a/790271-strange-kill-incrementor-server-plugin.html)|`2026-12-31 11:31:00`|`Team Fortress 2`|
