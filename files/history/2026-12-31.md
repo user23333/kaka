@@ -31,6 +31,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Night Camp &#40;browser MMORPG&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/790842-night-camp-browser-mmorpg.html)|`2026-12-31 16:28:00`|`Other MMORPG and Strategy`|
+|[eFootball Void Match](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/759084-efootball-void-match.html)|`2026-12-31 16:05:00`|`Other Games`|
+|[Rage Aimbot 100 Shots in 1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790642-rage-aimbot-100-shots-1-a.html)|`2026-12-31 16:00:00`|`ROB RUN`|
 |[&#91;R6S DMA&#93; Seeking updated AES key tables for build ts=0x2E717D7E &#40;Y10S3/S4&#41; — game&#95;ma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790725-r6s-dma-seeking-updated-aes-key-tables-build-ts-0x2e717d7e-y10s3-s4-game_ma.html)|`2026-12-31 15:14:00`|`Rainbow Six Siege`|
 |[&#91;OW2&#93; Unleashed DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/780397-ow2-unleashed-dma.html)|`2026-12-31 15:00:00`|`Overwatch`|
 |[Farlight 84 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/580566-farlight-84-reversal-structs-offsets.html)|`2026-12-31 14:52:00`|`Farlight 84`|
