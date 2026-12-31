@@ -28,6 +28,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Eac emulator problem](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790769-eac-emulator.html)|`2027-01-01 06:31:00`|`ROB RUN`|
+|[Silver Palace Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789607-silver-palace-cheat.html)|`2027-01-01 06:31:00`|`Other MMORPG and Strategy`|
+|[&#91;POE2&#93; Free ZoomHack / FPS Booster /  Map Reveal / Skin Changer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789755-poe2-free-zoomhack-fps-booster-map-reveal-skin-changer.html)|`2027-01-01 06:08:00`|`Other MMORPG and Strategy`|
+|[a vulnerability like 'self&#45;track'](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790901-vulnerability-self-track.html)|`2027-01-01 06:03:00`|`Counter-Strike 2`|
+|[Call of Duty: Black Ops 7 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/718538-call-duty-black-ops-7-reversal-structs-offsets.html)|`2027-01-01 06:02:00`|`Call of Duty: Black Ops 7`|
 |[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2027-01-01 05:37:00`|`ROB RUN`|
 |[Reliable skeleton/bone ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790311-reliable-skeleton-bone-esp.html)|`2027-01-01 05:30:00`|`Apex Legends`|
 |[Standard Procedure Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/788066-standard-procedure-internal.html)|`2027-01-01 05:25:00`|`Other Games`|
