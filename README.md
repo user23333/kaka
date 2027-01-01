@@ -45,9 +45,15 @@
 |2|[roblox&#95;dma&#95;ai](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60985)|`2027-01-01 08:35:05`|
 |5|[Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60984)|`2027-01-01 08:35:05`|
 |3|[devmp 0&#46;2&#46;1 &#45; VMProtect devirtualizer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60983)|`2027-01-01 08:35:05`|
+|5|[SoupyLoader&#95;Slim&#46;exe](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60997)|`2027-01-01 09:37:52`|
+|4|[Bullet Force Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60996)|`2027-01-01 09:37:52`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Wardogs DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/772332-wardogs-dma.html)|`2027-01-01 09:34:00`|`Wardogs`|
+|[Kernel Driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790766-kernel-driver.html)|`2027-01-01 09:15:00`|`Rainbow Six Siege`|
+|[Hwid banned](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790895-hwid-banned.html)|`2027-01-01 09:13:00`|`Rust`|
+|[Hwid ban Mw4](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790443-hwid-ban-mw4.html)|`2027-01-01 09:11:00`|`Call of Duty: Black Ops 7`|
 |[Walkers Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/790894-walkers-internal.html)|`2027-01-01 08:33:00`|`Other Single Player Games`|
 |[KEVLAR expanded &#45; x64 Windows Kernel Driver Emulator &#40;Fork&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790889-kevlar-expanded-x64-windows-kernel-driver-emulator-fork.html)|`2027-01-01 08:33:00`|`Anti-Cheat Research`|
 |[CarlosK menu CS2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790890-carlosk-menu-cs2.html)|`2027-01-01 08:33:00`|`Counter-Strike 2`|
