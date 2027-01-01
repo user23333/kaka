@@ -12,6 +12,7 @@
 |33|[devmp &#45; VMProtect devirtualizer, gives you native x64 code back](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790540-devmp-vmprotect-devirtualizer-native-x64-code.html)|`2027-01-01 00:37:41`|`anti-cheat-research`|
 |25|[EMU STUCK ON DH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789692-emu-stuck-dh.html)|`2027-01-01 00:37:41`|`rob-run`|
 |12|[24 Hour & 1800 Day Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790610-24-hour-1800-day-bypass.html)|`2027-01-01 03:37:54`|`rob-run`|
+|35|[R6 IPC External Esp AimBot Radar full feature](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790624-r6-ipc-external-esp-aimbot-radar-feature.html)|`2027-01-01 11:37:59`|`rainbow-six-siege`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -50,6 +51,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[uncensored deepseek 4&#46;1 external esp poc](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790941-uncensored-deepseek-4-1-external-esp-poc.html)|`2027-01-01 11:25:00`|`Counter-Strike 2`|
+|[VANTIX SkinChanger&#40;Knives,Gloves,Agents,Stickers,Keychains&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/756621-vantix-skinchanger-knives-gloves-agents-stickers-keychains.html)|`2027-01-01 11:25:00`|`Counter-Strike 2 Releases`|
+|[R6 Offset dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790602-r6-offset-dumper.html)|`2027-01-01 11:23:00`|`Rainbow Six Siege`|
+|[What public mappers work on R6s](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790882-public-mappers-r6s.html)|`2027-01-01 11:21:00`|`Rainbow Six Siege`|
+|[ROS ORIGIN](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rules-of-survival/786344-ros-origin.html)|`2027-01-01 11:09:00`|`Rules of Survival`|
+|[Dungeon Slasher Trainer and Unlocker](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/unity/763222-dungeon-slasher-trainer-unlocker.html)|`2027-01-01 11:03:00`|`Unity`|
 |[PHAROAH cheat&#45;suite for Paladins Champions of the realm](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/paladins/771338-pharoah-cheat-suite-paladins-champions-realm.html)|`2027-01-01 10:07:00`|`Paladins`|
 |[Rodblox Rivals &#45; ESP &#43; Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787460-rodblox-rivals-esp-aimbot.html)|`2027-01-01 10:05:00`|`Roblox`|
 |[Operator &#45; Mod 1&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789346-operator-mod-1-3-a.html)|`2027-01-01 10:03:00`|`Other FPS Games`|
