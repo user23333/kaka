@@ -50,6 +50,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[PHAROAH cheat&#45;suite for Paladins Champions of the realm](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/paladins/771338-pharoah-cheat-suite-paladins-champions-realm.html)|`2027-01-01 10:07:00`|`Paladins`|
+|[Rodblox Rivals &#45; ESP &#43; Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/787460-rodblox-rivals-esp-aimbot.html)|`2027-01-01 10:05:00`|`Roblox`|
+|[Operator &#45; Mod 1&#46;3](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789346-operator-mod-1-3-a.html)|`2027-01-01 10:03:00`|`Other FPS Games`|
+|[Arena Breakout Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/636170-arena-breakout-reversal-structs-offsets.html)|`2027-01-01 10:02:00`|`Other FPS Games`|
+|[km denuvo ac emulator &#43; rage cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/789609-km-denuvo-ac-emulator-rage-cheat.html)|`2027-01-01 09:59:00`|`THE FINALS`|
+|[how to make instant loot less detected](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790940-instant-loot-detected.html)|`2027-01-01 09:54:00`|`ROB RUN`|
 |[Wardogs DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/wardogs/772332-wardogs-dma.html)|`2027-01-01 09:34:00`|`Wardogs`|
 |[Kernel Driver](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790766-kernel-driver.html)|`2027-01-01 09:15:00`|`Rainbow Six Siege`|
 |[Hwid banned](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790895-hwid-banned.html)|`2027-01-01 09:13:00`|`Rust`|
