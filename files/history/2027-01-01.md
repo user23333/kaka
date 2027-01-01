@@ -61,6 +61,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2027-01-01 18:29:00`|`Overwatch`|
+|[Rage Aimbot 100 Shots in 1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790642-rage-aimbot-100-shots-1-a.html)|`2027-01-01 18:28:00`|`ROB RUN`|
+|[Does battleye check http request inside the game process?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790969-battleye-check-http-request-inside-game-process.html)|`2027-01-01 17:56:00`|`Anti-Cheat Research`|
+|[What serials need to change?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rust/790160-serials-change.html)|`2027-01-01 17:51:00`|`Rust`|
 |[Looking for guidance on building an external / non&#45;DMA ESP &#40;Wallhack&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/790875-looking-guidance-building-external-dma-esp-wallhack.html)|`2027-01-01 17:32:00`|`ARC Raiders`|
 |[Rob Run external aimbot – SendInput works with touchpad but not with physical mouse](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790966-rob-run-external-aimbot-sendinput-touchpad-physical-mouse.html)|`2027-01-01 17:14:00`|`ROB RUN`|
 |[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2027-01-01 17:10:00`|`Counter-Strike 2`|
