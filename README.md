@@ -13,6 +13,7 @@
 |25|[EMU STUCK ON DH](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789692-emu-stuck-dh.html)|`2027-01-01 00:37:41`|`rob-run`|
 |12|[24 Hour & 1800 Day Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790610-24-hour-1800-day-bypass.html)|`2027-01-01 03:37:54`|`rob-run`|
 |35|[R6 IPC External Esp AimBot Radar full feature](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790624-r6-ipc-external-esp-aimbot-radar-feature.html)|`2027-01-01 11:37:59`|`rainbow-six-siege`|
+|46|[Rob Run Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790877-rob-run-emulator.html)|`2027-01-01 12:37:42`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -51,6 +52,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Singleplayer Game Requests &#45; Request a Menu Here](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/788650-singleplayer-game-requests-request-menu.html)|`2027-01-01 12:34:00`|`Other Single Player Games`|
+|[How do you use AI for both forward and reverse engineering](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790942-ai-forward-reverse-engineering.html)|`2027-01-01 12:33:00`|`Anti-Cheat Research`|
+|[Call of Duty: Modern Warfare Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare/384429-call-duty-modern-warfare-reversal-structs-offsets.html)|`2027-01-01 12:28:00`|`Call of Duty: Modern Warfare`|
+|[Rob Run's 20&#45;minute 403: it is not EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790648-rob-runs-20-minute-403-eac.html)|`2027-01-01 12:27:00`|`ROB RUN`|
+|[Verox RDR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/736415-verox-rdr.html)|`2027-01-01 12:18:00`|`Red Dead Redemption 2`|
+|[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2027-01-01 12:10:00`|`Other MMORPG and Strategy`|
+|[DC Universe Online Cheat &#40;No Delay, Borderless Window, Teleport, Auto Attack&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/770849-dc-universe-online-cheat-delay-borderless-window-teleport-auto-attack.html)|`2027-01-01 12:06:00`|`Other MMORPG and Strategy`|
 |[uncensored deepseek 4&#46;1 external esp poc](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790941-uncensored-deepseek-4-1-external-esp-poc.html)|`2027-01-01 11:25:00`|`Counter-Strike 2`|
 |[VANTIX SkinChanger&#40;Knives,Gloves,Agents,Stickers,Keychains&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/756621-vantix-skinchanger-knives-gloves-agents-stickers-keychains.html)|`2027-01-01 11:25:00`|`Counter-Strike 2 Releases`|
 |[R6 Offset dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790602-r6-offset-dumper.html)|`2027-01-01 11:23:00`|`Rainbow Six Siege`|
