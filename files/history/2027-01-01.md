@@ -61,6 +61,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Looking for guidance on building an external / non&#45;DMA ESP &#40;Wallhack&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/790875-looking-guidance-building-external-dma-esp-wallhack.html)|`2027-01-01 17:32:00`|`ARC Raiders`|
+|[Rob Run external aimbot – SendInput works with touchpad but not with physical mouse](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790966-rob-run-external-aimbot-sendinput-touchpad-physical-mouse.html)|`2027-01-01 17:14:00`|`ROB RUN`|
+|[Vesta External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/764247-vesta-external.html)|`2027-01-01 17:10:00`|`Counter-Strike 2`|
+|[Arena Breakout Infinite](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790964-arena-breakout-infinite.html)|`2027-01-01 16:48:00`|`Other FPS Games`|
+|[SC Dropper mod](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/helldivers-2-a/773649-sc-dropper-mod.html)|`2027-01-01 16:25:00`|`HELLDIVERS 2`|
 |[ahk](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790961-ahk.html)|`2027-01-01 16:10:00`|`Call of Duty: Black Ops 7`|
 |[Yo guys, someone know how to sign a driver?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788733-yo-guys-sign-driver.html)|`2027-01-01 16:07:00`|`Anti-Cheat Research`|
 |[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2027-01-01 15:56:00`|`ARC Raiders`|
