@@ -31,6 +31,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[game of thrones kingsroad hack & offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/701827-game-thrones-kingsroad-hack-offsets.html)|`2027-01-02 05:34:00`|`Other MMORPG and Strategy`|
+|[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2027-01-02 05:28:00`|`Tom Clancy's The Division`|
+|[RWND &#45; White Noise](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790955-rwnd-white-noise.html)|`2027-01-02 05:27:00`|`Rainbow Six Siege`|
+|[Is there a public "reversal" on Sentinal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790990-public-reversal-sentinal.html)|`2027-01-02 05:22:00`|`Rainbow Six Siege`|
+|[External keyboard input](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/791054-external-keyboard-input.html)|`2027-01-02 05:16:00`|`Battlefield 4`|
+|[State of Decay 2 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790250-decay-2-internal.html)|`2027-01-02 05:14:00`|`Other Games`|
+|[devmp &#45; VMProtect devirtualizer, gives you native x64 code back](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790540-devmp-vmprotect-devirtualizer-native-x64-code.html)|`2027-01-02 05:09:00`|`Anti-Cheat Research`|
 |[Project Zomboid Internal &#124; PienZ](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/767513-project-zomboid-internal-pienz.html)|`2027-01-02 04:29:00`|`Other MMORPG and Strategy`|
 |[Rob Run external aimbot – SendInput works with touchpad but not with physical mouse](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790966-rob-run-external-aimbot-sendinput-touchpad-physical-mouse.html)|`2027-01-02 04:26:00`|`ROB RUN`|
 |[The Isle Evrima Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790952-isle-evrima-menu.html)|`2027-01-02 04:26:00`|`Other FPS Games`|
