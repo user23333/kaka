@@ -61,6 +61,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Eac Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790974-eac-emulator.html)|`2027-01-01 19:35:00`|`ROB RUN`|
+|[Need For Speed World hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/630560-speed-world-hack.html)|`2027-01-01 19:27:00`|`Other MMORPG and Strategy`|
+|[Need For Speed World auto finish hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/630561-speed-world-auto-finish-hack.html)|`2027-01-01 19:20:00`|`Other MMORPG and Strategy`|
 |[Overwatch 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/516727-overwatch-2-reversal-structs-offsets.html)|`2027-01-01 18:29:00`|`Overwatch`|
 |[Rage Aimbot 100 Shots in 1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790642-rage-aimbot-100-shots-1-a.html)|`2027-01-01 18:28:00`|`ROB RUN`|
 |[Does battleye check http request inside the game process?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790969-battleye-check-http-request-inside-game-process.html)|`2027-01-01 17:56:00`|`Anti-Cheat Research`|
