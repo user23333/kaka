@@ -53,9 +53,20 @@
 |2|[ArcaneCore&#45;1&#46;20&#46;3&#45;1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61001)|`2027-01-01 15:37:55`|
 |1|[cs2&#45;dma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60999)|`2027-01-01 15:37:55`|
 |2|[Mod menu release v6&#46;9](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60998)|`2027-01-01 15:37:55`|
+|3|[InstantReload&#95;HalfBulletStorm](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61007)|`2027-01-01 16:19:21`|
+|1|[islemenu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61006)|`2027-01-01 16:19:21`|
+|4|[ChessCheese](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61005)|`2027-01-01 16:19:21`|
+|1|[TinkerScripts&#95;v1&#46;0&#46;3&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61004)|`2027-01-01 16:19:21`|
+|4|[Yuri&#45;Aniimo v1&#46;5&#46;0 Patch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61003)|`2027-01-01 16:19:21`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[ahk](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790961-ahk.html)|`2027-01-01 16:10:00`|`Call of Duty: Black Ops 7`|
+|[Yo guys, someone know how to sign a driver?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/788733-yo-guys-sign-driver.html)|`2027-01-01 16:07:00`|`Anti-Cheat Research`|
+|[ARC Raiders, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/590414-arc-raiders-structs-offsets.html)|`2027-01-01 15:56:00`|`ARC Raiders`|
+|[ARC Raiders External ESP & Aim Assist — Final Source Release](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/arc-raiders/776408-arc-raiders-external-esp-aim-assist-final-source-release.html)|`2027-01-01 15:55:00`|`ARC Raiders`|
+|[The Isle Evrima Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790952-isle-evrima-menu.html)|`2027-01-01 15:46:00`|`Other FPS Games`|
+|[ChessCheese &#45; a "probably" Universal cheat for Chess](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/790833-chesscheese-probably-universal-cheat-chess.html)|`2027-01-01 15:45:00`|`Other Games`|
 |[CS2 &#124; DMA Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790764-cs2-dma-overlay.html)|`2027-01-01 15:36:00`|`Counter-Strike 2`|
 |[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2027-01-01 15:36:00`|`Other MMORPG and Strategy`|
 |[PGA 2K25 Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/766592-pga-2k25-internal.html)|`2027-01-01 15:31:00`|`Other Games`|
