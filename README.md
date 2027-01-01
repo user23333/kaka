@@ -61,6 +61,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Happy New Years&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/790963-happy.html)|`2027-01-01 20:29:00`|`Introductions`|
+|[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2027-01-01 20:21:00`|`Grand Theft Auto VI`|
+|[GTA5 Legacy Edition](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/790983-gta5-legacy-edition.html)|`2027-01-01 20:19:00`|`Grand Theft Auto V`|
+|[NASM simple x32&#45;x64 injectable trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/assembly/635016-nasm-simple-x32-x64-injectable-trainer.html)|`2027-01-01 20:14:00`|`Assembly`|
 |[Eac Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790974-eac-emulator.html)|`2027-01-01 19:35:00`|`ROB RUN`|
 |[Need For Speed World hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/630560-speed-world-hack.html)|`2027-01-01 19:27:00`|`Other MMORPG and Strategy`|
 |[Need For Speed World auto finish hack](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/630561-speed-world-auto-finish-hack.html)|`2027-01-01 19:20:00`|`Other MMORPG and Strategy`|
