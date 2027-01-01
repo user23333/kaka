@@ -31,6 +31,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[R6 external ESP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790883-r6-external-esp.html)|`2027-01-02 03:37:00`|`Rainbow Six Siege`|
+|[R6 DMA ESP AIMBOT Skeleton RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789670-r6-dma-esp-aimbot-skeleton-radar.html)|`2027-01-02 03:22:00`|`Rainbow Six Siege`|
+|[RWND R6 DMA](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/788268-rwnd-r6-dma.html)|`2027-01-02 03:22:00`|`Rainbow Six Siege`|
+|[New EFT account system &#40;Account Locking&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790971-eft-account-system-account-locking.html)|`2027-01-02 03:18:00`|`Escape from Tarkov`|
+|[Rob Run Internal Source](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/787577-rob-run-internal-source.html)|`2027-01-02 03:15:00`|`ROB RUN`|
+|[&#91;R6S DMA&#93; Seeking updated AES key tables for build ts=0x2E717D7E &#40;Y10S3/S4&#41; — game&#95;ma](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790725-r6s-dma-seeking-updated-aes-key-tables-build-ts-0x2e717d7e-y10s3-s4-game_ma.html)|`2027-01-02 03:13:00`|`Rainbow Six Siege`|
 |[How to remove zoom in scope?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790999-remove-zoom-scope.html)|`2027-01-02 02:35:00`|`Counter-Strike 2`|
 |[States of Power Helper v2&#46;2&#46;0 – Money & Manpower Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/776051-power-helper-v2-2-0-money-manpower-tool.html)|`2027-01-02 02:35:00`|`Other Games`|
 |[CS2 &#124; DMA Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790764-cs2-dma-overlay.html)|`2027-01-02 02:33:00`|`Counter-Strike 2`|
