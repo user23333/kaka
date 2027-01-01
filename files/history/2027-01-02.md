@@ -31,6 +31,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[How to remove zoom in scope?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790999-remove-zoom-scope.html)|`2027-01-02 02:35:00`|`Counter-Strike 2`|
+|[States of Power Helper v2&#46;2&#46;0 – Money & Manpower Tool](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/776051-power-helper-v2-2-0-money-manpower-tool.html)|`2027-01-02 02:35:00`|`Other Games`|
+|[CS2 &#124; DMA Overlay](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790764-cs2-dma-overlay.html)|`2027-01-02 02:33:00`|`Counter-Strike 2`|
+|[Rijin CSS Standalone DLL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counterstrike-source/790663-rijin-css-standalone-dll.html)|`2027-01-02 02:27:00`|`CounterStrike Source`|
+|[Eac Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790974-eac-emulator.html)|`2027-01-02 02:26:00`|`ROB RUN`|
+|[Hunger Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/777806-hunger-reversal-structs-offsets.html)|`2027-01-02 02:26:00`|`Other FPS Games`|
+|[Ark Survival Ascended](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/789364-ark-survival-ascended.html)|`2027-01-02 02:21:00`|`Other Games`|
 |[Verox RDR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/736415-verox-rdr.html)|`2027-01-02 01:22:00`|`Red Dead Redemption 2`|
 |[Lonely Cheat &#45; L4D2, Legit Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781872-lonely-cheat-l4d2-legit-cheat.html)|`2027-01-02 01:17:00`|`Other FPS Games`|
 |[Rage Aimbot 100 Shots in 1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790642-rage-aimbot-100-shots-1-a.html)|`2027-01-02 01:12:00`|`ROB RUN`|
