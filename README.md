@@ -31,6 +31,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Some features :D](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791061-features.html)|`2027-01-02 06:37:00`|`ROB RUN`|
+|[Are there any new cheat?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/790965-cheat.html)|`2027-01-02 06:32:00`|`Farlight 84`|
+|[Title: Why does my external silent aim feel so inconsistent?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790868-title-external-silent-aim-feel-inconsistent.html)|`2027-01-02 06:30:00`|`ROB RUN`|
+|[Far Far West Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/787389-west-internal.html)|`2027-01-02 06:29:00`|`Other FPS Games`|
+|[AMD SVM Type&#45;1 Hypervisor for Arbitrary R/W](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/general-programming-and-reversing/788714-amd-svm-type-1-hypervisor-arbitrary.html)|`2027-01-02 06:17:00`|`General Programming and Reversing`|
+|[Deadlock Internal &#124; Aimbot · Triggerbot · Chams · ESP · Auto Parry · Soul Farm](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/790903-deadlock-internal-aimbot-triggerbot-chams-esp-auto-parry-soul-farm.html)|`2027-01-02 06:15:00`|`Deadlock`|
 |[game of thrones kingsroad hack & offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/701827-game-thrones-kingsroad-hack-offsets.html)|`2027-01-02 05:34:00`|`Other MMORPG and Strategy`|
 |[kernel script, directly read/write process memory, not only for the division 2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/tom-clancy-s-the-division/770581-kernel-script-directly-read-write-process-memory-division-2-a.html)|`2027-01-02 05:28:00`|`Tom Clancy's The Division`|
 |[RWND &#45; White Noise](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790955-rwnd-white-noise.html)|`2027-01-02 05:27:00`|`Rainbow Six Siege`|
