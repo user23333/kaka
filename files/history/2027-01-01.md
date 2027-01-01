@@ -52,6 +52,7 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[chams possible?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/the-finals/790949-chams.html)|`2027-01-01 13:43:00`|`THE FINALS`|
 |[question about spoofing and traces](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790471-question-spoofing-traces.html)|`2027-01-01 13:29:00`|`Apex Legends`|
 |[Rob RUN TPM VETERAN SERVER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789440-rob-run-tpm-veteran-server.html)|`2027-01-01 13:21:00`|`ROB RUN`|
 |[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2027-01-01 13:18:00`|`Combat Master`|
