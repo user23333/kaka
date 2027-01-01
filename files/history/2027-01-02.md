@@ -11,6 +11,7 @@
 |15|[ROB RUN Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790279-rob-run-emulator.html)|`2027-01-02 00:37:48`|`rob-run`|
 |22|[24 Hour & 1800 Day Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790610-24-hour-1800-day-bypass.html)|`2027-01-02 00:37:48`|`rob-run`|
 |41|[devmp &#45; VMProtect devirtualizer, gives you native x64 code back](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790540-devmp-vmprotect-devirtualizer-native-x64-code.html)|`2027-01-02 00:37:48`|`anti-cheat-research`|
+|48|[R6 IPC External Esp AimBot Radar full feature](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790624-r6-ipc-external-esp-aimbot-radar-feature.html)|`2027-01-02 01:24:18`|`rainbow-six-siege`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -24,9 +25,20 @@
 |1|[nasm trainer example&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61013)|`2027-01-02 00:37:48`|
 |1|[fasm trainer example&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61012)|`2027-01-02 00:37:48`|
 |1|[nfsw hack&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61011)|`2027-01-02 00:37:48`|
+|2|[Ghost Loader](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61025)|`2027-01-02 01:24:18`|
+|2|[CPM2 Steam Cheat Menu v1&#46;0](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61024)|`2027-01-02 01:24:18`|
+|3|[Aimstar](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=61023)|`2027-01-02 01:24:18`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Verox RDR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/red-dead-redemption-2-a/736415-verox-rdr.html)|`2027-01-02 01:22:00`|`Red Dead Redemption 2`|
+|[Lonely Cheat &#45; L4D2, Legit Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/781872-lonely-cheat-l4d2-legit-cheat.html)|`2027-01-02 01:17:00`|`Other FPS Games`|
+|[Rage Aimbot 100 Shots in 1](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790642-rage-aimbot-100-shots-1-a.html)|`2027-01-02 01:12:00`|`ROB RUN`|
+|[welcome](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/791022-welcome.html)|`2027-01-02 01:10:00`|`Introductions`|
+|[simple manuel map injector](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790996-simple-manuel-map-injector.html)|`2027-01-02 01:09:00`|`Counter-Strike 2`|
+|[TarkovAddons PVE &#45; Item Spawner, Skills, Quests, Trader Rep, EXP and more&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/734993-tarkovaddons-pve-item-spawner-skills-quests-trader-rep-exp.html)|`2027-01-02 01:07:00`|`Escape from Tarkov`|
+|[ARK: Survival Ascended Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/608333-ark-survival-ascended-reversal-structs-offsets.html)|`2027-01-02 01:03:00`|`Other FPS Games`|
+|[how does brawlhalla dexbot work](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/791021-brawlhalla-dexbot.html)|`2027-01-02 00:57:00`|`Other Games`|
 |[TarkovAddons Evolved &#40;continuation of TarkovAddonsReloaded&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/escape-from-tarkov/790529-tarkovaddons-evolved-continuation-tarkovaddonsreloaded.html)|`2027-01-02 00:37:00`|`Escape from Tarkov`|
 |[ROB RUN Reversal, Structs & Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/779959-rob-run-reversal-structs-offsets.html)|`2027-01-02 00:36:00`|`ROB RUN`|
 |[Cheat Legit External &#40;UPDATE&#41; TKZ CREDITS](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/683283-cheat-legit-external-update-tkz-credits.html)|`2027-01-02 00:35:00`|`Counter-Strike 2 Releases`|
