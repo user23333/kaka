@@ -31,6 +31,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[no recoil & no spread](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/782710-recoil-spread.html)|`2027-01-02 07:41:00`|`ROB RUN`|
+|[So called EAC "Emulator"](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791071-called-eac-emulator.html)|`2027-01-02 07:32:00`|`ROB RUN`|
+|[Destiny 2 Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/755335-destiny-2-reversal-structs-offsets.html)|`2027-01-02 07:27:00`|`Other FPS Games`|
+|[i got a private dma cheat runnign on 1 pc no hardware](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789269-private-dma-cheat-runnign-1-pc-hardware.html)|`2027-01-02 07:24:00`|`Rainbow Six Siege`|
+|[spoofer worked for ~5 hours, now getting 10&#45;12 min bans](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791067-spoofer-5-hours-getting-10-12-min-bans.html)|`2027-01-02 07:23:00`|`ROB RUN`|
+|[grief team by teleporting bomb to ct spawn exploit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/791040-grief-team-teleporting-bomb-ct-spawn-exploit.html)|`2027-01-02 07:20:00`|`Counter-Strike 2`|
+|[24h ban](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790896-24h-ban.html)|`2027-01-02 07:16:00`|`ROB RUN`|
 |[Some features :D](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791061-features.html)|`2027-01-02 06:37:00`|`ROB RUN`|
 |[Are there any new cheat?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/farlight-84-a/790965-cheat.html)|`2027-01-02 06:32:00`|`Farlight 84`|
 |[Title: Why does my external silent aim feel so inconsistent?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790868-title-external-silent-aim-feel-inconsistent.html)|`2027-01-02 06:30:00`|`ROB RUN`|
