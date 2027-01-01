@@ -52,6 +52,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[question about spoofing and traces](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790471-question-spoofing-traces.html)|`2027-01-01 13:29:00`|`Apex Legends`|
+|[Rob RUN TPM VETERAN SERVER](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789440-rob-run-tpm-veteran-server.html)|`2027-01-01 13:21:00`|`ROB RUN`|
+|[&#91;Combat Master&#93;External Cheat &#124; ESP, Aimbot, Skin Unlocker & More](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/788429-combat-master-external-cheat-esp-aimbot-skin-unlocker.html)|`2027-01-01 13:18:00`|`Combat Master`|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2027-01-01 13:14:00`|`Deadlock`|
+|[how to map driver with kdmapper for faceit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790640-map-driver-kdmapper-faceit.html)|`2027-01-01 13:09:00`|`Counter-Strike 2`|
 |[Singleplayer Game Requests &#45; Request a Menu Here](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/788650-singleplayer-game-requests-request-menu.html)|`2027-01-01 12:34:00`|`Other Single Player Games`|
 |[How do you use AI for both forward and reverse engineering](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790942-ai-forward-reverse-engineering.html)|`2027-01-01 12:33:00`|`Anti-Cheat Research`|
 |[Call of Duty: Modern Warfare Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-modern-warfare/384429-call-duty-modern-warfare-reversal-structs-offsets.html)|`2027-01-01 12:28:00`|`Call of Duty: Modern Warfare`|
