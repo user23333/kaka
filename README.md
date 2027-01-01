@@ -61,6 +61,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Combat Master season 6 opensource weekends v2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/790993-combat-master-season-6-opensource-weekends-v2.html)|`2027-01-01 21:31:00`|`Combat Master`|
+|[AMKSPOOFER &#45; Temporary HWID Spoofer & Trace Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790135-amkspoofer-temporary-hwid-spoofer-trace-cleaner.html)|`2027-01-01 21:22:00`|`ROB RUN`|
+|[Marvel Rivals Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/788513-marvel-rivals-dumper.html)|`2027-01-01 21:19:00`|`Marvel Rivals`|
 |[Happy New Years&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/790963-happy.html)|`2027-01-01 20:29:00`|`Introductions`|
 |[GTA VI &#40;PC&#41; Internal Trainer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/784706-gta-vi-pc-internal-trainer.html)|`2027-01-01 20:21:00`|`Grand Theft Auto VI`|
 |[GTA5 Legacy Edition](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-v/790983-gta5-legacy-edition.html)|`2027-01-01 20:19:00`|`Grand Theft Auto V`|
