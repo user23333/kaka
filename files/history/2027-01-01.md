@@ -35,9 +35,25 @@
 |3|[research&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60946)|`2027-01-01 07:37:45`|
 |4|[Rijin CSS standalone](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60944)|`2027-01-01 07:37:45`|
 |21|[R6 1PC ESP SKELETON  RADAR](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60940)|`2027-01-01 07:37:45`|
+|1|[Walkers](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60995)|`2027-01-01 08:35:05`|
+|1|[kevlar&#45;expanded](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60994)|`2027-01-01 08:35:05`|
+|2|[CarlosK menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60993)|`2027-01-01 08:35:05`|
+|1|[AnimationAIOPlus](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60992)|`2027-01-01 08:35:05`|
+|2|[Mod menu release v&#46;6&#46;8](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60991)|`2027-01-01 08:35:05`|
+|22|[emu&#46;zip](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60988)|`2027-01-01 08:35:05`|
+|1|[StateOfDecay2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60987)|`2027-01-01 08:35:05`|
+|2|[roblox&#95;dma&#95;ai](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60985)|`2027-01-01 08:35:05`|
+|5|[Emulator](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60984)|`2027-01-01 08:35:05`|
+|3|[devmp 0&#46;2&#46;1 &#45; VMProtect devirtualizer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/downloads.php?do=file&id=60983)|`2027-01-01 08:35:05`|
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Walkers Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/790894-walkers-internal.html)|`2027-01-01 08:33:00`|`Other Single Player Games`|
+|[KEVLAR expanded &#45; x64 Windows Kernel Driver Emulator &#40;Fork&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790889-kevlar-expanded-x64-windows-kernel-driver-emulator-fork.html)|`2027-01-01 08:33:00`|`Anti-Cheat Research`|
+|[CarlosK menu CS2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/790890-carlosk-menu-cs2.html)|`2027-01-01 08:33:00`|`Counter-Strike 2`|
+|[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2027-01-01 08:32:00`|`Other FPS Games`|
+|[My mod menu release &#40;internal&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-a/768291-mod-menu-release-internal.html)|`2027-01-01 08:32:00`|`Counter-Strike 2`|
+|[Dma Roblox Ai cheats](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790860-dma-roblox-ai-cheats.html)|`2027-01-01 08:22:00`|`Roblox`|
 |[24 Hour & 1800 Day Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790610-24-hour-1800-day-bypass.html)|`2027-01-01 07:36:00`|`ROB RUN`|
 |[RobidBloxExternal — external Roblox cheat &#40;ESP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790716-robidbloxexternal-external-roblox-cheat-esp.html)|`2027-01-01 07:25:00`|`Roblox`|
 |[&#91;Release/Source&#93; Marvel Rivals 5&#46;3&#46;2&#45;4265000 &#40;S11&#46;5&#41; offsets &#43; Dumper&#45;7 → Spider&#45;Man](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/790515-release-source-marvel-rivals-5-3-2-4265000-s11-5-offsets-dumper-7-spider.html)|`2027-01-01 07:24:00`|`Marvel Rivals`|
