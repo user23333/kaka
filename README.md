@@ -61,6 +61,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[What does Warframe server&#45;side AC ban for?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790001-warframe-server-ac-ban.html)|`2027-01-01 22:37:00`|`Other FPS Games`|
+|[EAC DEC 29 Breakdown](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790967-eac-dec-29-breakdown.html)|`2027-01-01 22:36:00`|`ROB RUN`|
+|[Nexora Anticheat deobfuscated](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/790203-nexora-anticheat-deobfuscated.html)|`2027-01-01 22:35:00`|`Alternative Online Mods`|
+|[pubg mobile detected hacks ?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/790997-pubg-mobile-detected-hacks.html)|`2027-01-01 22:27:00`|`Off Topic`|
+|[linux lua offsets and siggies](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/garry-s-mod/785525-linux-lua-offsets-siggies.html)|`2027-01-01 22:25:00`|`Garry's Mod`|
 |[Combat Master season 6 opensource weekends v2](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/combat-master/790993-combat-master-season-6-opensource-weekends-v2.html)|`2027-01-01 21:31:00`|`Combat Master`|
 |[AMKSPOOFER &#45; Temporary HWID Spoofer & Trace Cleaner](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790135-amkspoofer-temporary-hwid-spoofer-trace-cleaner.html)|`2027-01-01 21:22:00`|`ROB RUN`|
 |[Marvel Rivals Dumper](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/788513-marvel-rivals-dumper.html)|`2027-01-01 21:19:00`|`Marvel Rivals`|
