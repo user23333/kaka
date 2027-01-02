@@ -31,6 +31,12 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Building My Own Private HWID Spoofer with AI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791063-building-own-private-hwid-spoofer-ai.html)|`2027-01-02 09:29:00`|`ROB RUN`|
+|[Neon Gator – Internal Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788706-neon-gator-internal-mod-menu.html)|`2027-01-02 09:29:00`|`Grand Theft Auto VI`|
+|[Tau External v1&#46;0&#46;0 — Fully External, Read&#45;Only R6 Suite &#40;Source &#43; Binary&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/791077-tau-external-v1-0-0-external-read-r6-suite-source-binary.html)|`2027-01-02 09:21:00`|`Rainbow Six Siege`|
+|[Own tickets own heartbeats clients still zero](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/alternative-online-mods/784210-own-tickets-own-heartbeats-clients-zero.html)|`2027-01-02 09:16:00`|`Alternative Online Mods`|
+|[EAC emu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791085-eac-emu.html)|`2027-01-02 09:03:00`|`ROB RUN`|
+|[The Seven Deadly Sins: Origin](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/782619-seven-deadly-sins-origin.html)|`2027-01-02 08:57:00`|`Other MMORPG and Strategy`|
 |[Arena Breakout Infinite](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/790964-arena-breakout-infinite.html)|`2027-01-02 08:22:00`|`Other FPS Games`|
 |[Nika Read Only](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/640853-nika-read.html)|`2027-01-02 08:10:00`|`Apex Legends`|
 |[Any spoofer still working](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/789570-spoofer.html)|`2027-01-02 07:46:00`|`ROB RUN`|
