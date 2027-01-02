@@ -32,6 +32,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[External &#124; keeping pointer chains consistent across world/map changes](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791068-external-keeping-pointer-chains-consistent-world-map-changes.html)|`2027-01-02 17:30:00`|`ROB RUN`|
+|[Singleplayer Game Requests &#45; Request a Menu Here](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/788650-singleplayer-game-requests-request-menu.html)|`2027-01-02 17:04:00`|`Other Single Player Games`|
+|[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2027-01-02 16:51:00`|`Marvel Rivals`|
+|[Rob run recoil lua scripts](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791069-rob-run-recoil-lua-scripts.html)|`2027-01-02 16:40:00`|`ROB RUN`|
+|[Dead by Daylight](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/178856-dead-daylight.html)|`2027-01-02 16:40:00`|`Other FPS Games`|
 |[Defilade](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/786761-defilade.html)|`2027-01-02 16:30:00`|`Other MMORPG and Strategy`|
 |[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2027-01-02 16:27:00`|`Other MMORPG and Strategy`|
 |[How are people shooting through cars and with 100% accuracy with their aimbot?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791116-people-shooting-cars-100-accuracy-aimbot.html)|`2027-01-02 16:14:00`|`ROB RUN`|
