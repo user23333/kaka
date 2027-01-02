@@ -32,6 +32,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Offsets new patch](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791089-offsets-patch.html)|`2027-01-02 20:37:00`|`ROB RUN`|
+|[Dead scene for 3 months: Is kefir’s HWID ban unbreakable?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791128-dead-scene-3-months-kefir-hwid-ban-unbreakable.html)|`2027-01-02 20:33:00`|`ROB RUN`|
+|[Use Discord Phoenix to Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790767-discord-phoenix-cheat.html)|`2027-01-02 20:13:00`|`ROB RUN`|
 |[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2027-01-02 19:25:00`|`Other FPS Games`|
 |[Rob Run's 20&#45;minute 403: it is not EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790648-rob-runs-20-minute-403-eac.html)|`2027-01-02 19:09:00`|`ROB RUN`|
 |[Run Rainbow Six Siege without anticheat &#40;R6&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789691-run-rainbow-six-siege-anticheat-r6.html)|`2027-01-02 19:08:00`|`Rainbow Six Siege`|
