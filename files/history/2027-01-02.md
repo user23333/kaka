@@ -32,6 +32,9 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Javelin silently closing the game](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/791122-javelin-silently-closing-game.html)|`2027-01-02 18:34:00`|`Apex Legends`|
+|[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2027-01-02 18:20:00`|`Palworld`|
+|[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2027-01-02 18:10:00`|`ROB RUN`|
 |[External &#124; keeping pointer chains consistent across world/map changes](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791068-external-keeping-pointer-chains-consistent-world-map-changes.html)|`2027-01-02 17:30:00`|`ROB RUN`|
 |[Singleplayer Game Requests &#45; Request a Menu Here](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-single-player-games/788650-singleplayer-game-requests-request-menu.html)|`2027-01-02 17:04:00`|`Other Single Player Games`|
 |[og abyss rivals](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/784309-og-abyss-rivals.html)|`2027-01-02 16:51:00`|`Marvel Rivals`|
