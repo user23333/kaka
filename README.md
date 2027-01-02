@@ -32,6 +32,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Claudes "Spyware"](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/791112-claudes-spyware.html)|`2027-01-02 15:35:00`|`Off Topic`|
+|[Warzone ext](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790845-warzone-ext.html)|`2027-01-02 15:29:00`|`Call of Duty: Black Ops 7`|
+|[ahk](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790961-ahk.html)|`2027-01-02 15:27:00`|`Call of Duty: Black Ops 7`|
+|[Whats the best injection method?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/791111-whats-injection-method.html)|`2027-01-02 15:27:00`|`Roblox`|
 |[ROB RUN EXTARNL](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788172-rob-run-extarnl.html)|`2027-01-02 14:12:00`|`ROB RUN`|
 |[Draven External](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/790621-draven-external.html)|`2027-01-02 13:46:00`|`Overwatch`|
 |[OpenWatch &#40;OW1&#41; Are Cheats Already Available?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/791083-openwatch-ow1-cheats-available.html)|`2027-01-02 13:16:00`|`Overwatch`|
