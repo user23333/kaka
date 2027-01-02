@@ -31,6 +31,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Request the offset of R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/791097-request-offset-r6.html)|`2027-01-02 11:29:00`|`Rainbow Six Siege`|
+|[Hello all&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/791078-hello.html)|`2027-01-02 11:25:00`|`Introductions`|
+|[Roblox Occlusion Culling](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/791095-roblox-occlusion-culling.html)|`2027-01-02 11:17:00`|`Roblox`|
+|[MKUltra Zombies Menu &#43; injector &#43; QoL &#43; Customs compatible](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-3-a/790958-mkultra-zombies-menu-injector-qol-customs-compatible.html)|`2027-01-02 10:49:00`|`Call of Duty: Black Ops 3`|
+|[RobidBloxExternal — external Roblox cheat &#40;ESP&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/790716-robidbloxexternal-external-roblox-cheat-esp.html)|`2027-01-02 10:49:00`|`Roblox`|
 |[bf4 silent aim and offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/791048-bf4-silent-aim-offsets.html)|`2027-01-02 10:35:00`|`Battlefield 4`|
 |[Lethal Menu &#45; Lethal Company Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/lethal-company/615575-lethal-menu-lethal-company-cheat.html)|`2027-01-02 10:20:00`|`Lethal Company`|
 |[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2027-01-02 10:19:00`|`Other FPS Games`|
