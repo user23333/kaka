@@ -32,6 +32,10 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Defilade](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/786761-defilade.html)|`2027-01-02 16:30:00`|`Other MMORPG and Strategy`|
+|[ArcaneCore &#124; ArcaneMP &#45; Hogwarts RP](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/789294-arcanecore-arcanemp-hogwarts-rp.html)|`2027-01-02 16:27:00`|`Other MMORPG and Strategy`|
+|[How are people shooting through cars and with 100% accuracy with their aimbot?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791116-people-shooting-cars-100-accuracy-aimbot.html)|`2027-01-02 16:14:00`|`ROB RUN`|
+|[Zerro Recoil Script](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/791115-zerro-recoil-script.html)|`2027-01-02 15:45:00`|`Rainbow Six Siege`|
 |[Claudes "Spyware"](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/off-topic/791112-claudes-spyware.html)|`2027-01-02 15:35:00`|`Off Topic`|
 |[Warzone ext](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790845-warzone-ext.html)|`2027-01-02 15:29:00`|`Call of Duty: Black Ops 7`|
 |[ahk](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/call-of-duty-black-ops-7-a/790961-ahk.html)|`2027-01-02 15:27:00`|`Call of Duty: Black Ops 7`|
