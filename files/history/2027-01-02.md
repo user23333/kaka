@@ -12,6 +12,7 @@
 |22|[24 Hour & 1800 Day Bypass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790610-24-hour-1800-day-bypass.html)|`2027-01-02 00:37:48`|`rob-run`|
 |41|[devmp &#45; VMProtect devirtualizer, gives you native x64 code back](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790540-devmp-vmprotect-devirtualizer-native-x64-code.html)|`2027-01-02 00:37:48`|`anti-cheat-research`|
 |48|[R6 IPC External Esp AimBot Radar full feature](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/790624-r6-ipc-external-esp-aimbot-radar-feature.html)|`2027-01-02 01:24:18`|`rainbow-six-siege`|
+|17|[Use Discord Phoenix to Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790767-discord-phoenix-cheat.html)|`2027-01-02 12:37:41`|`rob-run`|
 # 📄Files
 |Downloads|Thread|Date|
 |---------|------|----|
@@ -31,6 +32,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[KEVLAR expanded &#45; x64 Windows Kernel Driver Emulator &#40;Fork&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790889-kevlar-expanded-x64-windows-kernel-driver-emulator-fork.html)|`2027-01-02 12:26:00`|`Anti-Cheat Research`|
+|[War Thunder](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/85949-war-thunder.html)|`2027-01-02 12:18:00`|`Other MMORPG and Strategy`|
+|[Comprehensive lists of DLC bundle for Epic Games version](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/791100-comprehensive-lists-dlc-bundle-epic-games-version.html)|`2027-01-02 12:07:00`|`Payday 3`|
+|[&#91;HELP&#93; AI DS 4&#46;1 Spoofer](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791070-help-ai-ds-4-1-spoofer.html)|`2027-01-02 12:05:00`|`ROB RUN`|
+|[Help instant loot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790697-help-instant-loot.html)|`2027-01-02 11:52:00`|`ROB RUN`|
 |[Request the offset of R6](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/791097-request-offset-r6.html)|`2027-01-02 11:29:00`|`Rainbow Six Siege`|
 |[Hello all&#33;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/introductions/791078-hello.html)|`2027-01-02 11:25:00`|`Introductions`|
 |[Roblox Occlusion Culling](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/roblox/791095-roblox-occlusion-culling.html)|`2027-01-02 11:17:00`|`Roblox`|
