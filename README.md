@@ -32,6 +32,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[OpenWatch &#40;OW1&#41; Are Cheats Already Available?](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/overwatch/791083-openwatch-ow1-cheats-available.html)|`2027-01-02 13:16:00`|`Overwatch`|
+|[Alus5102 External — Full External Cheat &#40;AsUpIO &#43; DXGI/Direct2D &#43; MAKCU&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/790859-alus5102-external-external-cheat-asupio-dxgi-direct2d-makcu.html)|`2027-01-02 13:14:00`|`Marvel Rivals`|
+|[Enshrouded Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/791103-enshrouded-reversal-structs-offsets.html)|`2027-01-02 13:09:00`|`Other MMORPG and Strategy`|
+|[Warframe internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/789688-warframe-internal.html)|`2027-01-02 12:51:00`|`Other FPS Games`|
+|[ETERSPIRE Toolkit](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/780272-eterspire-toolkit.html)|`2027-01-02 12:49:00`|`Other MMORPG and Strategy`|
 |[KEVLAR expanded &#45; x64 Windows Kernel Driver Emulator &#40;Fork&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/anti-cheat-research/790889-kevlar-expanded-x64-windows-kernel-driver-emulator-fork.html)|`2027-01-02 12:26:00`|`Anti-Cheat Research`|
 |[War Thunder](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/85949-war-thunder.html)|`2027-01-02 12:18:00`|`Other MMORPG and Strategy`|
 |[Comprehensive lists of DLC bundle for Epic Games version](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/payday-3-a/791100-comprehensive-lists-dlc-bundle-epic-games-version.html)|`2027-01-02 12:07:00`|`Payday 3`|
