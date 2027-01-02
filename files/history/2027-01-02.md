@@ -32,6 +32,11 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[Warframe Internal Cheat v1&#46;0 by mrBE3YH4UK](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/722447-warframe-internal-cheat-v1-0-mrbe3yh4uk.html)|`2027-01-02 19:25:00`|`Other FPS Games`|
+|[Rob Run's 20&#45;minute 403: it is not EAC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/790648-rob-runs-20-minute-403-eac.html)|`2027-01-02 19:09:00`|`ROB RUN`|
+|[Run Rainbow Six Siege without anticheat &#40;R6&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/789691-run-rainbow-six-siege-anticheat-r6.html)|`2027-01-02 19:08:00`|`Rainbow Six Siege`|
+|[&#42;AMD CPUs ONLY&#42; Apex ESP and Aimbot](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/790757-amd-cpus-apex-esp-aimbot.html)|`2027-01-02 19:06:00`|`Apex Legends`|
+|[Demonologist Internal](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-games/732561-demonologist-internal.html)|`2027-01-02 18:53:00`|`Other Games`|
 |[Javelin silently closing the game](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/apex-legends/791122-javelin-silently-closing-game.html)|`2027-01-02 18:34:00`|`Apex Legends`|
 |[XIPEX &#45; Palworld 1&#46;0 Steam &#43; Gamepass](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/palworld/762538-xipex-palworld-1-0-steam-gamepass.html)|`2027-01-02 18:20:00`|`Palworld`|
 |[ocean robrun DMA V2 &#45; auto update/perfect vis](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/788327-ocean-robrun-dma-v2-auto-update-perfect-vis.html)|`2027-01-02 18:10:00`|`ROB RUN`|
