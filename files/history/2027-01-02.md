@@ -31,6 +31,13 @@
 # 💬Latest
 |Thread|Date|Forum|
 |------|----|-----|
+|[bf4 silent aim and offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/battlefield-4-a/791048-bf4-silent-aim-offsets.html)|`2027-01-02 10:35:00`|`Battlefield 4`|
+|[Lethal Menu &#45; Lethal Company Cheat](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/lethal-company/615575-lethal-menu-lethal-company-cheat.html)|`2027-01-02 10:20:00`|`Lethal Company`|
+|[Fallout 76 BA2 Cheat Collection](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-fps-games/519969-fallout-76-ba2-cheat-collection.html)|`2027-01-02 10:19:00`|`Other FPS Games`|
+|[Marvel Rivals Reversal, Structs and Offsets](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/marvel-rivals/652967-marvel-rivals-reversal-structs-offsets.html)|`2027-01-02 10:15:00`|`Marvel Rivals`|
+|[Xentium 0&#46;1&#46;0 &#91;BETA&#93;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/counter-strike-2-releases/791091-xentium-0-1-0-beta.html)|`2027-01-02 10:08:00`|`Counter-Strike 2 Releases`|
+|[Where Winds Meet Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/other-mmorpg-and-strategy/785147-winds-meet-menu.html)|`2027-01-02 10:03:00`|`Other MMORPG and Strategy`|
+|[Deadlock External &#124; AIM &#124; ESP &#124; VISCHECK &#124; ETC](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/deadlock/778337-deadlock-external-aim-esp-vischeck-etc.html)|`2027-01-02 10:00:00`|`Deadlock`|
 |[Building My Own Private HWID Spoofer with AI](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rob-run/791063-building-own-private-hwid-spoofer-ai.html)|`2027-01-02 09:29:00`|`ROB RUN`|
 |[Neon Gator – Internal Mod Menu](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/grand-theft-auto-vi/788706-neon-gator-internal-mod-menu.html)|`2027-01-02 09:29:00`|`Grand Theft Auto VI`|
 |[Tau External v1&#46;0&#46;0 — Fully External, Read&#45;Only R6 Suite &#40;Source &#43; Binary&#41;](https://%75%6E%6B%6E%6F%77%6E%63%68%65%61%74%73.%6D%65/%66%6F%72%75%6D/rainbow-six-siege/791077-tau-external-v1-0-0-external-read-r6-suite-source-binary.html)|`2027-01-02 09:21:00`|`Rainbow Six Siege`|
